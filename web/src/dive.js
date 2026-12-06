@@ -2,7 +2,12 @@
 
 import { PARTIAL, RIGHT } from "./srs.js";
 
-// Real ocean zones; the background and creatures change as the diver passes them.
+/** Where the real ocean ends: below this the dive goes on into made-up depths. */
+export const BEYOND_THE_BOTTOM = 11000;
+
+// Real ocean zones down to the Challenger Deep, then imaginary ones a few
+// kilometres apart, so a long dive keeps showing something new. The background
+// and creatures change as the diver passes them.
 export const ZONES = [
   { from: 0, name: "Valoisa vyöhyke", creature: "krill" },
   { from: 200, name: "Hämärävyöhyke", creature: "jelly" },
@@ -10,7 +15,11 @@ export const ZONES = [
   { from: 4000, name: "Syvyysvyöhyke", creature: "squid" },
   { from: 6000, name: "Hadaalivyöhyke", creature: "isopod" },
   { from: 10935, name: "Challengerin syvänteen pohja", creature: "isopod" },
-  { from: 11000, name: "Tuntematon syvyys", creature: "eye" },
+  { from: BEYOND_THE_BOTTOM, name: "Tuntematon syvyys", creature: "eye" },
+  { from: 14000, name: "Uponnut kaupunki", creature: "ghostfish" },
+  { from: 17000, name: "Neuronimetsä", creature: "neuron" },
+  { from: 21000, name: "Unohduksen virta", creature: "wisp" },
+  { from: 26000, name: "Maan ytimen hehku", creature: "ember" },
 ];
 
 export function zoneAt(depth) {

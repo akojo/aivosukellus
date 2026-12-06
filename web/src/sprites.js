@@ -3,7 +3,7 @@
 
 import { h } from "./dom.js";
 
-const PALETTE = {
+export const PALETTE = {
   p: "#ff5d8f", // pink
   o: "#ff9a6b", // orange
   c: "#4de3ff", // cyan
@@ -14,6 +14,8 @@ const PALETTE = {
   k: "#050a14", // black
   g: "#7d93b8", // grey-blue
   v: "#b78cff", // violet
+  r: "#ff4a2a", // ember red
+  e: "#ffb347", // ember glow
 };
 
 export const SPRITES = {
@@ -70,6 +72,39 @@ export const SPRITES = {
     ".cwwwwwwc.",
     "..cccccc..",
   ],
+  ghostfish: [
+    "....www.......",
+    "..wwkww.w.w.w.",
+    "wwwwwwwwwwwwww",
+    "..wwwww.w.w.w.",
+    "....www.......",
+  ],
+  neuron: [
+    "c..c............",
+    ".c.c............",
+    "..cvvv..........",
+    "ccvvwvvcccccc.c.",
+    "..cvvvv......cc.",
+    ".c.vvv.......c.c",
+    "c...c...........",
+  ],
+  wisp: [
+    "..wwwww..",
+    ".wwvwwvw.",
+    ".wwwwwww.",
+    ".wwwwwww.",
+    ".w.ww.ww.",
+    "..w..w...",
+  ],
+  ember: [
+    "...r...",
+    "..rer..",
+    ".reyer.",
+    "reyyyer",
+    ".reyer.",
+    "..rer..",
+    "...r...",
+  ],
   fish: [
     "...cccc...",
     "..cccccc.c",
@@ -95,13 +130,18 @@ export function sprite(name, scale = 4, extraClass = "") {
   });
 }
 
-// Background colour per depth: lighter teal near the surface, black in the trench.
+// Background colour per depth: lighter teal near the surface, black in the
+// trench, then a tint for each imaginary zone, glowing red towards the core.
 const STOPS = [
   [0, [16, 74, 104]],
   [200, [11, 42, 70]],
   [1000, [8, 22, 42]],
   [4000, [5, 10, 20]],
   [11000, [2, 4, 9]],
+  [14000, [5, 18, 24]],
+  [17000, [18, 8, 34]],
+  [21000, [8, 14, 28]],
+  [26000, [46, 10, 4]],
 ];
 
 export function waterColour(depth) {

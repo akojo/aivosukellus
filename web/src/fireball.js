@@ -1,13 +1,12 @@
 // The Fireball award: an easter egg for exceptional moments in a dive. Nothing
 // is recorded; it only puts on a show. The reasons are rare on purpose.
 
-import { ZONES } from "./dive.js";
+import { BEYOND_THE_BOTTOM } from "./dive.js";
 import { h } from "./dom.js";
 import { RIGHT } from "./srs.js";
 
 /** Every this many right answers in a row earns the award. Above the 10 that maxes the multiplier. */
 export const STREAK_STEP = 15;
-const ABYSS = ZONES[ZONES.length - 1].from;
 
 /**
  * Why this answer earns the award, or null.
@@ -24,7 +23,7 @@ export function fireballReason({ question, grade, graded, before, after }) {
   if (question.type === "open" && question.level === 3 && grade === RIGHT && graded) {
     return "Täydet pisteet vaikeimpaan avoimeen kysymykseen!";
   }
-  if (before.depth < ABYSS && after.depth >= ABYSS) {
+  if (before.depth < BEYOND_THE_BOTTOM && after.depth >= BEYOND_THE_BOTTOM) {
     return "Sukelsit tuntemattomaan syvyyteen!";
   }
   return null;

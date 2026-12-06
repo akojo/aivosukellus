@@ -26,7 +26,7 @@ test("full marks from the grader on a hardest open question earn the award; self
   assert.equal(open({ type: "mc", level: 3 }, RIGHT, true), null);
 });
 
-test("reaching the deepest zone earns the award once, on the answer that crosses into it", () => {
+test("diving past the bottom of the ocean earns the award once, on the answer that crosses into it", () => {
   const sink = (from, to) => fireballReason({ question: mc, grade: RIGHT, graded: true, before: dive(1, from), after: dive(2, to) });
   assert.ok(sink(10_990, 11_050));
   assert.ok(sink(10_990, 11_000), "landing exactly on the boundary counts");
