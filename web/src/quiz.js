@@ -6,6 +6,7 @@
 import { h, shuffle } from "./dom.js";
 import { PARTIAL, RIGHT, WRONG } from "./srs.js";
 import { gradeOpenAnswer } from "./firebase.js";
+import { failureReason } from "./grading.js";
 
 const TYPE_LABEL = {
   mc: "Monivalinta",
@@ -218,7 +219,7 @@ function renderOpen(q, body, ctx, done) {
     } catch (err) {
       console.error("grading failed", err);
       status.textContent = "";
-      done(null, selfAssess(q, done));
+      done(null, selfAssess(q, done, failureReason(err)));
     }
   }
 }
@@ -241,14 +242,14 @@ function gradedReview(q, result, verdict, done) {
 }
 
 /** Fallback when the grader is unreachable: the student compares to the model answer herself. */
-function selfAssess(q, done) {
+function selfAssess(q, done, reason) {
   const buttons = h("div", { class: "row" },
     [[RIGHT, "Osasin"], [PARTIAL, "Osittain"], [WRONG, "En osannut"]].map(([g, label]) =>
       h("button", { class: "btn", onclick: () => { buttons.replaceChildren(h("span", { class: "hint" }, `Merkitty: ${label.toLowerCase()}.`)); done(g, null, true); } }, label),
     ),
   );
   return h("div", {},
-    h("p", { class: "warn" }, "Automaattinen arviointi ei nyt onnistunut. Vertaa vastaustasi mallivastaukseen ja arvioi itse:"),
+    h("p", { class: "warn" }, `${reason} Vertaa vastaustasi mallivastaukseen ja arvioi itse:`),
     modelAnswerNode(q),
     buttons,
   );

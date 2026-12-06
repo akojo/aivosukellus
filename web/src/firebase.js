@@ -5,6 +5,7 @@ import {
 } from "firebase/auth";
 import { connectFirestoreEmulator, doc, getDoc, initializeFirestore, persistentLocalCache, setDoc } from "firebase/firestore";
 import { connectFunctionsEmulator, getFunctions, httpsCallable } from "firebase/functions";
+import { withRetries } from "./grading.js";
 
 const REGION = "europe-north1";
 const local = ["localhost", "127.0.0.1"].includes(location.hostname);
@@ -80,6 +81,6 @@ export async function loadBank() {
 }
 
 export async function gradeOpenAnswer(questionId, answer) {
-  const { data } = await gradeFn({ questionId, answer });
+  const { data } = await withRetries(() => gradeFn({ questionId, answer }));
   return data;
 }
