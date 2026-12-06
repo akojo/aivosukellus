@@ -8,10 +8,13 @@
     "test": "node --test \"src/**/*.test.js\""
   },
   "dependencies": {
-    "firebase": "^13.4.0",
-    "@fontsource/vt323": "^5.2.0"
+    "@fontsource/vt323": "^5.2.0",
+    "firebase": "^13.4.0"
   },
   "devDependencies": {
     "vite": "^8.4.1"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.7"
   }
 }
