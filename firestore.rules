@@ -1,0 +1,15 @@
+rules_version = '2';
+
+// `quizAccess` is a custom claim set only by the beforeUserSignedIn blocking
+// function, for addresses on its allowlist. Without it nothing is readable,
+// so an account that somehow got past sign-in still sees no data.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/progress/{doc} {
+      allow read, write: if request.auth != null
+        && request.auth.uid == uid
+        && request.auth.token.quizAccess == true;
+    }
+    // Everything else (e.g. the grading quota counters) is server-only.
+  }
+}

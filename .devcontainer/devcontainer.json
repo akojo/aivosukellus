@@ -1,0 +1,23 @@
+{
+  "name": "aivosukellus",
+  "build": { "dockerfile": "Dockerfile" },
+  "features": {
+    // The Firestore and Auth emulators are Java programs; firebase-tools needs Java 21+.
+    "ghcr.io/devcontainers/features/java:1": { "version": "21", "jdkDistro": "tem" }
+  },
+  "remoteUser": "node",
+  "mounts": [
+    // Keeps `firebase login` and the downloaded emulator jars across container rebuilds.
+    "source=aivosukellus-config,target=/home/node/.config,type=volume",
+    "source=aivosukellus-cache,target=/home/node/.cache,type=volume"
+  ],
+  // Emulator UI, hosting, functions, firestore, auth, vite dev server.
+  // appPort (not forwardPorts) so the plain devcontainer CLI publishes them too.
+  "appPort": [4000, 5050, 5001, 8080, 9098, 5173],
+  "postCreateCommand": "sudo chown -R node:node /home/node/.config /home/node/.cache && npm --prefix functions install && npm --prefix web install",
+  "customizations": {
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint", "toba.vsfire"]
+    }
+  }
+}

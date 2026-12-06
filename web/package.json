@@ -1,0 +1,17 @@
+{
+  "name": "aivosukellus-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "node --test \"src/**/*.test.js\""
+  },
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "@fontsource/vt323": "^5.2.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}

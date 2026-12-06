@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+functions/lib/
+*.log
+.firebase/
+functions/.secret.local
+functions/.env*
+!functions/.env.example
+.env.local
