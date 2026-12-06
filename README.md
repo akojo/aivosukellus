@@ -109,7 +109,7 @@ One-time setup with the Google account that will own the project:
    - **Authentication → Sign-in method**: enable **Google**.
    - **Authentication → Settings**: upgrade to **Firebase Authentication with
      Identity Platform** (required for blocking functions; free at this scale).
-4. Anthropic API key: create one at https://console.anthropic.com (prepaid
+4. Anthropic API key: create one at https://platform.claude.com (prepaid
    credits, $5 is plenty; set a low monthly spend limit there), then
    `firebase functions:secrets:set ANTHROPIC_API_KEY`.
 5. `firebase deploy`.
