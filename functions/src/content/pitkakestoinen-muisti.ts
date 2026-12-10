@@ -30,6 +30,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 1,
+    ideas: ["muistin hajautuneisuus ja assosiatiivisuus", "muistin rekonstruktiivisuus ja jälkitieto"],
     prompt: "Mitkä kaksi ominaispiirrettä kuvaavat pitkäkestoista muistia?",
     options: [
       "Se on assosiatiivinen ja rekonstruktiivinen",
@@ -47,6 +48,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "tf",
     level: 1,
+    ideas: ["muistin hajautuneisuus ja assosiatiivisuus"],
     prompt: "Muistijälki tallentuu yhteen tarkasti rajattuun kohtaan aivokuorella.",
     answer: false,
     explanation:
@@ -58,6 +60,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 1,
+    ideas: ["pitkäkestoisen muistin järjestelmät"],
     prompt: "Mikä seuraavista on episodinen muistijälki?",
     options: [
       "Muisto omien ylioppilasjuhliesi tapahtumista",
@@ -75,6 +78,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "match",
     level: 1,
+    ideas: ["hippokampuksen osaprosessimalli", "paikkasolut ja vaiheprekessio"],
     prompt: "Yhdistä rakenne tai solutyyppi ja sen tehtävä episodisessa muistissa.",
     pairs: [
       ["Entorinaalinen aivokuori", "Välittää syötteen aivokuorelta hippokampukseen"],
@@ -91,6 +95,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 1,
+    ideas: ["pitkäkestoisen muistin järjestelmät"],
     prompt:
       "Mikä on keskeinen ero deklaratiivisen (eksplisiittisen) ja nondeklaratiivisen (implisiittisen) muistin välillä?",
     options: [
@@ -109,6 +114,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 2,
+    ideas: ["koodausspesifisyyden periaate"],
     prompt:
       "Opettelet sanalistan kuuntelemalla sen. Mitä koodausspesifisyyden periaate (encoding specificity principle) ennustaa muistamisesta?",
     options: [
@@ -127,6 +133,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 2,
+    ideas: ["paikkasolut ja vaiheprekessio"],
     prompt:
       "Rotan hippokampuksen paikkasolu laukeaa, kun rotta kulkee solun reviirin (paikkakentän) läpi. Miten laukeamisen ajoitus suhteessa theta-rytmiin muuttuu matkan aikana?",
     options: [
@@ -145,6 +152,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "open",
     level: 2,
+    ideas: ["muistin rekonstruktiivisuus ja jälkitieto"],
     prompt:
       "Mitä tarkoittaa, että pitkäkestoinen muisti on rekonstruktiivinen? Mitä Elizabeth Loftusin tutkimukset kertovat tästä?",
     modelAnswer:
@@ -164,6 +172,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "open",
     level: 2,
+    ideas: ["muistin konsolidaatio"],
     prompt: "Miten hippokampuksen toiminta levon ja unen aikana voi tukea uusien muistijälkien vakiintumista?",
     modelAnswer:
       "Levossa ja NREM-unessa hippokampuksessa esiintyy voimakkaita, synkronisia aktivaatiopurskeita (sharp-wave ripples). Niiden aikana valveilla syntyneet hermosolujen laukeamissarjat toistuvat tiivistetyssä muodossa. Purskeet vaikuttavat laajalti myös aivokuorella ja siirtävät hippokampuksen tiivistämää edustusta hajautettuihin verkkoihin, mikä tukee konsolidaatiota; purskeiden valikoiva häiritseminen heikentää muistia.",
@@ -182,6 +191,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 3,
+    ideas: ["hippokampuksen osaprosessimalli"],
     prompt:
       "Kävit samassa kahvilassa kahtena päivänä peräkkäin ja muistat silti erikseen, mitä kumpanakin päivänä tapahtui. Mikä selittää tämän osaprosessimallin mukaan?",
     options: [
@@ -200,6 +210,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 3,
+    ideas: ["hippokampuksen osaprosessimalli"],
     prompt:
       "Kuulet kappaleen, joka soi ensitreffeilläsi, ja koko ilta palaa mieleen yksityiskohtineen. Miten osaprosessimalli selittää tämän?",
     options: [
@@ -218,6 +229,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 3,
+    ideas: ["amnesia ja potilas H.M.", "pitkäkestoisen muistin järjestelmät"],
     prompt:
       "Potilas H.M.:ltä poistettiin epilepsian hoitamiseksi molempien ohimolohkojen sisäosia, mukaan lukien osia hippokampuksista. Mikä seuraavista onnistui häneltä leikkauksen jälkeen?",
     options: [
@@ -236,6 +248,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "open",
     level: 3,
+    ideas: ["hippokampuksen osaprosessimalli", "hippokampus", "amnesia ja potilas H.M."],
     prompt:
       "Osaprosessimallin mukaan episodinen muistijälki koostuu hippokampuksen osasta ja aivokuorelle hajautetusta verkostosta. Miksi laaja molemminpuolinen hippokampusvaurio heikentää erityisesti episodisia muistoja?",
     modelAnswer:
@@ -255,6 +268,7 @@ const questions: Question[] = [
     topic: "pitkakestoinen-muisti",
     type: "mc",
     level: 2,
+    ideas: ["käsittelyn tasot"],
     prompt:
       "Craikin ja Tulvingin (1975) kokeissa sanoja käsiteltiin kysymysten avulla eri tavoin: kysyttiin kirjasintyypistä, riimistä tai merkityksestä. Mitkä sanat muistettiin odottamattomassa muistitestissä parhaiten?",
     options: [

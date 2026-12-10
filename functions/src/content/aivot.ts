@@ -16,6 +16,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "match",
     level: 1,
+    ideas: ["aivokuoren primaarialueet"],
     prompt: "Yhdistä aivokuoren primaari alue ja lohko, jossa se sijaitsee.",
     pairs: [
       ["Primaari näköalue", "Takaraivolohko (okkipitaalilohko)"],
@@ -32,6 +33,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "mc",
     level: 1,
+    ideas: ["prefrontaalinen aivokuori"],
     prompt:
       "Mikä aivojen osa on keskeinen toiminnanohjaukselle, suunnitelmallisuudelle, työmuistille sekä tarkkaavaisuuden ja tunteiden säätelylle?",
     options: [
@@ -50,6 +52,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "mc",
     level: 1,
+    ideas: ["valkea aine ja aivokurkiainen"],
     prompt: "Mikä rakenne yhdistää vasemman ja oikean aivopuoliskon toisiinsa?",
     options: [
       "Aivokurkiainen",
@@ -67,6 +70,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "tf",
     level: 1,
+    ideas: ["ydinjatkos"],
     prompt: "Ydinjatkos säätelee elintärkeitä refleksejä, kuten hengitystä ja sydämen sykettä.",
     answer: true,
     explanation:
@@ -78,6 +82,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "mc",
     level: 1,
+    ideas: ["valkea aine ja aivokurkiainen"],
     prompt: "Mikä seuraavista kuvaa valkeaa ainetta oikein?",
     options: [
       "Se koostuu lähinnä aksoneista, ja myeliinitupet tekevät siitä vaalean",
@@ -95,6 +100,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "mc",
     level: 2,
+    ideas: ["talamus"],
     prompt: "Mikä on talamuksen tehtävä aistitiedon käsittelyssä?",
     options: [
       "Se on väliasema, joka välittää aistitietoa aivokuoren aistialueille",
@@ -112,6 +118,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "mc",
     level: 2,
+    ideas: ["tyvitumakkeet"],
     prompt: "Mihin tyvitumakkeet (häntätumake, putamen ja globus pallidus) osallistuvat keskeisesti?",
     options: [
       "Tahdonalaisen motoriikan säätelyyn ja taitojen oppimiseen",
@@ -129,6 +136,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "tf",
     level: 2,
+    ideas: ["pikkuaivot"],
     prompt:
       "Pikkuaivoissa on vain pieni osa aivojen hermosoluista, koska ne ovat kooltaan pienet.",
     answer: false,
@@ -141,6 +149,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "open",
     level: 2,
+    ideas: ["aivokuoren rakenne"],
     prompt:
       "Kuvaile aivokuoren rakennetta: mitä ovat poimut ja uurteet, millainen kerros- ja sarakerakenne sillä on ja mihin Brodmannin alueet perustuvat?",
     modelAnswer:
@@ -160,6 +169,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "open",
     level: 2,
+    ideas: ["aivo-selkäydinneste"],
     prompt: "Mikä on aivo-selkäydinneste (likvor), missä sitä on ja mitä se tekee?",
     modelAnswer:
       "Aivo-selkäydinneste täyttää aivokalvojen välisen subaraknoidaalitilan sekä aivokammiot, jotka ovat yhteydessä toisiinsa ja subaraknoidaalitilaan. Se ympäröi ja kelluttaa aivoja ja suojaa niitä iskuilta. Lisäksi se välittää ravinteita ja poistaa kuona-aineita.",
@@ -177,6 +187,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "mc",
     level: 3,
+    ideas: ["tyvitumakkeet"],
     prompt:
       "Parkinsonin taudissa keskiaivojen mustan tumakkeen (substantia nigra) hermosoluja tuhoutuu. Minkä järjestelmän toiminta häiriintyy, ja millaisia oireita on odotettavissa?",
     options: [
@@ -195,6 +206,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "mc",
     level: 3,
+    ideas: ["pikkuaivot"],
     prompt:
       "Potilaan liikkeet ovat kömpelöitä ja epätarkkoja ja hienomotoriikka on heikentynyt, mutta lihasvoima on normaali ja hän pystyy aloittamaan liikkeet vaivatta. Missä vaurio todennäköisimmin on?",
     options: [
@@ -213,6 +225,7 @@ const questions: Question[] = [
     topic: "aivot",
     type: "open",
     level: 3,
+    ideas: ["aivokuoren primaarialueet", "kontralateraalisuus"],
     prompt:
       "Aivoinfarkti vaurioittaa potilaan vasemman aivopuoliskon primaaria liikealuetta. Missä lohkossa vaurio on, ja millaisia oireita odottaisit? Perustele.",
     modelAnswer:

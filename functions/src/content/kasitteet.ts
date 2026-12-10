@@ -9,6 +9,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "mc",
     level: 1,
+    ideas: ["kognitio"],
     prompt: "Mitä kognitio tarkoittaa?",
     options: [
       "Ajattelua: havaitsemisen, ongelmanratkaisun, kielen ja muistin prosesseja",
@@ -26,6 +27,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "mc",
     level: 1,
+    ideas: ["käsite"],
     prompt: "Mikä käsite (concept) on kognitiivisessa psykologiassa?",
     options: [
       "Luokka, johon kootaan tietoa, mielikuvia, ideoita tai muistoja",
@@ -43,6 +45,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "mc",
     level: 1,
+    ideas: ["prototyyppi"],
     prompt:
       "Kun ajattelet koiraa, mieleesi tulee ensimmäisenä kultainennoutaja, koska lapsuutesi lemmikki oli sellainen. Mitä kultainennoutaja tässä edustaa?",
     options: ["Prototyyppiä", "Keinotekoista käsitettä", "Rooliskeemaa", "Tapahtumaskeemaa"],
@@ -56,6 +59,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "match",
     level: 1,
+    ideas: ["luonnolliset ja keinotekoiset käsitteet", "prototyyppi", "skeemat"],
     prompt: "Yhdistä termi ja sitä kuvaava esimerkki.",
     pairs: [
       ["Luonnollinen käsite (natural concept)", "Lumi"],
@@ -73,6 +77,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "mc",
     level: 2,
+    ideas: ["luonnolliset ja keinotekoiset käsitteet"],
     prompt: "Mikä erottaa keinotekoisen käsitteen (artificial concept) luonnollisesta käsitteestä (natural concept)?",
     options: [
       "Keinotekoinen määritellään kiinteillä piirteillä, luonnollinen muodostuu kokemuksesta",
@@ -90,6 +95,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "tf",
     level: 2,
+    ideas: ["luonnolliset ja keinotekoiset käsitteet"],
     prompt:
       "Lumi on luonnollinen käsite myös ihmiselle, joka ei ole koskaan nähnyt lunta vaan tuntee sen vain kuvista ja elokuvista.",
     answer: true,
@@ -102,6 +108,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "mc",
     level: 2,
+    ideas: ["skeemat"],
     prompt: "Mikä skeema on, ja mitä se tekee tiedonkäsittelylle?",
     options: [
       "Toisiinsa liittyvien käsitteiden kokonaisuus, joka tuottaa nopeita oletuksia",
@@ -119,6 +126,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "tf",
     level: 2,
+    ideas: ["skeemat"],
     prompt: "Skeemat voivat johtaa virheellisiin oletuksiin vain silloin, kun skeema itsessään on epätarkka.",
     answer: false,
     explanation:
@@ -130,6 +138,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "open",
     level: 2,
+    ideas: ["käsite", "prototyyppi", "skeemat"],
     prompt: "Selitä omin sanoin käsitteen, prototyypin ja skeeman ero.",
     modelAnswer:
       "Käsite on tiedon luokka, esimerkiksi ”koira”, jonka avulla kokemuksia ja tietoa jäsennetään. Prototyyppi on käsitteen paras tai tyypillisin edustaja, esimerkiksi oma ensimmäinen lemmikkikoira. Skeema on laajempi rakenne: toisiinsa liittyvien käsitteiden kokonaisuus, joka aktivoituessaan tuottaa oletuksia ja täydentää puuttuvaa tietoa.",
@@ -148,6 +157,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "mc",
     level: 3,
+    ideas: ["skeemat"],
     prompt:
       "Moni tarttuu ajaessaan puhelimeensa heti, kun se piippaa, vaikka tietää sen vaaralliseksi. Miten skeemojen näkökulmasta selitetään, miksi tavan katkaiseminen on niin vaikeaa?",
     options: [
@@ -166,6 +176,7 @@ const questions: Question[] = [
     topic: "kasitteet",
     type: "open",
     level: 3,
+    ideas: ["skeemat"],
     prompt:
       "Kuvaa rooliskeema (role schema) ja tapahtumaskeema eli skripti (event schema, cognitive script) esimerkein. Miten kumpikin voi johtaa harhaan?",
     modelAnswer:

@@ -16,6 +16,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "match",
     level: 1,
+    ideas: ["hermosolun rakenne", "myeliini ja hyppivä johtuminen"],
     prompt: "Yhdistä hermosolun rakenne ja sen tehtävä.",
     pairs: [
       ["Dendriitit (tuojahaarakkeet)", "Vastaanottavat viestejä muilta soluilta"],
@@ -33,6 +34,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 1,
+    ideas: ["laukeamiskynnys ja kaikki tai ei mitään -periaate", "frekvenssikoodaus"],
     prompt: "Mikä seuraavista kuvaa parhaiten aktiopotentiaalin ominaisuuksia?",
     options: [
       "Ärsykkeen voimistuminen kasvattaa aktiopotentiaalien taajuutta, ei amplitudia",
@@ -50,6 +52,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 1,
+    ideas: ["eksitaatio, inhibitio ja summaatio"],
     prompt: "Luennolla mainituista välittäjäaineista mikä on inhibitorinen eli ehkäisevä?",
     options: [
       "GABA (gamma-aminovoihappo)",
@@ -67,6 +70,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 1,
+    ideas: ["myeliini ja hyppivä johtuminen"],
     prompt: "Mikä on myeliinitupen tehtävä?",
     options: [
       "Se nopeuttaa aktiopotentiaalin etenemistä aksonissa",
@@ -84,6 +88,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 1,
+    ideas: ["ennustava koodaus"],
     prompt: "Mitä ennustava koodaus (predictive coding) tarkoittaa?",
     options: [
       "Hermosto ennakoi tulevaa syötettä eikä vain reagoi siihen",
@@ -101,6 +106,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "tf",
     level: 2,
+    ideas: ["laukeamiskynnys ja kaikki tai ei mitään -periaate"],
     prompt: "Jos hermosolun kalvon depolarisaatio ei saavuta kynnysarvoa, aktiopotentiaalia ei synny.",
     answer: true,
     explanation:
@@ -112,6 +118,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "open",
     level: 2,
+    ideas: ["laukeamiskynnys ja kaikki tai ei mitään -periaate", "frekvenssikoodaus", "populaatio- ja harva koodaus"],
     prompt:
       "Selitä all-or-none-periaate ja se, miten hermosto silti pystyy välittämään tietoa ärsykkeen voimakkuudesta.",
     modelAnswer:
@@ -130,6 +137,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "open",
     level: 2,
+    ideas: ["populaatio- ja harva koodaus"],
     prompt: "Mitä eroa on harvan koodauksen (sparse coding) ja hajautetun koodauksen (distributed coding) hypoteeseilla?",
     modelAnswer:
       "Harvan koodauksen hypoteesin mukaan tieto koodautuu harvojen, äärimmillään yksittäisten hermosolujen aktiivisuuteen: kunakin hetkenä vain pieni osa soluista on aktiivisia. Hajautetun koodauksen hypoteesin mukaan tieto on koko solupopulaation aktivaatiokuviossa, eli sama tieto on jakautunut monen solun yhteiseen toimintaan.",
@@ -147,6 +155,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 3,
+    ideas: ["eksitaatio, inhibitio ja summaatio", "laukeamiskynnys ja kaikki tai ei mitään -periaate"],
     prompt:
       "Hermosolu saa samanaikaisesti runsaasti kiihdyttävää glutamaattisyötettä ja runsaasti ehkäisevää GABA-syötettä. Mitä tapahtuu?",
     options: [
@@ -165,6 +174,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 3,
+    ideas: ["frekvenssikoodaus", "laukeamiskynnys ja kaikki tai ei mitään -periaate"],
     prompt:
       "Ihon kosketusreseptoriin kohdistuva paine kaksinkertaistuu. Mitä todennäköisimmin havaitaan siihen liittyvässä sensorisessa hermosolussa?",
     options: [
@@ -183,6 +193,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "open",
     level: 3,
+    ideas: ["myeliini ja hyppivä johtuminen"],
     prompt:
       "Multippeliskleroosissa (MS-taudissa) elimistön oma puolustusjärjestelmä tuhoaa keskushermoston myeliiniä. Miten tämä vaikuttaa hermoviestien kulkuun, ja miksi?",
     modelAnswer:
@@ -201,6 +212,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 1,
+    ideas: ["lepojännite"],
     prompt: "Mikä kuvaa hermosolun lepojännitettä (lepopotentiaalia)?",
     options: [
       "Noin −70 mV: solun sisäpuoli on negatiivisempi kuin ulkopuoli",
@@ -218,6 +230,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "match",
     level: 1,
+    ideas: ["aktiopotentiaalin vaiheet", "laukeamiskynnys ja kaikki tai ei mitään -periaate"],
     prompt: "Yhdistä käsite ja sen merkitys.",
     pairs: [
       ["Depolarisaatio", "Jännite-ero pienenee, kalvo muuttuu positiivisemmaksi"],
@@ -234,6 +247,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 1,
+    ideas: ["hermosolun rakenne"],
     prompt: "Missä hermosolun kohdassa aktiopotentiaali (hermoimpulssi) saa alkunsa ja lähtee etenemään aksonia pitkin?",
     options: [
       "Aksonikeossa (axon hillock)",
@@ -251,6 +265,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "order",
     level: 1,
+    ideas: ["aktiopotentiaalin vaiheet"],
     prompt: "Järjestä aktiopotentiaalin vaiheet.",
     items: [
       "Lepojännite noin −70 mV",
@@ -269,6 +284,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 1,
+    ideas: ["konvergenssi"],
     prompt: "Mitä konvergenssi tarkoittaa hermoston tiedonvälityksessä?",
     options: [
       "Monen hermosolun tieto yhtyy yhteen hermosoluun",
@@ -286,6 +302,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 1,
+    ideas: ["gliasolu"],
     prompt: "Mitä gliasolut tekevät?",
     options: [
       "Huoltavat hermosoluja ja muodostavat myeliinitupen",
@@ -303,6 +320,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "tf",
     level: 1,
+    ideas: ["kemiallinen synapsi"],
     prompt: "Kemiallisessa synapsissa tieto kulkee vain yhteen suuntaan, presynaptisesta hermosolusta postsynaptiseen.",
     answer: true,
     explanation:
@@ -314,6 +332,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "order",
     level: 2,
+    ideas: ["kemiallinen synapsi"],
     prompt: "Järjestä kemiallisen synaptisen siirron vaiheet.",
     items: [
       "Aktiopotentiaali saapuu presynaptisen aksonin päätteeseen",
@@ -331,6 +350,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 2,
+    ideas: ["eksitaatio, inhibitio ja summaatio"],
     prompt: "Inhibitorinen välittäjäaine sitoutuu postsynaptisen hermosolun reseptoreihin. Mitä solun kalvojännitteelle tapahtuu?",
     options: [
       "Se muuttuu negatiivisemmaksi, kauemmas laukeamiskynnyksestä (IPSP)",
@@ -348,6 +368,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "tf",
     level: 2,
+    ideas: ["eksitaatio, inhibitio ja summaatio"],
     prompt: "EPSP:t ja IPSP:t noudattavat kaikki-tai-ei-mitään-periaatetta samoin kuin aktiopotentiaali.",
     answer: false,
     explanation:
@@ -359,6 +380,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 2,
+    ideas: ["aktiopotentiaalin vaiheet"],
     prompt: "Mikä on refraktääriajan merkitys?",
     options: [
       "Se estää impulssia kääntymästä takaisin ja rajoittaa laukeamistiheyttä",
@@ -376,6 +398,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 2,
+    ideas: ["lepojännite"],
     prompt: "Miksi aivot kuluttavat suhteessa paljon energiaa, noin viidenneksen koko elimistön perusenergiankulutuksesta?",
     options: [
       "Ionipumput ylläpitävät jatkuvasti ionien epätasaista jakaumaa solukalvon yli",
@@ -393,6 +416,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "mc",
     level: 3,
+    ideas: ["eksitaatio, inhibitio ja summaatio", "laukeamiskynnys ja kaikki tai ei mitään -periaate"],
     prompt:
       "Hermosoluun saapuu yhtä aikaa kaksi heikkoa EPSP:tä eri dendriiteistä. Kumpikaan yksin ei riittäisi laukaisemaan solua. Mitä voi tapahtua?",
     options: [
@@ -411,6 +435,7 @@ const questions: Question[] = [
     topic: "hermosolu",
     type: "open",
     level: 3,
+    ideas: ["eksitaatio, inhibitio ja summaatio", "laukeamiskynnys ja kaikki tai ei mitään -periaate"],
     prompt:
       "Selitä, miten hermosolu ”päättää”, laukeaako se. Käytä käsitteitä EPSP, IPSP, summaatio ja laukeamiskynnys.",
     modelAnswer:

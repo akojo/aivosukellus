@@ -2,6 +2,8 @@
 // `getBank` callable and the open questions' rubrics are read by `gradeAnswer`,
 // so this file is the single contract between content, server and client.
 
+import type { Idea } from "./ideas.js";
+
 export type TopicId =
   | "opiskelu"
   | "anatomia"
@@ -40,6 +42,8 @@ interface QuestionBase {
   topic: TopicId;
   /** 1 = basic fact, 2 = understanding, 3 = application/comparison. */
   level: 1 | 2 | 3;
+  /** The ideas in ideas.ts that the question asks about; what a student needs to answer it, not what its wrong options mention. */
+  ideas: Idea[];
   /** The question as shown to the student, in Finnish. */
   prompt: string;
   /** Shown after answering: why the answer is what it is, 1-3 sentences. */
@@ -59,7 +63,10 @@ export interface McQuestion extends QuestionBase {
   correct: number;
 }
 
-/** True/false statement; `prompt` is the statement. */
+/**
+ * True/false statement; `prompt` is the statement. Don't add new ones: a coin
+ * flip gets half of them right, so they say little about what the student knows.
+ */
 export interface TfQuestion extends QuestionBase {
   type: "tf";
   answer: boolean;

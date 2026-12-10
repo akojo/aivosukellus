@@ -24,6 +24,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "mc",
     level: 1,
+    ideas: ["neuromodulatoriset tumakkeet ja niiden välittäjäaineet"],
     prompt: "Mikä rooli on aivorungon noradrenaliinijärjestelmällä (esim. locus coeruleus)?",
     options: [
       "Se säätelee vireystilaa laajasti eri aivoalueilla",
@@ -41,6 +42,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "match",
     level: 1,
+    ideas: ["neuromodulatoriset tumakkeet ja niiden välittäjäaineet"],
     prompt: "Yhdistä tumake tai aivoalue välittäjäaineeseen, jota sen neuromodulatoriset hermosolut käyttävät.",
     pairs: [
       ["Locus coeruleus (LC)", "Noradrenaliini"],
@@ -58,6 +60,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "tf",
     level: 1,
+    ideas: ["diffuusit neuromodulatoriset järjestelmät"],
     prompt:
       "Uni–valverytmin sekä mielialan, tunnetilan ja vireystilan vaihtelut välittyvät diffuusien neuromodulatoristen järjestelmien kautta.",
     answer: true,
@@ -70,6 +73,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "mc",
     level: 1,
+    ideas: ["diffuusit neuromodulatoriset järjestelmät"],
     prompt: "Mikä kuvaa parhaiten diffuusien neuromodulatoristen järjestelmien rakennetta?",
     options: [
       "Muutamasta tumakkeesta lähtevät säikeet haarautuvat laajalle aivoihin",
@@ -87,6 +91,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "mc",
     level: 2,
+    ideas: ["uni–valvekytkin"],
     prompt: "Mikä on hypotalamuksen ventrolateraalisen preoptisen tumakkeen (VLPO) tehtävä?",
     options: [
       "Se edistää unta estämällä vireyttä ylläpitäviä järjestelmiä",
@@ -104,6 +109,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "mc",
     level: 2,
+    ideas: ["palkkion ennustevirhe"],
     prompt: "Mitä dopamiinihermosolujen vaihtelevan aktiivisuuden on havaittu viestivän?",
     options: [
       "Virheitä palkkioita koskevissa ennusteissa",
@@ -121,6 +127,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "open",
     level: 2,
+    ideas: ["neuromodulatoriset tumakkeet ja niiden välittäjäaineet", "diffuusit neuromodulatoriset järjestelmät"],
     prompt:
       "Kuvaile locus coeruleus -noradrenaliinijärjestelmä: missä se sijaitsee, mihin se projisoi ja mitä se säätelee?",
     modelAnswer:
@@ -140,6 +147,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "open",
     level: 2,
+    ideas: ["diffuusit neuromodulatoriset järjestelmät"],
     prompt:
       "Miten diffuusit neuromodulatoriset järjestelmät eroavat ”tavallisista” sensorisista radoista? Vastaa omin sanoin: mitä ne säätelevät, miten laaja-alaisesti ne projisoivat ja miksi niihin vaikuttava lääke muuttaa koko hermoston tilaa?",
     modelAnswer:
@@ -159,6 +167,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "mc",
     level: 3,
+    ideas: ["uni–valvekytkin", "narkolepsia"],
     prompt:
       "Potilaalta on tuhoutunut suurin osa lateraalisen hypotalamuksen oreksiini- eli hypokretiinihermosoluista. Mitä häiriötä tämä vastaa?",
     options: ["Narkolepsiaa", "Parkinsonin tautia", "Kortikaalista sokeutta", "Optista ataksiaa"],
@@ -172,6 +181,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "tf",
     level: 3,
+    ideas: ["neuromodulatoriset tumakkeet ja niiden välittäjäaineet"],
     prompt:
       "Aivoihin pääsevien ensimmäisen polven antihistamiinien väsyttävä sivuvaikutus selittyy sillä, että histamiinia käyttävät hermosolut edistävät valveillaoloa.",
     answer: true,
@@ -184,6 +194,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "mc",
     level: 3,
+    ideas: ["uni–valvekytkin"],
     prompt:
       "Valveillaoloa edistävät ja unta edistävät hermosoluryhmät estävät toisiaan. Mikä on tämän järjestelyn seuraus?",
     options: [
@@ -202,6 +213,7 @@ const questions: Question[] = [
     topic: "neuromodulaatio",
     type: "open",
     level: 3,
+    ideas: ["uni–valvekytkin"],
     prompt: "Selitä, miten aivot siirtyvät valveesta uneen. Mitkä järjestelmät ylläpitävät valvetta ja miten uni saa ne hiljenemään?",
     modelAnswer:
       "Valvetta ylläpitävät useat aivorungon, hypotalamuksen ja etuaivojen tyviosan järjestelmät (esim. noradrenaliini, histamiini, asetyylikoliini ja oreksiini), jotka aktivoivat talamusta ja aivokuorta. Unta edistävät hypotalamuksen preoptisen alueen (VLPO) GABA- ja galaniinihermosolut, jotka estävät näitä vireysjärjestelmiä. Koska valve- ja unijärjestelmät estävät toisiaan, siirtymä tapahtuu kytkimen tavoin ja tila pysyy vakaana; oreksiinihermosolut vakauttavat kytkintä.",

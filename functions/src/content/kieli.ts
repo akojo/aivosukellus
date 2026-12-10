@@ -15,6 +15,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "mc",
     level: 1,
+    ideas: ["kielen tunnusmerkit"],
     prompt: "Mikä erottaa kielen muusta viestinnästä?",
     options: [
       "Sanat ja niiden järjestämistä ohjaavat systemaattiset säännöt",
@@ -32,6 +33,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "match",
     level: 1,
+    ideas: ["kielen rakenneyksiköt"],
     prompt: "Yhdistä kielen rakenneosa ja sen kuvaus.",
     pairs: [
       ["Leksikko", "Kielen sanasto"],
@@ -49,6 +51,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "tf",
     level: 1,
+    ideas: ["kielen kehitys"],
     prompt:
       "Vauvat erottavat aluksi kaikkien ihmiskielten äänteitä, mutta noin vuoden iässä he erottavat enää lähinnä ympäristönsä kielissä käytettyjä foneemeja.",
     answer: true,
@@ -61,6 +64,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "mc",
     level: 1,
+    ideas: ["kielen aivoalueet ja afasiat"],
     prompt: "Missä Brocan alue sijaitsee, ja mihin se liittyy?",
     options: [
       "Otsalohkossa; se on keskeinen puheen tuottamisessa",
@@ -78,6 +82,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "mc",
     level: 2,
+    ideas: ["kielen kehitys"],
     prompt: "Mikä havainto viittaa siihen, että jokeltelu (babbling) ei ole vauvalle ensisijaisesti yritys viestiä?",
     options: [
       "Vauvat jokeltelevat yksin yhtä paljon kuin hoitajan seurassa",
@@ -95,6 +100,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "mc",
     level: 2,
+    ideas: ["kielen kehitys"],
     prompt:
       "Englantia oppiva lapsi sanoo ”three mouses” (oikea muoto mice) ja ”two gooses” (oikea muoto geese). Mitä tällainen ylisäännöllistäminen (overgeneralization) kertoo lapsen kielitaidosta?",
     options: [
@@ -113,6 +119,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "mc",
     level: 2,
+    ideas: ["Chomskyn kielen omaksumisen teoria"],
     prompt:
       "Skinnerin (1957) mukaan kieli opitaan vahvistamisen avulla, Chomskyn (1965) mukaan kielen omaksumisen mekanismit ovat biologisesti määräytyneitä. Mikä havainto tukee Chomskyn näkemystä?",
     options: [
@@ -131,6 +138,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "open",
     level: 2,
+    ideas: ["kriittinen kausi ja Genien tapaus"],
     prompt:
       "Mitä kielen omaksumisen kriittinen kausi (critical period) tarkoittaa? Miten Genien tapaus liittyy siihen?",
     modelAnswer:
@@ -150,6 +158,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "tf",
     level: 2,
+    ideas: ["kielellinen determinismi"],
     prompt:
       "Papua-Uuden-Guinean danikansan kielessä on vain kaksi värisanaa (vaalea ja tumma), ja siksi he erottavat värejä selvästi huonommin kuin englanninpuhujat.",
     answer: false,
@@ -162,6 +171,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "mc",
     level: 3,
+    ideas: ["kielellinen determinismi"],
     prompt:
       "Mikä seuraavista tuloksista tukee ajatusta, että kieli vaikuttaa ajatteluun (kielellinen determinismi, linguistic determinism)?",
     options: [
@@ -180,6 +190,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "mc",
     level: 3,
+    ideas: ["kielen aivoalueet ja afasiat"],
     prompt:
       "Aivoinfarktin jälkeen potilaan puhe on sujuvaa ja rytmiltään normaalia mutta sisällöltään merkityksetöntä. Hän ei ymmärrä puhetta eikä huomaa omia virheitään. Mikä alue on todennäköisimmin vaurioitunut?",
     options: [
@@ -198,6 +209,7 @@ const questions: Question[] = [
     topic: "kieli",
     type: "open",
     level: 3,
+    ideas: ["kielen aivoalueet ja afasiat"],
     prompt:
       "Vertaa Brocan ja Wernicken afasiaa klassisen afasiamallin mukaan: missä vaurio on, millaista puhe on ja miten puheen ymmärtäminen säilyy?",
     modelAnswer:

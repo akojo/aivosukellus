@@ -51,6 +51,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "mc",
     level: 1,
+    ideas: ["valveillaolo ja tietoisuus sisällöistä"],
     prompt: "Tietoisuudella on kaksi pääkomponenttia. Mitkä ne ovat?",
     options: [
       "Valveillaolo ja tietoisuus sisällöistä",
@@ -68,6 +69,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "mc",
     level: 1,
+    ideas: ["unen säätely: vuorokausirytmi ja unipaine"],
     prompt: "Missä sijaitsee elimistön keskeinen biologinen kello, ja mikä ensisijaisesti tahdistaa sen vuorokauden kiertoon?",
     options: [
       "Hypotalamuksen suprakiasmaattisessa tumakkeessa; tahdistajana valo",
@@ -85,6 +87,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "tf",
     level: 1,
+    ideas: ["unen säätely: vuorokausirytmi ja unipaine"],
     prompt: "Valo lisää käpyrauhasen melatoniinin eritystä, ja pimeys vähentää sitä.",
     answer: false,
     explanation:
@@ -96,6 +99,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "match",
     level: 1,
+    ideas: ["univaiheet ja unisykli"],
     prompt: "Yhdistä univaihe tai siirtymä sille tyypilliseen EEG:n tai kehon piirteeseen.",
     pairs: [
       ["Nukahtaminen (siirtymä N1:een)", "Alfarytmi vaimenee"],
@@ -112,6 +116,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "mc",
     level: 2,
+    ideas: ["unen säätely: vuorokausirytmi ja unipaine"],
     prompt: "Mitä Borbélyn kaksiprosessimalli (two-process model) sanoo unen säätelystä?",
     options: [
       "Homeostaattinen unipaine (S) ja vuorokausirytmi (C) säätelevät unta yhdessä",
@@ -129,6 +134,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "tf",
     level: 2,
+    ideas: ["univaiheet ja unisykli"],
     prompt:
       "Yön aikana käydään läpi noin 4–6 unisykliä, joista kukin kestää keskimäärin noin 90 minuuttia, ja yön alkupuolella on eniten hidasaaltounta, loppupuolella eniten REM-unta.",
     answer: true,
@@ -141,6 +147,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "mc",
     level: 2,
+    ideas: ["unen säätely: vuorokausirytmi ja unipaine"],
     prompt:
       "Van Dongen ym. (2003) rajoittivat terveiden aikuisten unen 6 tai 4 tuntiin yössä 14 vuorokauden ajaksi. Mitä univelasta havaittiin?",
     options: [
@@ -159,6 +166,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "mc",
     level: 2,
+    ideas: ["aktivaatio–synteesiteoria"],
     prompt: "Mitä aktivaatio–synteesiteoria (activation-synthesis) alkuperäisessä muodossaan väitti unista?",
     options: [
       "Unet ovat aivokuoren tulkintaa REM-unen aikaisesta aivorungon aktivaatiosta",
@@ -176,6 +184,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "open",
     level: 2,
+    ideas: ["muistin konsolidaatio", "unen tehtävät"],
     prompt: "Esittele kaksi tutkimukseen perustuvaa selitystä sille, miksi nukumme. Mitä kumpikin väittää unen aikana tapahtuvan?",
     modelAnswer:
       "Muistin vahvistumisen (konsolidaation) mukaan uni optimoi juuri opitun tiedon vahvistumisen: hidasaaltounessa hitaat oskillaatiot, unisukkulat ja hippokampuksen ripplet koordinoivat hippokampuksesta riippuvien muistojen uudelleenaktivointia ja siirtoa aivokuorelle. Synaptisen homeostaasin hypoteesin (SHY) mukaan valveilla oppiminen vahvistaa synapseja yhä enemmän, ja uni palauttaa synaptisen tasapainon. Kolmannen selityksen mukaan uni puhdistaa aivoja: hiirillä solujen välitila kasvoi unessa noin 60 %, ja esimerkiksi beeta-amyloidi poistui nopeammin.",
@@ -194,6 +203,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "open",
     level: 2,
+    ideas: ["uniapnea"],
     prompt: "Mitä uniapnea on? Selitä obstruktiivisen ja sentraalisen uniapnean ero ja kerro, miten CPAP-laite auttaa.",
     modelAnswer:
       "Uniapneassa nukkujan hengitys katkeaa toistuvasti 10–20 sekunniksi tai pidemmäksi aikaa, mikä aiheuttaa lyhyitä heräämisiä ja päiväaikaista väsymystä, vaikka ihminen ei itse yleensä huomaa katkoksia. Obstruktiivisessa uniapneassa ylähengitystiet tukkeutuvat osittain tai kokonaan unen aikana, sentraalisessa taas aivoista hengitystä säätelevät signaalit häiriintyvät. CPAP-laite puhaltaa maskin kautta ilmaa hengitysteihin ja pitää ne auki.",
@@ -212,6 +222,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "tf",
     level: 3,
+    ideas: ["unissakävely"],
     prompt: "Unissakävely tapahtuu tyypillisesti REM-unen aikana, kun nukkuja toteuttaa unensa sisältöä.",
     answer: false,
     explanation:
@@ -223,6 +234,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "mc",
     level: 3,
+    ideas: ["REM-unen lihasatonia ja sen häiriö"],
     prompt:
       "Iäkäs mies potkii, lyö ja huutaa unissaan ja on vahingossa satuttanut puolisoaan. Unilaboratoriossa hänen lihaksensa ovat aktiivisia REM-unen aikana. Mistä on todennäköisimmin kyse?",
     options: [
@@ -241,6 +253,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "mc",
     level: 3,
+    ideas: ["narkolepsia", "REM-unen lihasatonia ja sen häiriö"],
     prompt:
       "Narkolepsiaa sairastavan lihakset lamaantuvat yhtäkkiä kesken päivän, mutta hän pysyy koko ajan tietoisena. Miten tämä katapleksia selittyy?",
     options: [
@@ -259,6 +272,7 @@ const questions: Question[] = [
     topic: "uni",
     type: "open",
     level: 3,
+    ideas: ["unettomuus ja CBT-I"],
     prompt: "Miksi unettomuus (insomnia) voi ylläpitää itseään? Mikä on kroonisen unettomuuden ensisijainen hoito aikuisilla, mitä siihen kuuluu, ja milloin lääkehoitoa harkitaan?",
     modelAnswer:
       "Unettomuudessa huoli nukahtamisesta lisää ahdistusta ja kiihtymystä, mikä vaikeuttaa nukahtamista entisestään, joten syntyy itseään ylläpitävä kierre. Kroonisen unettomuuden ensisijainen hoito on unettomuuden kognitiivis-behavioraalinen terapia (CBT-I). Siinä yhdistetään esimerkiksi rentoutusta, tietoa unesta ja kognitiivisia menetelmiä, joilla korjataan uneen liittyviä virheellisiä uskomuksia ja toimimattomia ajatuksia. Hoidon jälkeen nukahtaminen nopeutuu, unta kertyy enemmän ja yöllisiä heräämisiä on vähemmän. Lääkehoitoa harkitaan, kun CBT-I ei auta riittävästi tai sitä ei ole saatavilla.",

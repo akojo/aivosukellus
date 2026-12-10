@@ -14,6 +14,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "mc",
     level: 1,
+    ideas: ["aivojen sikiökehityksen vaiheet"],
     prompt: "Mistä alkion kudoksesta hermosto kehittyy?",
     options: [
       "Uloimmasta alkiokerroksesta (ektodermista)",
@@ -31,6 +32,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "mc",
     level: 1,
+    ideas: ["synapsien muodostus ja karsinta"],
     prompt: "Mitä synaptogeneesi tarkoittaa?",
     options: [
       "Soluliitosten eli synapsien muodostumista",
@@ -48,6 +50,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "tf",
     level: 1,
+    ideas: ["synapsien muodostus ja karsinta"],
     prompt: "Ohjelmoitu solukuolema on normaali osa hermoston kehitystä.",
     answer: true,
     explanation:
@@ -59,6 +62,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "tf",
     level: 1,
+    ideas: ["synapsien muodostus ja karsinta"],
     prompt:
       "Aivokuoressa synapseja muodostuu varhaislapsuudessa enemmän kuin lopulta tarvitaan, ja osa niistä karsiutuu myöhemmin lapsuudessa ja nuoruudessa.",
     answer: true,
@@ -71,6 +75,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "mc",
     level: 1,
+    ideas: ["aivojen sikiökehityksen vaiheet"],
     prompt: "Mitä etuaivoista (prosencephalon) kehittyy?",
     options: [
       "Isoaivot ja väliaivot",
@@ -88,6 +93,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "order",
     level: 2,
+    ideas: ["aivojen sikiökehityksen vaiheet"],
     prompt: "Järjestä aivojen sikiökehityksen vaiheet oikeaan järjestykseen.",
     items: [
       "Uloin alkiokerros poimuttuu ja kuroutuu hermostoputkeksi",
@@ -104,6 +110,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "mc",
     level: 2,
+    ideas: ["aivokuoren kerrosten muodostuminen"],
     prompt: "Missä järjestyksessä aivokuoren kerrokset syntyvät, kun uudet hermosolut vaeltavat paikoilleen?",
     options: [
       "Syvimmät ensin: L6 → L5 → L4 → L3 → L2",
@@ -121,6 +128,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "mc",
     level: 2,
+    ideas: ["aivokuoren kerrosten muodostuminen"],
     prompt:
       "Mikä määrittää ventrikulaarialueella syntyvän solun tyypin (eksitatorinen vai inhibitorinen) ja sen, mihin aivokuoren kerrokseen se päätyy?",
     options: [
@@ -139,6 +147,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "open",
     level: 2,
+    ideas: ["hermosolujen vaellus", "synapsien muodostus ja karsinta", "aivoalueiden eriaikainen kypsyminen ja myelinaatio"],
     prompt: "Kuvaile hermoston kehityksen perustapahtumat pääpiirteissään.",
     modelAnswer:
       "Ensin solut jakautuvat nopeasti, ja syntyy aivojen aihio eli hermostoputki. Hermostoputken sisäpinnalla syntyneet solut vaeltavat kohdealueilleen ja erilaistuvat eri tyyppisiksi hermosoluiksi. Solut kasvattavat tuoja- ja viejähaarakkeita ja muodostavat synapseja, minkä jälkeen soluja ja liitoksia karsitaan ohjelmoidun solukuoleman ja aktiivisuuden perusteella. Lisäksi aksonien ympärille muodostuu impulssin kulkua nopeuttava myeliinituppi.",
@@ -157,6 +166,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "mc",
     level: 3,
+    ideas: ["synapsien muodostus ja karsinta"],
     prompt: "Mikä seuraavista kuvaa parhaiten, miten kehittyvän hermoston alustavat kytkennät hienosäätyvät?",
     options: [
       "Spontaani ja aistien tuottama aktiivisuus muovaa yhteyksiä ja karsii niitä",
@@ -174,6 +184,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "open",
     level: 3,
+    ideas: ["hermosolujen vaellus"],
     prompt:
       "Vertaa säteittäistä ja tangentiaalista vaellusta: mistä mihin solut liikkuvat, ja mitä niiden avulla liikkuvat?",
     modelAnswer:
@@ -193,6 +204,7 @@ const questions: Question[] = [
     topic: "kehitys",
     type: "open",
     level: 3,
+    ideas: ["aivoalueiden eriaikainen kypsyminen ja myelinaatio", "synapsien muodostus ja karsinta"],
     prompt:
       "Huttenlocher ja Dabholkar (1997) havaitsivat, että synapsitiheys saavuttaa huippunsa kuuloaivokuorella noin 3 kuukauden iässä mutta otsalohkon etuosassa vasta 15 kuukauden iän jälkeen, ja että karsinta jatkuu otsalohkon etuosassa nuoruusiän puoliväliin. Mitä tämä kertoo aivojen kehityksestä?",
     modelAnswer:

@@ -11,6 +11,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "mc",
     level: 1,
+    ideas: ["algoritmi ja heuristiikka"],
     prompt: "Mikä on algoritmi ongelmanratkaisussa?",
     options: [
       "Vaiheittainen ratkaisukaava, joka johtaa varmasti oikeaan lopputulokseen",
@@ -28,6 +29,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "tf",
     level: 1,
+    ideas: ["algoritmi ja heuristiikka"],
     prompt:
       "Heuristiikka on mentaalinen oikotie, joka säästää aikaa ja vaivaa, mutta toisin kuin tarkasti noudatettu algoritmi se ei takaa oikeaa tai parasta ratkaisua.",
     answer: true,
@@ -40,6 +42,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "match",
     level: 1,
+    ideas: ["saatavuus-, edustavuus- ja ankkurointiheuristiikka", "vahvistus- ja jälkiviisausvinouma"],
     prompt: "Yhdistä päätöksenteon vinouma tai heuristiikka ja sen kuvaus.",
     pairs: [
       ["Ankkurointi (anchoring)", "Takertuminen yhteen tietoon, esim. lukuun"],
@@ -57,6 +60,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "mc",
     level: 2,
+    ideas: ["taaksepäin työskentely"],
     prompt:
       "Haluat olla häissä klo 15.30, ja ajomatka kestää ilman ruuhkaa 2,5 tuntia. Lasket lähtöajan tavoitteesta käsin ja lisäät varaa ruuhkalle. Mitä ongelmanratkaisun strategiaa käytät?",
     options: [
@@ -75,6 +79,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "mc",
     level: 2,
+    ideas: ["ajattelun lukkiutuminen ja funktionaalinen kiintyminen"],
     prompt:
       "Huoneessa on neljä ovea. Ovi, josta olet aina kulkenut, on nyt lukossa, mutta yrität sitkeästi avata juuri sitä, vaikka kolme muuta ovea on auki. Mikä ongelmanratkaisun este on kyseessä?",
     options: [
@@ -93,6 +98,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "mc",
     level: 2,
+    ideas: ["ajattelun lukkiutuminen ja funktionaalinen kiintyminen"],
     prompt:
       "Dunckerin (1945) kynttiläongelmassa kynttilä piti kiinnittää seinään pöydällä olevien tulitikkujen ja nastarasian avulla niin, ettei vahaa valu pöydälle. Mikä on ratkaisu, ja mikä sen löytämistä vaikeuttaa?",
     options: [
@@ -111,6 +117,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "tf",
     level: 2,
+    ideas: ["ajattelun lukkiutuminen ja funktionaalinen kiintyminen"],
     prompt:
       "Funktionaalista kiintymistä esiintyy vain teollistuneissa kulttuureissa, joissa ihmiset ovat tottuneet erikoistuneisiin työvälineisiin.",
     answer: false,
@@ -123,6 +130,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "open",
     level: 2,
+    ideas: ["algoritmi ja heuristiikka"],
     prompt:
       "Selitä algoritmin ja heuristiikan ero. Mitä hyötyä ja haittaa heuristiikoista on? Anna kummastakin esimerkki.",
     modelAnswer:
@@ -142,6 +150,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "mc",
     level: 3,
+    ideas: ["saatavuus-, edustavuus- ja ankkurointiheuristiikka"],
     prompt:
       "Yhdeltä ryhmältä kysytään ensin, onko erään kaupungin asukasluku yli vai alle 900 000, toiselta, onko se yli vai alle 90 000. Sen jälkeen kaikki antavat oman arvionsa, ja ensimmäisen ryhmän arviot ovat selvästi suurempia. Mikä ilmiö selittää eron?",
     options: [
@@ -160,6 +169,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "mc",
     level: 3,
+    ideas: ["saatavuus-, edustavuus- ja ankkurointiheuristiikka"],
     prompt:
       "Arvioit, kumpi kuolinsyy on yleisempi, sen perusteella, kuinka helposti mieleesi tulee esimerkkejä kummastakin. Mitä heuristiikkaa käytät, ja mikä on sen riski?",
     options: [
@@ -178,6 +188,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "mc",
     level: 3,
+    ideas: ["saatavuus-, edustavuus- ja ankkurointiheuristiikka"],
     prompt:
       "Päivystyksen hoitaja tunnistaa sydänkohtauksen tehokkaammin miespotilaalta kuin naispotilaalta, koska hänen tiedostamaton mielikuvansa sydänkohtauspotilaasta on mies. Mikä harha tässä toimii?",
     options: [
@@ -196,6 +207,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "open",
     level: 3,
+    ideas: ["vahvistus- ja jälkiviisausvinouma"],
     prompt:
       "Selitä vahvistusvinouma (confirmation bias) ja jälkiviisausvinouma (hindsight bias) esimerkein. Mitä yhteistä niillä on?",
     modelAnswer:
@@ -215,6 +227,7 @@ const questions: Question[] = [
     topic: "ongelmanratkaisu",
     type: "open",
     level: 3,
+    ideas: ["saatavuus-, edustavuus- ja ankkurointiheuristiikka", "algoritmi ja heuristiikka"],
     prompt:
       "Tversky ja Kahneman (1974) kuvasivat kolme epävarmuuden vallitessa käytettyä arviointiheuristiikkaa. Nimeä ne ja selitä, miksi heuristiikat ovat samanaikaisesti hyödyllisiä ja virhealttiita.",
     modelAnswer:

@@ -12,6 +12,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "mc",
     level: 1,
+    ideas: ["hermoston jaottelu"],
     prompt: "Mitkä ovat ääreishermoston kaksi pääosaa?",
     options: [
       "Somaattinen ja autonominen hermosto",
@@ -29,6 +30,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "mc",
     level: 1,
+    ideas: ["aivohermot", "selkäydinhermot ja dermatomit"],
     prompt: "Kuinka monta aivohermoparia ja selkäydinhermoparia ihmisellä on?",
     options: [
       "12 aivohermoparia ja 31 selkäydinhermoparia",
@@ -46,6 +48,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "tf",
     level: 1,
+    ideas: ["hermosolujen toiminnalliset tyypit"],
     prompt:
       "Somaattisen hermoston afferentit hermot vievät toimintakäskyjä keskushermostosta lihaksiin.",
     answer: false,
@@ -58,6 +61,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "mc",
     level: 1,
+    ideas: ["selkäydinhermot ja dermatomit"],
     prompt: "Mitä dermatomi tarkoittaa?",
     options: [
       "Ihoaluetta, jolta tietty selkäydinhermo tuo aistitietoa",
@@ -75,6 +79,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "match",
     level: 2,
+    ideas: ["aivohermot"],
     prompt: "Yhdistä aivohermo ja sen tehtävä.",
     pairs: [
       ["I hajuhermo", "Haju"],
@@ -92,6 +97,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "mc",
     level: 2,
+    ideas: ["aivohermot"],
     prompt: "Mitkä kolme aivohermoa ovat puhtaasti sensorisia?",
     options: [
       "I hajuhermo, II näköhermo ja VIII kuulo-tasapainohermo",
@@ -109,6 +115,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "mc",
     level: 2,
+    ideas: ["sympaattinen ja parasympaattinen hermosto"],
     prompt: "Mikä seuraavista on sympaattisen hermoston aktivoitumisen tyypillinen vaikutus?",
     options: [
       "Syke kiihtyy, ja ruoansulatuskanavan verenkierto vähenee",
@@ -126,6 +133,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "tf",
     level: 2,
+    ideas: ["hermoston jaottelu"],
     prompt: "Autonominen hermosto koostuu pelkästään efferenteistä eli sisäelimiin käskyjä vievistä hermoista.",
     answer: false,
     explanation:
@@ -137,6 +145,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "open",
     level: 2,
+    ideas: ["hermoston jaottelu"],
     prompt:
       "Vertaa somaattista ja autonomista hermostoa: mitä kumpikin säätelee, ja ovatko niiden toiminnot tahdonalaisia?",
     modelAnswer:
@@ -156,6 +165,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "open",
     level: 2,
+    ideas: ["sympaattinen ja parasympaattinen hermosto"],
     prompt:
       "Mitä tarkoittaa, että sympaattinen ja parasympaattinen hermosto ovat vastakkaisvaikutuksisia? Anna esimerkki.",
     modelAnswer:
@@ -175,6 +185,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "mc",
     level: 3,
+    ideas: ["aivohermot"],
     prompt:
       "Potilaan poskessa on tunnoton ihoalue, mutta hän pystyy liikuttamaan kasvojaan ja ilmehtimään normaalisti. Mikä aivohermo on todennäköisimmin vaurioitunut?",
     options: [
@@ -193,6 +204,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "mc",
     level: 3,
+    ideas: ["sympaattinen ja parasympaattinen hermosto"],
     prompt:
       "Säikähdät, sydämesi hakkaa ja kämmenesi hikoavat. Kun vaara on ohi, syke palautuu lepotasolle. Mitkä hermoston osat ovat pääosassa näissä kahdessa vaiheessa?",
     options: [
@@ -211,6 +223,7 @@ const questions: Question[] = [
     topic: "aarihermosto",
     type: "open",
     level: 3,
+    ideas: ["selkäydinhermot ja dermatomit"],
     prompt:
       "Selkäydinhermot sisältävät sekä sensorisia että motorisia aksoneita. Mitä seuraa, jos yksi selkäydinhermo katkeaa? Perustele.",
     modelAnswer:

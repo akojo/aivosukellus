@@ -22,6 +22,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "match",
     level: 1,
+    ideas: ["EEG", "fMRI ja BOLD-signaali", "DTI", "PET"],
     prompt: "Yhdistä menetelmä ja sen pääasiallinen mitattava ilmiö.",
     pairs: [
       ["EEG", "Aivojen sähköinen toiminta jännite-eroina ajan funktiona"],
@@ -38,6 +39,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "mc",
     level: 1,
+    ideas: ["MEG"],
     prompt: "Mitä magnetoenkefalografia (MEG) mittaa?",
     options: [
       "Hermosolujen sähkövirtojen synnyttämää magneettikenttää",
@@ -55,6 +57,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "match",
     level: 1,
+    ideas: ["PET"],
     prompt: "PET-kuvauksessa mitattava asia riippuu merkkiaineesta. Yhdistä merkkiaine ja kohde, johon se sitoutuu.",
     pairs: [
       ["[11C]karfentaniili", "Opioidireseptorit"],
@@ -70,6 +73,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "tf",
     level: 1,
+    ideas: ["fMRI ja BOLD-signaali", "rakenteelliset ja toiminnalliset kuvantamismenetelmät"],
     prompt: "fMRI on rakenteellinen menetelmä: se kuvaa aivojen anatomiaa samaan tapaan kuin tavallinen MRI-kuva.",
     answer: false,
     explanation:
@@ -81,6 +85,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "mc",
     level: 2,
+    ideas: ["EEG"],
     prompt: "Mistä pään pinnalta mitattava EEG-signaali pääosin syntyy?",
     options: [
       "Pyramidisolujen samanaikaisista postsynaptisista potentiaaleista",
@@ -98,6 +103,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "mc",
     level: 2,
+    ideas: ["fMRI ja BOLD-signaali"],
     prompt: "Miksi aktivoituneen aivoalueen BOLD-signaali fMRI:ssä voimistuu?",
     options: [
       "Hapekasta verta tulee yli tarpeen, joten deoksihemoglobiinia on vähemmän",
@@ -115,6 +121,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "mc",
     level: 2,
+    ideas: ["fMRI ja BOLD-signaali"],
     prompt: "Miksi fMRI:n ajallinen tarkkuus on huono, vaikka sen paikallinen tarkkuus on hyvä?",
     options: [
       "Se mittaa hidasta verenkiertovastetta, joka seuraa hermotoimintaa viiveellä",
@@ -132,6 +139,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "tf",
     level: 2,
+    ideas: ["aktivaation korrelatiivisuus kuvantamistutkimuksissa"],
     prompt: "Jos aivoalue aktivoituu kuvantamistutkimuksessa tehtävän aikana, tämä osoittaa, että alue on välttämätön kyseiselle toiminnolle.",
     answer: false,
     explanation:
@@ -143,6 +151,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "open",
     level: 2,
+    ideas: ["DTI", "rakenteelliset ja toiminnalliset kuvantamismenetelmät"],
     prompt: "Miksi DTI luokitellaan rakenteelliseksi menetelmäksi, vaikka se mittaa diffuusiota, joka on dynaaminen ilmiö?",
     modelAnswer:
       "DTI mittaa vesimolekyylien satunnaisen liikkeen suuntaa ja nopeutta. Valkeassa aineessa aksonit ja myeliini rajoittavat liikettä niin, että vesi liikkuu helpommin ratojen suuntaisesti. Diffuusion suunta kertoo siis kudoksen pysyvästä rakenteesta – ratojen kulusta ja eheydestä – eikä siitä, mitä aivot tekevät tehtävän aikana.",
@@ -160,6 +169,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "mc",
     level: 3,
+    ideas: ["EEG", "DTI"],
     prompt:
       "Haluat tutkia a) millisekuntitasolla, miten aivot reagoivat ääneen, ja b) missä valkean aineen radat kulkevat näkö- ja kuuloalueiden välillä. Mikä menetelmäyhdistelmä sopii parhaiten?",
     options: [
@@ -178,6 +188,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "mc",
     level: 3,
+    ideas: ["fNIRS"],
     prompt: "fNIRS ja fMRI muistuttavat toisiaan. Mikä väite niistä pitää paikkansa?",
     options: [
       "Molemmat seuraavat veren happipitoisuutta, mutta fNIRS vain aivokuoren pinnalta",
@@ -195,6 +206,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "open",
     level: 3,
+    ideas: ["EEG", "fMRI ja BOLD-signaali"],
     prompt: "Vertaa EEG:tä ja fMRI:tä ajallisen ja paikallisen tarkkuuden suhteen. Mistä erot johtuvat?",
     modelAnswer:
       "EEG mittaa hermosolujen sähköistä toimintaa suoraan, joten sen ajallinen tarkkuus on millisekuntien luokkaa, mutta signaalin alkuperää on vaikea paikantaa pään pinnalta, joten paikallinen tarkkuus on heikko. fMRI mittaa hermotoiminnan aiheuttamaa verenkierron ja veren happipitoisuuden muutosta, joka on hidas (sekunteja), joten ajallinen tarkkuus on heikko, mutta aktivaation paikka saadaan millimetrien tarkkuudella. Siksi menetelmiä käytetään toisiaan täydentäen.",
@@ -212,6 +224,7 @@ const questions: Question[] = [
     topic: "menetelmat",
     type: "open",
     level: 3,
+    ideas: ["rakenteelliset ja toiminnalliset kuvantamismenetelmät"],
     prompt:
       "Selitä ero rakenteellisten ja toiminnallisten aivokuvantamismenetelmien välillä. Luokittele MRI, fMRI, DTI, PET, EEG, MEG ja fNIRS.",
     modelAnswer:

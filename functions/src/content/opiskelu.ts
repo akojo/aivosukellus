@@ -18,6 +18,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "mc",
     level: 1,
+    ideas: ["itsensä testaaminen ja testausvaikutus"],
     prompt: "Mikä seuraavista on tehokas tapa parantaa pitkäkestoista muistia?",
     options: [
       "Kysyä itseltään luennon asioita ja vastata ulkomuistista",
@@ -35,6 +36,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "mc",
     level: 1,
+    ideas: ["itsensä testaaminen ja testausvaikutus", "hajautettu harjoittelu"],
     prompt:
       "Mitkä kaksi opiskelutekniikkaa saivat Dunloskyn ym. (2013) katsauksessa korkeimman hyödyllisyysarvion?",
     options: [
@@ -53,6 +55,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "tf",
     level: 1,
+    ideas: ["vähähyötyiset opiskelutekniikat"],
     prompt:
       "Dunloskyn ym. (2013) katsauksessa uudelleen lukeminen ja alleviivaus arvioitiin vähähyötyisiksi tekniikoiksi.",
     answer: true,
@@ -65,6 +68,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "mc",
     level: 1,
+    ideas: ["lomitettu harjoittelu"],
     prompt:
       "Mikä seuraavista tekniikoista sai Dunloskyn ym. (2013) katsauksessa keskitasoisen hyödyllisyysarvion?",
     options: [
@@ -83,6 +87,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "match",
     level: 2,
+    ideas: ["hajautettu harjoittelu", "lomitettu harjoittelu", "itsensä testaaminen ja testausvaikutus", "ymmärtämiseen tähtäävä opiskelu"],
     prompt: "Yhdistä opiskelutekniikka ja sen kuvaus.",
     pairs: [
       ["Hajautettu harjoittelu", "Opiskelu jaetaan useille kerroille pidemmälle aikavälille"],
@@ -99,6 +104,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "mc",
     level: 2,
+    ideas: ["ymmärtämiseen tähtäävä opiskelu", "itsensä testaaminen ja testausvaikutus", "hajautettu harjoittelu"],
     prompt: "Kun luet tenttiin, mikä yhdistelmä kuvastaa parhaiten hyvää strategiaa ja tekniikkaa?",
     options: [
       "Strategia: ”Osaan selittää asiat omin sanoin.” Tekniikat: itsensä testaaminen ja hajautettu harjoittelu.",
@@ -116,6 +122,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "mc",
     level: 2,
+    ideas: ["metakognitiivinen harha", "hajautettu harjoittelu", "itsensä testaaminen ja testausvaikutus"],
     prompt:
       "Jos kuitenkin käytät uudelleen lukemista, miten voit käytännössä vähentää sen aiheuttamaa metakognitiivista harhaa?",
     options: [
@@ -134,6 +141,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "tf",
     level: 2,
+    ideas: ["itsensä testaaminen ja testausvaikutus"],
     prompt:
       "Roedigerin ja Karpicken (2006) tutkimuksessa toistuva lukeminen tuotti paremman muistamisen kuin toistuva testaaminen, kun loppukoe pidettiin viikon kuluttua.",
     answer: false,
@@ -146,6 +154,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "open",
     level: 2,
+    ideas: ["metakognitiivinen harha"],
     prompt:
       "Selitä, miksi uudelleen lukeminen ja tuttuuden tunne ovat metakognition kannalta ongelmallisia.",
     modelAnswer:
@@ -164,6 +173,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "mc",
     level: 3,
+    ideas: ["metakognitiivinen harha"],
     prompt:
       "Opiskelija lukee kirjan luvun kolmesti peräkkäin ja tuntee osaavansa sen hyvin. Viikon päästä hän muistaa siitä vain vähän. Mikä selittää parhaiten hänen virhearvionsa?",
     options: [
@@ -182,6 +192,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "mc",
     level: 3,
+    ideas: ["lomitettu harjoittelu", "metakognitiivinen harha"],
     prompt:
       "Kornellin ja Bjorkin (2008) tutkimuksessa osallistujat opettelivat tunnistamaan taiteilijoita maalauksista. Saman taiteilijan maalaukset esitettiin joko peräkkäin tai sekoitettuina muiden taiteilijoiden maalauksiin. Mitä tapahtui?",
     options: [
@@ -200,6 +211,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "open",
     level: 3,
+    ideas: ["itsensä testaaminen ja testausvaikutus", "vähähyötyiset opiskelutekniikat", "metakognitiivinen harha"],
     prompt:
       "Selitä, miksi itsensä testaaminen parantaa pitkäkestoista muistamista enemmän kuin uudelleen lukeminen, vaikka uudelleen lukeminen voi tuntua tehokkaammalta.",
     modelAnswer:
@@ -219,6 +231,7 @@ const questions: Question[] = [
     topic: "opiskelu",
     type: "open",
     level: 3,
+    ideas: ["hajautettu harjoittelu", "itsensä testaaminen ja testausvaikutus", "vähähyötyiset opiskelutekniikat"],
     prompt:
       "Sinulla on kaksi viikkoa aikaa ennen tenttiä. Kuvaile Dunloskyn ym. (2013) tulosten pohjalta, miten järjestäisit lukemisen ja mitä tekniikoita käyttäisit. Perustele valintasi.",
     modelAnswer:

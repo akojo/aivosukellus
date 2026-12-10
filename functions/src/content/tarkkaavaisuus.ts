@@ -34,6 +34,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "mc",
     level: 1,
+    ideas: ["tarkkaavaisuuden neljä osa-aluetta"],
     prompt:
       "Tarkkaavaisuuden tutkimus jaetaan neljään kysymykseen: kohteiden valikointi, keskittyminen valittuihin kohteisiin, tarkkaavaisuuden jakaminen useiden tehtävien kesken ja… mikä?",
     options: [
@@ -52,6 +53,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "mc",
     level: 1,
+    ideas: ["dikoottinen kuuntelu ja cocktailkutsuilmiö"],
     prompt: "Mitä cocktailkutsuilmiö (cocktail party effect) kuvaa?",
     options: [
       "Kykyä keskittyä yhteen puhujaan hälyn keskellä muiden äänten jäädessä taustalle",
@@ -69,6 +71,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "tf",
     level: 1,
+    ideas: ["dikoottinen kuuntelu ja cocktailkutsuilmiö"],
     prompt:
       "Cherryn (1953) dikoottisen kuuntelun kokeissa koehenkilöt muistivat ei-seuratusta viestistä sen merkityksen, mutta eivät puhujan äänen fyysisiä piirteitä.",
     answer: false,
@@ -81,6 +84,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "match",
     level: 1,
+    ideas: ["valikoivan tarkkaavaisuuden mallit"],
     prompt: "Yhdistä kuulotarkkaavaisuuden malli sen keskeiseen ajatukseen.",
     pairs: [
       ["Broadbentin suodatinmalli (1958)", "Varhainen valinta fyysisten piirteiden perusteella"],
@@ -96,6 +100,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "tf",
     level: 2,
+    ideas: ["valikoivan tarkkaavaisuuden mallit"],
     prompt:
       "Broadbentin suodatinmallin mukaan viestin merkitys vaikuttaa siihen, mikä viesti valitaan tarkkaavaisuuden kohteeksi.",
     answer: false,
@@ -108,6 +113,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "mc",
     level: 2,
+    ideas: ["valikoivan tarkkaavaisuuden mallit"],
     prompt:
       "Treismanin vaimennusmallissa vaimennettu viesti pääsee läpi, jos sen aktivaatio ylittää kynnyksen. Mikä vaikuttaa kynnykseen?",
     options: [
@@ -126,6 +132,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "mc",
     level: 2,
+    ideas: ["visuaalisen tietoisuuden valikoiva ja ei-valikoiva reitti"],
     prompt:
       "Visuaalinen tietoisuus muodostuu kahden reitin kautta. Mitä ei-valikoiva reitti tuottaa?",
     options: [
@@ -144,6 +151,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "mc",
     level: 2,
+    ideas: ["tarkkaamattomuussokeus"],
     prompt:
       "Simons ja Chabris (1999) tutkivat tarkkaamattomuussokeutta (inattentional blindness) videoilla, joissa koehenkilöt tarkkailivat tapahtumia ja joissa odottamaton kohde, kuten gorilla, kulki näkymän läpi. Mikä tulosten mukaan vaikutti siihen, huomattiinko odottamaton kohde?",
     options: [
@@ -162,6 +170,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "mc",
     level: 3,
+    ideas: ["valikoivan tarkkaavaisuuden mallit", "dikoottinen kuuntelu ja cocktailkutsuilmiö"],
     prompt:
       "Juhlissa keskityt ystäväsi puheeseen etkä tiedä, mistä viereinen porukka puhuu, mutta kun joku siellä sanoo nimesi, huomaat sen heti. Mikä malli selittää tämän parhaiten, ja miksi?",
     options: [
@@ -180,6 +189,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "open",
     level: 3,
+    ideas: ["valikoivan tarkkaavaisuuden mallit"],
     prompt:
       "Vertaa Broadbentin suodatinmallia, Treismanin vaimennusmallia ja Deutschin ja Deutschin myöhäisen valinnan mallia: missä vaiheessa valinta kussakin tapahtuu, ja mikä on kunkin mallin heikkous tai vahvuus?",
     modelAnswer:
@@ -198,6 +208,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "open",
     level: 3,
+    ideas: ["jaettu tarkkaavaisuus"],
     prompt:
       "Onko jaettu tarkkaavaisuus rinnakkaista prosessointia vai kohteesta toiseen hyppimistä? Pohdi kysymystä tehtävänvaihdon ja autolla ajon aikana puhelimessa puhumisen tutkimusten valossa.",
     modelAnswer:
@@ -216,6 +227,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "tf",
     level: 2,
+    ideas: ["piirteiden yhdistämisteoria"],
     prompt:
       "Piirteiden yhdistämisteorian (feature integration theory) mukaan esineen piirteet voivat yhdistyä väärin, kun tarkkaavaisuus on muualla, jolloin syntyy virheellisiä yhdistelmiä (illusory conjunctions).",
     answer: true,
@@ -228,6 +240,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "open",
     level: 3,
+    ideas: ["piirteiden yhdistämisteoria"],
     prompt:
       "Selitä Treismanin ja Geladen (1980) piirteiden yhdistämisteorian kaksi vaihetta. Miksi punainen kohde löytyy vihreiden joukosta lähes heti, mutta punaisen pystyviivan etsiminen punaisten vaakaviivojen ja vihreiden pystyviivojen joukosta on hitaampaa?",
     modelAnswer:
@@ -247,6 +260,7 @@ const questions: Question[] = [
     topic: "tarkkaavaisuus",
     type: "mc",
     level: 3,
+    ideas: ["automatisoituminen"],
     prompt:
       "Stroop-tehtävässä sinun pitää sanoa ääneen musteen väri. Sana ”PUNAINEN” on painettu vihreällä, ja vastaat selvästi hitaammin kuin pelkän väriläiskän kohdalla. Mikä selittää tämän?",
     options: [

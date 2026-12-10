@@ -14,6 +14,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "mc",
     level: 1,
+    ideas: ["aistimisen ja havaitsemisen ero"],
     prompt: "Mikä erottaa havainnon aistimisesta?",
     options: [
       "Havainto on aistitiedon tulkintaa, aistiminen ärsykkeen rekisteröintiä",
@@ -31,6 +32,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "match",
     level: 1,
+    ideas: ["Helmholtzin konstruktivismi", "Marrin komputationaalinen teoria", "Gibsonin ekologinen teoria", "Neisserin havaintokehä", "ventraalinen ja dorsaalinen näköreitti"],
     prompt: "Yhdistä havaintoteoria ja sen esittäjä.",
     pairs: [
       ["Konstruktivismi: havainto on epäsuoraa ja perustuu päättelyyn", "Helmholtz"],
@@ -48,6 +50,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "order",
     level: 1,
+    ideas: ["Marrin komputationaalinen teoria"],
     prompt: "Järjestä Marrin komputationaalisen teorian tietoesitykset siihen järjestykseen, jossa ne syntyvät havaintoprosessissa.",
     items: [
       "Raakavedos: 2-ulotteinen esitys syötteen voimakkuudesta ja ääriviivoista",
@@ -63,6 +66,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "tf",
     level: 1,
+    ideas: ["Gibsonin ekologinen teoria", "Helmholtzin konstruktivismi"],
     prompt: "Gibsonin mukaan havainto on epäsuoraa ja perustuu päättelyyn puutteellisesta aistitiedosta.",
     answer: false,
     explanation:
@@ -74,6 +78,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "mc",
     level: 2,
+    ideas: ["Gibsonin ekologinen teoria"],
     prompt: "Mitä affordanssi tarkoittaa Gibsonin teoriassa?",
     options: [
       "Toimintamahdollisuutta, jonka esine suoraan tarjoaa havaitsijalle",
@@ -91,6 +96,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "mc",
     level: 2,
+    ideas: ["Helmholtzin konstruktivismi"],
     prompt: "Miksi havainto Helmholtzin konstruktivismin mukaan edellyttää päättelyä?",
     options: [
       "Aistitieto on vajaata, joten esimerkiksi etäisyys on pääteltävä vihjeistä",
@@ -108,6 +114,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "mc",
     level: 2,
+    ideas: ["Gestalt-psykologia"],
     prompt: "Näet rivin pisteitä, joiden välit vaihtelevat, ja lähekkäin olevat pisteet näyttävät muodostavan pareja. Mikä Gestalt-psykologian ryhmittelyperiaate tässä toimii?",
     options: ["Läheisyys", "Samankaltaisuus", "Yhteinen kohtalo", "Sulkeutuminen"],
     correct: 0,
@@ -120,6 +127,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "tf",
     level: 2,
+    ideas: ["ventraalinen ja dorsaalinen näköreitti"],
     prompt: "Milnerin ja Goodalen mukaan dorsaalinen rata tuottaa tietoisen, katsojan näkökulmasta riippumattoman havainnon kohteen tunnistamista varten.",
     answer: false,
     explanation:
@@ -131,6 +139,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "open",
     level: 2,
+    ideas: ["Neisserin havaintokehä"],
     prompt: "Kuvaile Neisserin havaintokehä (1976). Miten odotukset ja ympäristö vaikuttavat siinä havaitsemiseen?",
     modelAnswer:
       "Neisserin mukaan havaitseminen on vuorovaikutusta sisäisten mallien ja ympäristön välillä. Havaitsijan skeemat eli odotusten ja kokemusten pohjalta syntyneet sisäiset mallit ohjaavat toimintaa ja ympäristön tutkimista (skeemat → motoriikka → ulkomaailma), joten havainto muodostuu aktiivisesti ylhäältä alas (top-down). Toisaalta ympäristö voi myös itse aktivoida sisäisiä malleja, esimerkiksi toisen ihmisen hymy.",
@@ -148,6 +157,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "mc",
     level: 3,
+    ideas: ["hahmontunnistuksen teoriat"],
     prompt: "Mikä on malliteorian keskeinen ongelma, ja miten rakennepiirreteoria lähestyy tunnistamista toisin?",
     options: [
       "Malliteoria vaatisi äärettömästi malleja; piirreteorian mukaan tunnistetaan ensin peruspiirteitä",
@@ -165,6 +175,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "mc",
     level: 3,
+    ideas: ["Jennifer Aniston -solut"],
     prompt:
       "Quiroga ym. (2005) löysivät ihmisen ohimolohkon sisäosista hermosoluja, jotka aktivoituivat valikoivasti saman henkilön hyvin erilaisista kuvista ja joskus jopa hänen kirjoitetusta nimestään. Mihin tämä luennolla mainittu ”Jennifer Aniston -solu” -löydös viittaa?",
     options: [
@@ -183,6 +194,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "open",
     level: 3,
+    ideas: ["Helmholtzin konstruktivismi", "Gibsonin ekologinen teoria", "ventraalinen ja dorsaalinen näköreitti"],
     prompt:
       "Vertaa Helmholtzin ja Gibsonin näkemyksiä havainnosta. Miten Milnerin ja Goodalen kahden visuaalisen järjestelmän teoria sovittaa ne yhteen?",
     modelAnswer:
@@ -202,6 +214,7 @@ const questions: Question[] = [
     topic: "havainto",
     type: "open",
     level: 3,
+    ideas: ["Gestalt-psykologia"],
     prompt:
       "Mitä Gestalt-psykologiassa tarkoitetaan sillä, että havainto on enemmän kuin osiensa summa? Anna esimerkki jostakin ryhmittelyperiaatteesta.",
     modelAnswer:

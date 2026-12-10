@@ -25,6 +25,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "match",
     level: 1,
+    ideas: ["Baddeleyn työmuistimalli"],
     prompt: "Yhdistä Baddeleyn työmuistimallin osa ja sen tehtävä.",
     pairs: [
       ["Fonologinen silmukka (phonological loop)", "Säilyttää ja kertaa puhemuotoista tietoa"],
@@ -41,6 +42,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "mc",
     level: 1,
+    ideas: ["työmuistikapasiteetti, suoriutuminen ja harjoittelu"],
     prompt: "Mitä työmuistin kapasiteetin on todettu ennustavan?",
     options: [
       "Älykkyyttä, luetun ymmärtämistä ja ongelmanratkaisua",
@@ -58,6 +60,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "tf",
     level: 1,
+    ideas: ["työmuistin heikentyminen häiriöissä"],
     prompt:
       "Työmuistin toiminta voi heikentyä aivovaurioiden lisäksi myös kehityksellisissä häiriöissä (esim. ADHD), neurodegeneratiivisissa sairauksissa (esim. Parkinsonin tauti) ja psyykkisissä häiriöissä (esim. masennus).",
     answer: true,
@@ -70,6 +73,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "mc",
     level: 1,
+    ideas: ["lyhytkestoisen muistin kapasiteetti"],
     prompt:
       "Miller (1956) arvioi, että lyhytkestoiseen muistiin mahtuu noin seitsemän yksikköä. Mikä on Cowanin (2001) mukaan todellisempi arvio kapasiteetin rajasta?",
     options: [
@@ -88,6 +92,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "mc",
     level: 2,
+    ideas: ["Baddeleyn työmuistimalli"],
     prompt: "Mikä on artikulatorisen kontrollin (articulatory control) tehtävä fonologisessa silmukassa?",
     options: [
       "Se kertaa puhemuotoista tietoa, jottei se häviä",
@@ -105,6 +110,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "mc",
     level: 2,
+    ideas: ["lyhytkestoisen muistin kapasiteetti"],
     prompt:
       "Puhelinnumero 0405550467 on helpompi pitää mielessä muodossa 040 555 0467. Mikä selittää tämän?",
     options: [
@@ -123,6 +129,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "tf",
     level: 2,
+    ideas: ["työmuistikapasiteetti, suoriutuminen ja harjoittelu"],
     prompt: "Työmuistin harjoittelun on osoitettu nostavan älykkyyttä.",
     answer: false,
     explanation:
@@ -134,6 +141,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "open",
     level: 2,
+    ideas: ["Baddeleyn työmuistimalli"],
     prompt: "Mikä on episodinen puskuri (episodic buffer), ja miksi Baddeley (2000) lisäsi sen työmuistimalliin?",
     modelAnswer:
       "Episodinen puskuri on Baddeleyn vuonna 2000 lisäämä työmuistin neljäs osa. Se on rajallisen kapasiteetin tilapäinen varasto, joka säilyttää tietoa monimuotoisessa (multimodaalisessa) koodissa ja yhdistelee tietoa apujärjestelmistä ja pitkäkestoisesta muistista yhtenäiseksi episodiseksi esitykseksi. Se lisättiin, koska alkuperäinen kolmiosainen malli ei selittänyt kaikkia ilmiöitä, ja se siirsi mallin painopisteen erillisistä osista tiedon yhdistämiseen.",
@@ -152,6 +160,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "open",
     level: 2,
+    ideas: ["Baddeleyn työmuistimalli"],
     prompt: "Miten työmuistin käsite eroaa ajatuksesta, että lyhytkestoinen muisti on yksi yhtenäinen varasto?",
     modelAnswer:
       "Työmuistin käsite kehittyi yhtenäisen lyhytkestoisen muistin ajatuksesta. Työmuisti ei ole pelkkä varasto: se sekä säilyttää että käsittelee tietoa tilapäisesti, ja sitä tarvitaan vaativissa tehtävissä, kuten kielen ymmärtämisessä, oppimisessa ja päättelyssä. Lisäksi se jakautuu osiin: huomiota ohjaavaan keskusyksikköön ja sen alaisiin apujärjestelmiin, fonologiseen silmukkaan ja visuospatiaaliseen lehtiöön.",
@@ -169,6 +178,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "mc",
     level: 3,
+    ideas: ["Baddeleyn työmuistimalli"],
     prompt:
       "Lasket päässäsi monivaiheista laskua, kun vieressä joku puhuu puhelimessa. Mikä työmuistin osa vastaa siitä, että huomio pysyy laskussa eikä puhe vie sitä?",
     options: [
@@ -187,6 +197,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "mc",
     level: 3,
+    ideas: ["Baddeleyn työmuistimalli"],
     prompt:
       "Opettelet vieraan kielen uutta sanaa, jonka äänneasu on sinulle täysin vieras. Mikä työmuistin osa on Baddeleyn ja kollegoiden (1998) mukaan tässä keskeisin?",
     options: [
@@ -205,6 +216,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "open",
     level: 3,
+    ideas: ["työmuistikapasiteetti, suoriutuminen ja harjoittelu"],
     prompt:
       "Työmuistin kapasiteetti ennustaa älykkyyttä, mutta työmuistin harjoittelun ei ole todettu parantavan älykkyyttä. Miten nämä havainnot sopivat yhteen?",
     modelAnswer:
@@ -223,6 +235,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "order",
     level: 1,
+    ideas: ["monivarastomalli"],
     prompt:
       "Atkinsonin ja Shiffrinin (1968) monivarastomallissa (multi-store model) tieto kulkee kolmen muistivaraston kautta. Järjestä varastot siihen järjestykseen, jossa tieto kulkee niiden läpi.",
     items: [
@@ -239,6 +252,7 @@ const questions: Question[] = [
     topic: "tyomuisti",
     type: "mc",
     level: 1,
+    ideas: ["monivarastomalli"],
     prompt:
       "Mitä sensoriseen muistiin (sensory memory) tulevalle tiedolle Atkinsonin ja Shiffrinin mallissa pääosin tapahtuu?",
     options: [

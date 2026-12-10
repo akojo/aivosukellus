@@ -26,6 +26,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "match",
     level: 1,
+    ideas: ["erikoistuneet näköalueet"],
     prompt: "Yhdistä näköjärjestelmän alue siihen, mitä se erityisesti käsittelee.",
     pairs: [
       ["V4", "Väri"],
@@ -43,6 +44,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "mc",
     level: 1,
+    ideas: ["ventraalinen ja dorsaalinen näköreitti"],
     prompt: "Minne ventraalinen ”mitä/mikä”-reitti kulkee V1:n jälkeen?",
     options: [
       "Takaraivolohkosta ohimolohkoon",
@@ -60,6 +62,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "tf",
     level: 1,
+    ideas: ["näköaivokuoren hierarkkinen käsittely"],
     prompt: "Mitä ”ylemmäs” näköjärjestelmässä edetään, sitä monimutkaisempia piirteitä yksittäiset hermosolut koodaavat.",
     answer: true,
     explanation:
@@ -71,6 +74,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "mc",
     level: 1,
+    ideas: ["näköaivokuoren hierarkkinen käsittely"],
     prompt: "Hubel ja Wiesel kuvasivat V1:n yksinkertaiset (simple) ja kompleksiset (complex) solut. Mihin ärsykkeen piirteeseen nämä piirredetektorit ovat erityisen herkkiä?",
     options: [
       "Viivan tai reunan suuntaukseen",
@@ -88,6 +92,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "mc",
     level: 2,
+    ideas: ["erikoistuneet näköalueet"],
     prompt: "Mitä Kanwisher ym. (1997) havaitsivat FFA-alueesta (fusiform face area)?",
     options: [
       "Se aktivoitui kasvoihin voimakkaammin kuin muihin kohteisiin",
@@ -105,6 +110,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "tf",
     level: 2,
+    ideas: ["visuaalinen agnosia"],
     prompt: "Visuaalinen agnosia johtuu silmän tai näköhermon vauriosta.",
     answer: false,
     explanation:
@@ -116,6 +122,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "mc",
     level: 2,
+    ideas: ["visuaalinen agnosia"],
     prompt:
       "Potilaan näköhavainto on tutkimuksissa säilynyt, mutta hän ei silti tunnista näkemäänsä esinettä, koska havaintoa ei saada yhdistettyä muistissa olevaan tietoon. Mistä on kyse?",
     options: [
@@ -134,6 +141,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "open",
     level: 2,
+    ideas: ["ventraalinen ja dorsaalinen näköreitti", "visuaalinen agnosia"],
     prompt: "Kuvaile ventraalinen ja dorsaalinen näköreitti: mihin kumpikin kulkee, mistä se vastaa ja mitä vaurio aiheuttaa?",
     modelAnswer:
       "Ventraalinen ”mitä/mikä”-reitti kulkee takaraivolohkosta ohimolohkoon ja vastaa esineiden ja kasvojen tunnistamisesta; vaurio aiheuttaa agnosioita, kuten prosopagnosian, vaikka näkökenttä olisi kunnossa. Dorsaalinen ”missä/miten”-reitti kulkee takaraivolohkosta päälakilohkoon ja vastaa liikkeestä, tilasuhteista ja näön ohjaamasta toiminnasta, kuten tarttumisesta; vaurio aiheuttaa optista ataksiaa, jossa ihminen näkee ja tunnistaa esineen, mutta käsi ei löydä sitä.",
@@ -152,6 +160,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "mc",
     level: 3,
+    ideas: ["ventraalinen ja dorsaalinen näköreitti"],
     prompt:
       "Ennenaikaisesti syntynyt 6-vuotias näkee ja tunnistaa kasvot hyvin, mutta hänellä on vaikeuksia liikkeen havaitsemisessa ja tilasuhteiden hahmottamisessa. Mikä selitys sopii parhaiten?",
     options: [
@@ -170,6 +179,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "mc",
     level: 3,
+    ideas: ["ventraalinen ja dorsaalinen näköreitti"],
     prompt:
       "Goodale ym. (1991) tutkivat potilasta, joka ei pystynyt havaitsemaan esineiden muotoa, kokoa tai asentoa, mutta tarttui samoihin esineisiin käden ja sormien liikkeet tarkasti oikein suunnaten. Mitä tulos osoittaa?",
     options: [
@@ -188,6 +198,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "open",
     level: 3,
+    ideas: ["visuaalinen agnosia"],
     prompt: "Selitä apperseptiivisen ja assosiatiivisen visuaalisen agnosian ero.",
     modelAnswer:
       "Kummassakin on kyse aivoperäisestä kyvyttömyydestä tunnistaa esineitä näön avulla, vaikka näön perustoiminnot ovat kunnossa. Apperseptiivisessä agnosiassa häiriö on havainnon tasolla: muotoa ei saada jäsennettyä yhtenäiseksi havainnoksi. Assosiatiivisessa agnosiassa havainto muodostuu, mutta sitä ei saada yhdistettyä muistissa olevaan tietoon esineestä, joten esine jää tunnistamatta.",
@@ -205,6 +216,7 @@ const questions: Question[] = [
     topic: "nakoaivokuori",
     type: "open",
     level: 3,
+    ideas: ["näköaivokuoren hierarkkinen käsittely", "M- ja P-reitit"],
     prompt: "Näköinformaation käsittelyä kuvataan sekä hierarkkiseksi että paralleeliseksi. Selitä kumpikin periaate ja anna esimerkki.",
     modelAnswer:
       "Hierarkkisuus tarkoittaa, että tieto etenee vaiheittain alemmilta alueilta ylemmille ja koodattavat piirteet monimutkaistuvat: V1:n solut reagoivat esimerkiksi viivan suuntaan, ylemmät alueet kuten IT tai FFA kasvoihin. Paralleelisuus tarkoittaa, että ärsykkeen eri piirteitä käsitellään samanaikaisesti erillisillä alueilla tai radoilla: väri V4:ssä ja liike V5/MT:ssä, P- ja M-radat sekä ventraalinen ja dorsaalinen reitti.",

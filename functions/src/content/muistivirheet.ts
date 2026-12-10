@@ -26,6 +26,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "mc",
     level: 1,
+    ideas: ["Ebbinghausin unohtamiskäyrä"],
     prompt: "Miten Hermann Ebbinghaus tutki unohtamista?",
     options: [
       "Hän opetteli itse merkityksettömiä tavuja ja mittasi uudelleenoppimista",
@@ -43,6 +44,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "tf",
     level: 1,
+    ideas: ["Ebbinghausin unohtamiskäyrä"],
     prompt:
       "Ebbinghausin unohtamiskäyrän mukaan uusi tieto unohtuu nopeimmin pian oppimisen jälkeen, minkä jälkeen unohtaminen hidastuu ja käyrä tasaantuu.",
     answer: true,
@@ -55,6 +57,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "mc",
     level: 1,
+    ideas: ["amnesia ja potilas H.M."],
     prompt:
       "Päävamman saanut henkilö muistaa elämänsä ennen vammaa, mutta ei pysty muodostamaan uusia pysyviä muistoja. Millainen muistihäiriö hänellä on?",
     options: [
@@ -73,6 +76,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "tf",
     level: 1,
+    ideas: ["salamavalomuisti"],
     prompt:
       "Salamavalomuistot (flashbulb memories) pysyvät ajan kuluessa yhdenmukaisempina kuin arkiset muistot, joten niihin voi luottaa.",
     answer: false,
@@ -85,6 +89,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "match",
     level: 2,
+    ideas: ["muistin seitsemän syntiä"],
     prompt: "Yhdistä Schacterin muistin ”seitsemästä synnistä” viisi esimerkkiinsä.",
     pairs: [
       ["Ohimenevyys (transience)", "Kauan sitten luetun kirjan juoni on haalistunut"],
@@ -102,6 +107,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "mc",
     level: 2,
+    ideas: ["muistin rekonstruktiivisuus ja jälkitieto"],
     prompt:
       "Loftusin ja Palmerin (1974) kokeessa osallistujat katsoivat filmin auto-onnettomuudesta. Osalta kysyttiin, kuinka kovaa autot ajoivat, kun ne ”rysähtivät” (smashed) toisiinsa, osalta verbillä ”osuivat” (hit). Viikkoa myöhemmin kysyttiin, näkivätkö he rikkoutunutta lasia. Mitä tapahtui?",
     options: [
@@ -120,6 +126,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "mc",
     level: 2,
+    ideas: ["muistin seitsemän syntiä"],
     prompt:
       "Australialainen silminnäkijätutkija Donald Thomson esiintyi suorassa tv-lähetyksessä. Raiskauksen uhri tunnisti hänet myöhemmin tekijäksi, vaikka rikos tapahtui juuri lähetyksen aikana: uhri oli katsonut ohjelmaa hyökkäyksen hetkellä. Mikä Schacterin muistivirheistä on kyseessä?",
     options: [
@@ -138,6 +145,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "open",
     level: 2,
+    ideas: ["amnesia ja potilas H.M."],
     prompt:
       "Mitä eroa on anterogradisella ja retrogradisella amnesialla? Millainen retrogradinen amnesia potilas H.M.:llä oli?",
     modelAnswer:
@@ -157,6 +165,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "mc",
     level: 3,
+    ideas: ["retroaktiivinen interferenssi"],
     prompt:
       "Opiskelet tällä viikolla Ebbinghausin unohtamiskäyrää. Ensi viikolla opiskelet Eriksonin kehitysteoriaa, ja sen jälkeen Ebbinghausin työn mieleen palauttaminen vaikeutuu. Mistä on kyse?",
     options: [
@@ -175,6 +184,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "mc",
     level: 3,
+    ideas: ["muistin konsolidaatio", "retroaktiivinen interferenssi"],
     prompt:
       "Opettelet sanalistan ja menet heti sen jälkeen nukkumaan. Seuraavana päivänä muistat listan paremmin kuin jos olisit valvonut. Miten Wixted (2004) selittää tämän?",
     options: [
@@ -193,6 +203,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "mc",
     level: 3,
+    ideas: ["silminnäkijän varmuus"],
     prompt:
       "Raiskauksen uhri Jennifer Thompson valitsi kuvista Ronald Cottonin aluksi epäröiden (”luulen, että tämä on hän”). Poliisi kertoi hänen onnistuneen hyvin, ja oikeudessa hän oli täysin varma. DNA-näyttö osoitti myöhemmin Cottonin syyttömäksi. Mikä johtopäätös on perustelluin?",
     options: [
@@ -211,6 +222,7 @@ const questions: Question[] = [
     topic: "muistivirheet",
     type: "open",
     level: 3,
+    ideas: ["muistin seitsemän syntiä"],
     prompt:
       "Miksi salpautuminen (blocking) on eri asia kuin koodausvirhe (encoding failure)? Anna kummastakin esimerkki.",
     modelAnswer:

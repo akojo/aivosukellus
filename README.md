@@ -51,6 +51,15 @@ the student can switch a whole part off. Ids key the stored progress: never
 renumber or reuse one. `npm --prefix functions test` checks the bank is
 well-formed.
 
+**Ideas.** Every question lists the ideas it asks about, from
+`functions/src/content/ideas.ts`. An idea is a group of closely related facts
+learnt together, such as the whole visual pathway rather than each of its parts.
+Each idea should be asked by at least two questions of different types, so the
+student meets it from more than one direction and cannot answer from the look of
+one familiar question. True/false questions don't count towards the two types,
+and no new ones should be written: guessing gets half of them right. The bank
+test enforces this; its list of ideas still short of it may only shrink.
+
 **Licence of adapted content.** Questions citing OpenStax are adaptations of
 [*Psychology 2e*](https://openstax.org/details/books/psychology-2e) (Spielman,
 Jenkins & Lovett) and [*Anatomy and Physiology

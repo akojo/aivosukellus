@@ -10,6 +10,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "order",
     level: 1,
+    ideas: ["kuulorata"],
     prompt: "Järjestä kuulon päärata simpukasta primääriseen kuuloaivokuoreen.",
     items: [
       "Simpukka (cochlea, sisäkorva)",
@@ -28,6 +29,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "mc",
     level: 1,
+    ideas: ["simpukka ja tonotopia"],
     prompt: "Mikä on kuulon reseptorisolu?",
     options: [
       "Simpukan karvasolu",
@@ -45,6 +47,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "tf",
     level: 1,
+    ideas: ["simpukka ja tonotopia"],
     prompt: "Simpukan tyviosa (lähellä soikeaa ikkunaa) reagoi matalimpiin ja simpukan kärki korkeimpiin taajuuksiin.",
     answer: false,
     explanation:
@@ -56,6 +59,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "mc",
     level: 1,
+    ideas: ["somatosensorinen järjestelmä"],
     prompt: "Mitkä kaksi osaa kuuluvat somatosensoriseen järjestelmään luennon jaottelun mukaan?",
     options: [
       "Ihoaistit ja liiketunto",
@@ -73,6 +77,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "mc",
     level: 2,
+    ideas: ["simpukka ja tonotopia"],
     prompt: "Mitä tonotopia tarkoittaa?",
     options: [
       "Vierekkäiset taajuudet käsitellään vierekkäisissä paikoissa",
@@ -90,6 +95,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "tf",
     level: 2,
+    ideas: ["talamus"],
     prompt: "Talamus toimii kuulojärjestelmässä reseptorina, joka muuntaa äänen hermosignaaliksi.",
     answer: false,
     explanation:
@@ -101,6 +107,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "open",
     level: 2,
+    ideas: ["simpukka ja tonotopia", "kuulorata"],
     prompt: "Mitä tonotopia tarkoittaa, ja miten se säilyy simpukasta A1:een? Kuvaile lyhyesti reitti.",
     modelAnswer:
       "Tonotopia on taajuuspaikkakartta: eri taajuudet käsitellään eri paikoissa järjestyksessä. Simpukan tyviosa lähellä soikeaa ikkunaa reagoi korkeisiin ja kärki mataliin taajuuksiin. Tämä järjestys säilyy reitillä simpukka → kuulohermo → aivorungon kuulotumakkeet → inferior colliculus → MGN → A1, ja A1:ssä vierekkäiset alueet vastaavat vierekkäisiä taajuuksia.",
@@ -119,6 +126,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "open",
     level: 2,
+    ideas: ["simpukka ja tonotopia", "somatosensorinen järjestelmä"],
     prompt:
       "Mikä on kuulon reseptorisolu ja mitä fysikaalista ärsykettä se muuntaa hermosignaaliksi? Vertaa tunnon reseptoreihin.",
     modelAnswer:
@@ -137,6 +145,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "mc",
     level: 3,
+    ideas: ["simpukka ja tonotopia"],
     prompt: "Kuulet hyvin korkean äänen. Missä aktivaatio on voimakkainta?",
     options: [
       "Simpukan tyviosassa ja A1:n korkeita taajuuksia vastaavalla alueella",
@@ -154,6 +163,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "mc",
     level: 3,
+    ideas: ["kuulorata", "talamus"],
     prompt: "Mikä talamuksen tumake toimii kuulossa samanlaisena väliasemana kuin LGN näössä?",
     options: [
       "MGN (sisempi polvitumake)",
@@ -171,6 +181,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "mc",
     level: 3,
+    ideas: ["somatosensorinen järjestelmä"],
     prompt: "Ihoalueella A on mekanoreseptoreita paljon tiheämmin kuin ihoalueella B. Mitä tästä seuraa?",
     options: [
       "Alueella A on parempi tuntotarkkuus ja laajempi edustus aivokuorella",
@@ -188,6 +199,7 @@ const questions: Question[] = [
     topic: "kuulo-tunto",
     type: "open",
     level: 3,
+    ideas: ["somatosensorinen järjestelmä"],
     prompt: "Mitä haptiikka tarkoittaa, ja miksi luennolla todettiin ”ei tuntoa ilman liikettä – liike edellyttää tuntoa”?",
     modelAnswer:
       "Haptiikka on tunnon ja liikkeen yhdistelmä, esimerkiksi kun kohdetta käsitellään tai tunnistetaan käsin. Kohteen muodosta ja pinnasta saadaan tietoa tunnustelemalla eli liikuttamalla käsiä kohteen yllä, joten tunto tarvitsee liikettä. Toisaalta liikkeiden ohjaus tarvitsee ihoaistien ja liiketunnon (kinestetiikka, proprioseptiikka) antamaa palautetta, joten liike edellyttää tuntoa.",

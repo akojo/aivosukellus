@@ -12,6 +12,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "mc",
     level: 1,
+    ideas: ["hermosolujen toiminnalliset tyypit"],
     prompt: "Mikä hermosolutyyppi muodostaa suurimman osan hermosoluista?",
     options: [
       "Välihermosolut",
@@ -29,6 +30,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "mc",
     level: 1,
+    ideas: ["anatomiset suunnat ja leikkaustasot"],
     prompt: "Mitä anatomian termi ”ventraalinen” tarkoittaa?",
     options: [
       "Vatsanpuoleista",
@@ -46,6 +48,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "tf",
     level: 1,
+    ideas: ["anatomiset suunnat ja leikkaustasot"],
     prompt: "Mediaalinen tarkoittaa rakenteen laidassa tai sivulla sijaitsevaa.",
     answer: false,
     explanation:
@@ -57,6 +60,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "match",
     level: 1,
+    ideas: ["anatomiset suunnat ja leikkaustasot"],
     prompt: "Yhdistä leikkaustaso ja suunta, josta rakennetta sillä tasolla katsotaan.",
     pairs: [
       ["Horisontaalitaso", "Ylhäältä päin"],
@@ -72,6 +76,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "mc",
     level: 2,
+    ideas: ["hermokudoksen kokoumien nimitykset (tumake, ganglio, rata, hermo)"],
     prompt: "Mikä on ganglio?",
     options: [
       "Hermosolujen soomaosien kasauma ääreishermostossa",
@@ -89,6 +94,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "mc",
     level: 2,
+    ideas: ["anatomiset suunnat ja leikkaustasot"],
     prompt:
       "Pikkuaivot sijaitsevat aivorungon takapinnalla. Millä termillä kuvataan pikkuaivojen sijaintia suhteessa aivorunkoon?",
     options: [
@@ -107,6 +113,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "open",
     level: 2,
+    ideas: ["hermoston jaottelu"],
     prompt:
       "Selitä keskushermoston ja ääreishermoston ero. Mitä kumpaankin kuuluu?",
     modelAnswer:
@@ -126,6 +133,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "open",
     level: 2,
+    ideas: ["hermokudoksen kokoumien nimitykset (tumake, ganglio, rata, hermo)"],
     prompt:
       "Selitä termit tumake, rata, ganglio ja hermo. Mikä logiikka niiden välillä on?",
     modelAnswer:
@@ -145,6 +153,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "mc",
     level: 3,
+    ideas: ["hermokudoksen kokoumien nimitykset (tumake, ganglio, rata, hermo)"],
     prompt:
       "Häntätumake, putamen ja globus pallidus ovat hermosolujen soomaosien kasaumia isoaivojen sisällä. Miksi niitä kutsutaan suomeksi tyvitumakkeiksi, vaikka englanniksi käytetään usein nimeä basal ganglia?",
     options: [
@@ -163,6 +172,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "mc",
     level: 3,
+    ideas: ["kontralateraalisuus"],
     prompt:
       "Vasemman käden kosketuksesta syntyvä tieto päätyy pääosin oikean aivopuoliskon tuntoalueelle. Millä termillä tätä suhdetta kuvataan?",
     options: [
@@ -181,6 +191,7 @@ const questions: Question[] = [
     topic: "anatomia",
     type: "open",
     level: 3,
+    ideas: ["hermosolujen toiminnalliset tyypit"],
     prompt:
       "Kosketat kuumaa liesilevyä ja vedät käden pois. Selitä, miten hermoston kolme hermosolutyyppiä osallistuvat tähän.",
     modelAnswer:

@@ -3,6 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { questions, topics } from "../content/bank.js";
+import { ideas, type Idea } from "../content/ideas.js";
 
 test("question ids are unique and prefixed with their topic", () => {
   const seen = new Set<string>();
@@ -64,4 +65,103 @@ test("choice, order and match questions have exactly one way to be right", () =>
       assert.ok(q.modelAnswer.trim(), `${q.id}: empty model answer`);
     }
   }
+});
+
+test("every question names its ideas and every idea is asked", () => {
+  const asked = new Set<Idea>();
+  for (const q of questions) {
+    assert.ok(q.ideas.length > 0, `${q.id}: no ideas`);
+    assert.equal(new Set(q.ideas).size, q.ideas.length, `${q.id}: duplicate idea`);
+    q.ideas.forEach((i) => asked.add(i));
+  }
+  const unasked = (Object.keys(ideas) as Idea[]).filter((i) => !asked.has(i));
+  assert.deepEqual(unasked, [], "ideas no question asks about: remove them from ideas.ts");
+});
+
+// Ideas still asked by fewer than two question types, true/false not counted: a
+// guess gets half of those right, so they show little of what the student knows.
+// Close a gap by writing a question of another type, then delete the idea from
+// this list; an idea that newly falls short fails the test instead of joining it.
+const KNOWN_GAPS = new Set<Idea>([
+  "aistimisen ja havaitsemisen ero",
+  "aivo-selkäydinneste",
+  "aivoalueiden eriaikainen kypsyminen ja myelinaatio",
+  "aivokuoren kerrosten muodostuminen",
+  "aivokuoren rakenne",
+  "ajattelun lukkiutuminen ja funktionaalinen kiintyminen",
+  "aktivaatio–synteesiteoria",
+  "aktivaation korrelatiivisuus kuvantamistutkimuksissa",
+  "automatisoituminen",
+  "Chomskyn kielen omaksumisen teoria",
+  "dikoottinen kuuntelu ja cocktailkutsuilmiö",
+  "Ebbinghausin unohtamiskäyrä",
+  "ennustava koodaus",
+  "fNIRS",
+  "gliasolu",
+  "hahmontunnistuksen teoriat",
+  "hermosolujen vaellus",
+  "hippokampus",
+  "hypotalamus",
+  "jaettu tarkkaavaisuus",
+  "Jennifer Aniston -solut",
+  "kasvopalautehypoteesi",
+  "kemiallinen synapsi",
+  "kielellinen determinismi",
+  "kielen kehitys",
+  "kielen rakenneyksiköt",
+  "kielen tunnusmerkit",
+  "kognitio",
+  "konvergenssi",
+  "koodausspesifisyyden periaate",
+  "kortikaalinen sokeus",
+  "kriittinen kausi ja Genien tapaus",
+  "käsittelyn tasot",
+  "lepojännite",
+  "lyhytkestoisen muistin kapasiteetti",
+  "MEG",
+  "muistin hajautuneisuus ja assosiatiivisuus",
+  "narkolepsia",
+  "palkkion ennustevirhe",
+  "PET",
+  "piirteiden yhdistämisteoria",
+  "pikkuaivot",
+  "pitkäkestoisen muistin järjestelmät",
+  "populaatio- ja harva koodaus",
+  "prefrontaalinen aivokuori",
+  "rakenteelliset ja toiminnalliset kuvantamismenetelmät",
+  "REM-unen lihasatonia ja sen häiriö",
+  "retroaktiivinen interferenssi",
+  "salamavalomuisti",
+  "silminnäkijän varmuus",
+  "taaksepäin työskentely",
+  "tarkkaamattomuussokeus",
+  "tarkkaavaisuuden neljä osa-aluetta",
+  "tunneilmaisut ja kulttuuri",
+  "tunteen ja mielialan ero",
+  "tunteiden säätely",
+  "tyvitumakkeet",
+  "työmuistin heikentyminen häiriöissä",
+  "unen säätely: vuorokausirytmi ja unipaine",
+  "unen tehtävät",
+  "unettomuus ja CBT-I",
+  "uniapnea",
+  "unissakävely",
+  "univaiheet ja unisykli",
+  "valkea aine ja aivokurkiainen",
+  "valveillaolo ja tietoisuus sisällöistä",
+  "verkkokalvon rakenne",
+  "visuaalisen tietoisuuden valikoiva ja ei-valikoiva reitti",
+  "vähähyötyiset opiskelutekniikat",
+  "ydinjatkos",
+]);
+
+test("every idea is asked by at least two question types besides true/false", () => {
+  const types = new Map<Idea, Set<string>>();
+  for (const q of questions) {
+    if (q.type === "tf") continue;
+    for (const i of q.ideas) types.set(i, (types.get(i) ?? new Set()).add(q.type));
+  }
+  const short = (Object.keys(ideas) as Idea[]).filter((i) => (types.get(i)?.size ?? 0) < 2);
+  assert.deepEqual(short.filter((i) => !KNOWN_GAPS.has(i)), [], "ideas asked by one question type only: add a question of another type");
+  assert.deepEqual([...KNOWN_GAPS].filter((i) => !short.includes(i)), [], "ideas now asked by two types: remove them from KNOWN_GAPS");
 });

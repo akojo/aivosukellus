@@ -33,6 +33,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "mc",
     level: 1,
+    ideas: ["tunteen ja mielialan ero"],
     prompt: "Miten tunne (emotion) ja mieliala (mood) eroavat toisistaan?",
     options: [
       "Tunne on voimakas reaktio johonkin; mieliala on pitkäkestoisempi eikä kohdistu tiettyyn syyhyn",
@@ -50,6 +51,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "match",
     level: 1,
+    ideas: ["tunneteoriat"],
     prompt: "Yhdistä tunneteoria sen keskeiseen väitteeseen.",
     pairs: [
       ["James–Langen teoria", "Tunne on kehon muutosten kokemista"],
@@ -66,6 +68,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "tf",
     level: 1,
+    ideas: ["tunneilmaisut ja kulttuuri"],
     prompt:
       "Synnynnäisesti sokeiden urheilijoiden spontaanit tunneilmeet eivät eronneet näkevien urheilijoiden ilmeistä, vaikka he eivät ole koskaan nähneet muiden ilmeitä.",
     answer: true,
@@ -78,6 +81,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "mc",
     level: 2,
+    ideas: ["tunneteoriat"],
     prompt: "Millä perusteella Cannon kritisoi James–Langen teoriaa, ja miten kritiikki on kestänyt?",
     options: [
       "Kiihtymys on eri tunteissa samanlaista; myöhemmin on löydetty tunnekohtaisia eroja",
@@ -95,6 +99,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "mc",
     level: 2,
+    ideas: ["tunneteoriat"],
     prompt:
       "Schachterin ja Singerin (1962) kokeessa koehenkilöt saivat adrenaliinipistoksen ja odottivat huoneessa, jossa koejärjestäjän apulainen käyttäytyi joko euforisesti tai vihaisesti. Ketkä raportoivat apulaisen käytöstä vastaavia tunteita?",
     options: [
@@ -113,6 +118,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "mc",
     level: 2,
+    ideas: ["pelon käsittely ja mantelitumake"],
     prompt: "LeDoux’n mukaan pelkoa herättävä ärsyke voi saavuttaa mantelitumakkeen kahta reittiä. Mikä kuvaus on oikea?",
     options: [
       "Nopea reitti kulkee talamuksesta suoraan mantelitumakkeeseen, hitaampi aivokuoren kautta",
@@ -130,6 +136,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "tf",
     level: 2,
+    ideas: ["kasvopalautehypoteesi"],
     prompt:
       "Strackin ym. (1988) kokeessa sarjakuvat arvioitiin hauskemmiksi, kun koehenkilö piti kynää suussaan tavalla, joka esti hymyyn tarvittavien lihasten käytön.",
     answer: false,
@@ -142,6 +149,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "mc",
     level: 2,
+    ideas: ["pelon käsittely ja mantelitumake"],
     prompt:
       "Adolphs ym. (1994) tutkivat potilasta, jonka molemmat mantelitumakkeet olivat vaurioituneet. Mitä hänellä havaittiin?",
     options: [
@@ -160,6 +168,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "open",
     level: 2,
+    ideas: ["hypotalamus", "talamus", "pelon käsittely ja mantelitumake", "hippokampus"],
     prompt:
       "Mikä on hypotalamuksen, talamuksen, mantelitumakkeen ja hippokampuksen tehtävä tunteiden käsittelyssä? (Rakenteiden anatomia käsitellään aivojen rakennetta koskevassa aiheessa.)",
     modelAnswer:
@@ -179,6 +188,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "mc",
     level: 3,
+    ideas: ["tunneteoriat"],
     prompt:
       "Opettaja pyytää kahta opiskelijaa pitämään luennon. Toinen ilahtuu, koska saa olla huomion keskipisteenä; toinen ahdistuu, koska pelkää esiintymistä. Mikä teoria selittää parhaiten, miksi sama tilanne herättää eri tunteet?",
     options: [
@@ -197,6 +207,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "mc",
     level: 3,
+    ideas: ["tunneilmaisut ja kulttuuri"],
     prompt:
       "Yhdysvaltalainen ja japanilainen koehenkilö katsovat vastenmielistä elokuvaa ensin yksin ja sitten toisen ihmisen läsnä ollessa. Mitä kulttuuristen näyttösääntöjen (display rules) perusteella voi odottaa?",
     options: [
@@ -215,6 +226,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "open",
     level: 3,
+    ideas: ["tunneteoriat"],
     prompt:
       "Näet pihallasi myrkkykäärmeen. Selitä, miten pelko syntyy James–Langen teorian, Cannon–Bardin teorian ja Schachterin ja Singerin kaksitekijäteorian mukaan.",
     modelAnswer:
@@ -233,6 +245,7 @@ const questions: Question[] = [
     topic: "tunteet",
     type: "open",
     level: 3,
+    ideas: ["tunteiden säätely"],
     prompt:
       "Vertaa kahta tunteiden säätelyn keinoa, uudelleenarviointia (reappraisal) ja tukahduttamista (suppression): missä tunteen syntyprosessin vaiheessa kumpikin vaikuttaa, ja millaisia seurauksia niillä on?",
     modelAnswer:

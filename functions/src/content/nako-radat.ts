@@ -14,6 +14,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "order",
     level: 1,
+    ideas: ["näkörata"],
     prompt: "Järjestä tietoisen näkemisen päärata valon vastaanotosta primääriseen näköaivokuoreen.",
     items: [
       "Tapit ja sauvat (reseptorisolut)",
@@ -33,6 +34,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "mc",
     level: 1,
+    ideas: ["verkkokalvon rakenne"],
     prompt: "Mikä on sauvasolujen tärkein tehtävä tappisoluihin verrattuna?",
     options: [
       "Näkeminen hämärässä ja pimeässä",
@@ -50,6 +52,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "mc",
     level: 1,
+    ideas: ["verkkokalvon rakenne"],
     prompt:
       "Valo osuu ON-keskus/OFF-ympärys-tyyppisen gangliosolun reseptiivisen kentän reunaosaan, mutta ei sen keskelle. Mitä solulle tapahtuu?",
     options: [
@@ -68,6 +71,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "tf",
     level: 1,
+    ideas: ["näkörata"],
     prompt: "Verkkokalvon nenänpuoleisista osista lähtevät säikeet risteävät optisessa kiasmassa vastakkaiselle puolelle.",
     answer: true,
     explanation:
@@ -79,6 +83,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "mc",
     level: 2,
+    ideas: ["konvergenssi", "verkkokalvon rakenne"],
     prompt: "Miksi fovean ulkopuolella näöntarkkuus on heikompi, vaikka siellä on paljon reseptoreita?",
     options: [
       "Periferiassa useiden reseptorien tieto kootaan samaan gangliosoluun",
@@ -96,6 +101,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "mc",
     level: 2,
+    ideas: ["M- ja P-reitit"],
     prompt: "Mikä kuvaus sopii M-gangliosoluihin (magnosellulaariset)?",
     options: [
       "Suuri reseptiivinen kenttä ja nopea vaste; koodaa liikettä ja karkeaa rakennetta",
@@ -113,6 +119,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "tf",
     level: 2,
+    ideas: ["verkkokalvon rakenne"],
     prompt: "Fovean keskeltä puuttuvat sauvasolut kokonaan.",
     answer: true,
     explanation:
@@ -124,6 +131,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "open",
     level: 2,
+    ideas: ["M- ja P-reitit"],
     prompt:
       "Mikä ero on P- ja M-gangliosoluilla? Kerro reseptiivisen kentän koko, mitä ne koodaavat ja mihin näköjärjestelmän reittiin ne myöhemmin liittyvät.",
     modelAnswer:
@@ -142,6 +150,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "mc",
     level: 3,
+    ideas: ["näkörata"],
     prompt: "Katsot suoraan eteenpäin, ja vasemmalla näkökentässäsi liikkuu lintu. Mihin linnun näkötieto päätyy?",
     options: [
       "Oikean aivopuoliskon V1:een molemmista silmistä",
@@ -159,6 +168,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "mc",
     level: 3,
+    ideas: ["näkörata"],
     prompt: "Potilaalla on laaja vaurio oikean aivopuoliskon V1-alueella. Mikä näkömuutos on todennäköisin?",
     options: [
       "Vasemman näkökentän puoliskon sokeus (hemianopia)",
@@ -176,6 +186,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "open",
     level: 3,
+    ideas: ["näkörata", "kortikaalinen sokeus"],
     prompt: "Miksi yksipuolinen V1-vaurio ei tee ihmisestä täysin sokeaa, mutta molemminpuolinen V1-vaurio tekee?",
     modelAnswer:
       "Kumpikin V1 käsittelee vastakkaista näkökentän puoliskoa molemmista silmistä, koska nenänpuoleiset säikeet risteävät kiasmassa. Yksipuolinen vaurio vie siis vain vastakkaisen näkökentän puoliskon (hemianopia), ja toinen puolisko näkyy edelleen. V1 on portti tietoiseen näköhavaintoon: jos molemmat V1-alueet tuhoutuvat, ylemmät näköalueet eivät saa perussignaalia, ja seurauksena on kortikaalinen sokeus koko näkökentässä.",
@@ -193,6 +204,7 @@ const questions: Question[] = [
     topic: "nako-radat",
     type: "open",
     level: 3,
+    ideas: ["näkörata"],
     prompt:
       "Vertaa geniculostriataalista ja tektopulvinaarista rataa: mitä kautta kumpikin kulkee ja mihin tehtäviin ne liittyvät?",
     modelAnswer:
