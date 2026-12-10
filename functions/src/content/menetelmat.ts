@@ -239,6 +239,117 @@ const questions: Question[] = [
       "Sama laite voi palvella kumpaakin: magneettikuvauslaitteella saadaan sekä rakenteellinen MRI ja DTI että toiminnallinen fMRI. Ratkaisevaa on, mitä mitataan.",
     sources: [NOTES, GLOVER, LE_BIHAN, FERRARI],
   },
+  {
+    id: "menetelmat-14",
+    topic: "menetelmat",
+    type: "mc",
+    level: 3,
+    ideas: ["PET"],
+    prompt:
+      "Haluat selvittää, kuinka paljon elävän ihmisen aivoissa on serotoniinitransporttereita. Mikä menetelmä sopii tähän, ja miksi?",
+    options: [
+      "PET: kohteeseen sitoutuvan merkkiaineen säteily mitataan",
+      "fMRI: transporttereiden määrä näkyy veren happipitoisuuden muutoksina",
+      "MEG: transporttereiden toiminta synnyttää mitattavan magneettikentän",
+      "DTI: transportterit ohjaavat vesimolekyylien diffuusion suuntaa",
+    ],
+    correct: 0,
+    explanation:
+      "PET:llä voidaan mitata erilaisia molekyylejä elävässä kudoksessa: se mittaa radioaktiivisen isotoopin lähettämää gammasäteilyä, ja merkkiaine määrää, mitä mitataan (esim. [11C]MADAM sitoutuu serotoniinitransporttereihin). fMRI, MEG ja DTI mittaavat veren happipitoisuutta, hermosolujen magneettikenttää ja veden diffuusiota, eikä mikään niistä kerro tietyn molekyylin määrästä.",
+    sources: [NOTES],
+  },
+  {
+    id: "menetelmat-15",
+    topic: "menetelmat",
+    type: "match",
+    level: 1,
+    ideas: ["MEG"],
+    prompt: "MEG:llä mitataan aivojen hyvin heikkoja magneettikenttiä. Yhdistä mittauksen osa ja sen tehtävä.",
+    pairs: [
+      ["Pyramidisolujen synkroniset postsynaptiset potentiaalit", "Synnyttävät mitattavan magneettikentän"],
+      ["SQUID-anturit", "Mittaavat suprajohtavina heikkoja magneettikenttiä"],
+      ["Nestemäinen helium", "Jäähdyttää anturit noin −269 asteeseen"],
+      ["Magneettisesti suojattu huone", "Vähentää ulkopuolisia sähkömagneettisia häiriöitä"],
+    ],
+    explanation:
+      "MEG mittaa samojen pyramidisoluvirtojen synnyttämää magneettikenttää, joiden sähkökenttää EEG mittaa. SQUID-anturit toimivat vain noin −269 asteessa, jolloin ne ovat suprajohtavia eikä niissä ole sähkövastusta, ja suojattu huone pitää ulkoiset häiriöt poissa heikoista signaaleista.",
+    sources: [NOTES],
+  },
+  {
+    id: "menetelmat-16",
+    topic: "menetelmat",
+    type: "mc",
+    level: 2,
+    ideas: ["rakenteelliset ja toiminnalliset kuvantamismenetelmät"],
+    prompt:
+      "Magneettikuvauslaitteella voidaan tehdä MRI-, DTI- ja fMRI-kuvauksia. Miten ne jakautuvat rakenteellisiin ja toiminnallisiin menetelmiin?",
+    options: [
+      "Rakenteellisia ovat MRI ja DTI, toiminnallinen on fMRI",
+      "Rakenteellisia ovat MRI ja fMRI, toiminnallinen on DTI",
+      "Rakenteellinen on MRI, toiminnallisia ovat DTI ja fMRI",
+      "Rakenteellinen on DTI, toiminnallisia ovat MRI ja fMRI",
+    ],
+    correct: 0,
+    explanation:
+      "Ratkaisevaa on, mitä mitataan, ei laite. MRI kuvaa kudosten rakennetta ja DTI valkean aineen ratojen kulkua vesimolekyylien diffuusion suunnasta, kun taas fMRI seuraa veren happipitoisuuden (BOLD-signaalin) muutoksia ajassa tehtävän aikana.",
+    sources: [NOTES, GLOVER, LE_BIHAN],
+  },
+  {
+    id: "menetelmat-17",
+    topic: "menetelmat",
+    type: "mc",
+    level: 3,
+    ideas: ["aktivaation korrelatiivisuus kuvantamistutkimuksissa"],
+    prompt:
+      "fMRI-tutkimuksessa eräs aivoalue aktivoituu aina, kun koehenkilöt ratkaisevat laskutehtäviä, eikä muissa alueissa näy muutosta. Mikä päätelmä on perusteltu?",
+    options: [
+      "Alue liittyy laskemiseen, mutta sen välttämättömyys vaatii muuta näyttöä",
+      "Alue on välttämätön laskemiselle, joten sen vaurio estäisi laskemisen kokonaan",
+      "Muut aivoalueet eivät osallistu laskemiseen, koska niissä ei näkynyt aktivaatiota",
+      "Alue ei osallistu laskemiseen, koska aktivaatio on pelkkä korrelaatio",
+    ],
+    correct: 0,
+    explanation:
+      "Aktivaatio on korrelaatio: se ei kerro, että alue on kausaalisesti välttämätön, vaan syy-yhteyteen tarvitaan muuta yhtenevää näyttöä (konvergenssi). Muiden alueiden hiljaisuuskaan ei todista mitään, koska mikään menetelmä ei näe koko aivotoimintaa: näytön puuttuminen ei ole näyttöä puuttumisesta.",
+    sources: [NOTES],
+  },
+  {
+    id: "menetelmat-18",
+    topic: "menetelmat",
+    type: "open",
+    level: 2,
+    ideas: ["aktivaation korrelatiivisuus kuvantamistutkimuksissa"],
+    prompt:
+      "Mikään aivotutkimuksen menetelmä ei ”lue” koko aivojen toimintaa. Mitä tästä seuraa tulosten tulkinnalle, kun alue aktivoituu tai ei aktivoidu tehtävän aikana, ja miten syy-yhteys voidaan osoittaa?",
+    modelAnswer:
+      "Menetelmät tarkastelevat aina tiettyä, rajattua osaa aivotoiminnasta, joten jotakin voi jäädä huomaamatta: se, ettei aktivaatiota näy, ei osoita, ettei alue osallistu tehtävään. Näkyvä aktivaatio taas on korrelaatio eikä kerro, että alue on tehtävälle kausaalisesti välttämätön. Syy-yhteyteen tarvitaan muuta yhtenevää näyttöä (konvergenssi).",
+    keyPoints: [
+      "Menetelmä näkee vain rajatun osan aivotoiminnasta, joten aktivaation puuttuminen ei osoita, ettei alue osallistu",
+      "Näkyvä aktivaatio on korrelaatio eikä osoita alueen olevan kausaalisesti välttämätön",
+      "Syy-yhteyteen tarvitaan muuta yhtenevää näyttöä (konvergenssi)",
+    ],
+    explanation:
+      "Kuvantamistulos kertoo, mitä mitattiin, ei kaikkea, mitä aivoissa tapahtui. Siksi päätelmät aivoalueen roolista nojaavat useiden lähteiden yhtenevään näyttöön.",
+    sources: [NOTES],
+  },
+  {
+    id: "menetelmat-19",
+    topic: "menetelmat",
+    type: "open",
+    level: 2,
+    ideas: ["fNIRS"],
+    prompt: "Mitä fNIRS mittaa, ja miksi se ulottuu vain aivokuoren pintaan ja on paikallisesti fMRI:tä epätarkempi?",
+    modelAnswer:
+      "fNIRS laskee lähi-infrapunavalon avulla hapekkaan ja hapettoman hemoglobiinin pitoisuuksien muutoksia aivokuoressa, eli se seuraa fMRI:n tapaan veren happipitoisuutta. Valo siroaa ja vaimenee kudoksessa, joten mittaus ulottuu vain aivokuoren pintaan, ja paikallinen tarkkuus (noin 10–20 mm) jää fMRI:tä heikommaksi.",
+    keyPoints: [
+      "Mittaa lähi-infrapunavalolla hapekkaan ja hapettoman hemoglobiinin pitoisuuksien muutoksia (veren happipitoisuutta)",
+      "Valo siroaa ja vaimenee kudoksessa, joten mittaus ulottuu vain aivokuoren pintaan",
+      "Siksi paikallinen tarkkuus on fMRI:tä heikompi",
+    ],
+    explanation:
+      "fNIRS ja fMRI seuraavat samaa verenkiertoon perustuvaa ilmiötä, joten kummankin ajallinen tarkkuus on rajallinen. Ero syntyy siitä, kuinka syvälle ja kuinka tarkasti mittaus kudokseen ulottuu.",
+    sources: [FERRARI, SCHOLKMANN, GLOVER],
+  },
 ];
 
 export default questions;

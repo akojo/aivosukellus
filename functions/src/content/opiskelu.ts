@@ -246,6 +246,25 @@ const questions: Question[] = [
       "Hajautettu harjoittelu ja itsensä testaaminen ovat ainoat korkean arvion saaneet tekniikat, ja ne on helppo yhdistää: kun samaan aiheeseen palataan eri päivinä testaamalla itseään, käytössä ovat molemmat.",
     sources: [DUNLOSKY],
   },
+  {
+    id: "opiskelu-14",
+    topic: "opiskelu",
+    type: "mc",
+    level: 2,
+    ideas: ["vähähyötyiset opiskelutekniikat"],
+    prompt:
+      "Opiskelija valmistautuu tenttiin lukemalla muistiinpanonsa useaan kertaan ja alleviivaamalla niistä tärkeimmät kohdat. Miten Dunloskyn ym. (2013) katsaus arvioi hänen tekniikkansa?",
+    options: [
+      "Ne saivat matalan arvion, koska ne eivät paranna suoriutumista johdonmukaisesti",
+      "Ne saivat korkean arvion, koska useimmat opiskelijat käyttävät niitä menestyksekkäästi",
+      "Ne saivat keskitasoisen arvion: niistä on lupaavaa mutta vielä rajallista näyttöä",
+      "Alleviivaus sai matalan arvion, mutta uudelleen lukeminen sai korkean arvion",
+    ],
+    correct: 0,
+    explanation:
+      "Uudelleen lukeminen ja alleviivaus arvioitiin vähähyötyisiksi: useimmat opiskelijat kertovat käyttävänsä niitä, mutta ne eivät paranna suoriutumista johdonmukaisesti. Kirjoittajat suosittelevat niiden sijaan muita tekniikoita, esimerkiksi itsensä testaamista uudelleen lukemisen asemesta.",
+    sources: [DUNLOSKY],
+  },
 ];
 
 export default questions;

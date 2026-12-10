@@ -219,6 +219,43 @@ const questions: Question[] = [
       "Näköinformaatio jaetaan jo aivokuoren alapuolella kahteen pääväylään, mikä on esimerkki aivojen rinnakkaisesta tiedonkäsittelystä.",
     sources: [NOTES],
   },
+  {
+    id: "nako-radat-13",
+    topic: "nako-radat",
+    type: "match",
+    level: 1,
+    ideas: ["verkkokalvon rakenne"],
+    prompt: "Yhdistä verkkokalvon solutyyppi ja sen tehtävä.",
+    pairs: [
+      ["Sauvasolut", "Näkeminen hämärässä ja pimeässä"],
+      ["Tappisolut", "Yksityiskohtien ja värien näkeminen"],
+      ["Bipolaarisolut", "Välittävät reseptorien tiedon gangliosoluille"],
+      ["Amakriini- ja horisontaalisolut", "Integroivat tietoa lateraalisesti verkkokalvon sisällä"],
+      ["Gangliosolut", "Niiden aksonit muodostavat näköhermon"],
+    ],
+    explanation:
+      "Reseptorien fotopigmentti absorboi fotoneja, mikä muuttaa reseptorisolun kalvopotentiaalia. Bipolaarisolut ottavat tiedon vastaan reseptoreilta ja lähettävät sen gangliosoluille, amakriini- ja horisontaalisolut yhdistelevät tietoa sivusuunnassa, ja gangliosolujen aksonit vievät sen näköhermona aivoihin.",
+    sources: [NOTES],
+  },
+  {
+    id: "nako-radat-14",
+    topic: "nako-radat",
+    type: "mc",
+    level: 2,
+    ideas: ["kortikaalinen sokeus"],
+    prompt:
+      "Potilaan molemmat V1-alueet ovat tuhoutuneet, mutta hänen silmänsä, näköhermonsa ja LGN:nsä ovat terveet. Mikä on todennäköisin seuraus?",
+    options: [
+      "Ei tietoista näköä missään näkökentässä, koska V1 on portti tietoiseen näköön",
+      "Vain vasemman näkökentän sokeus, koska oikea V1 käsittelee vasenta näkökenttää",
+      "Tietoinen näkö säilyy, koska LGN välittää verkkokalvon tiedon suoraan ylemmille näköalueille",
+      "Sokeus vain toisessa silmässä, koska kumpikin V1 vastaa yhdestä silmästä",
+    ],
+    correct: 0,
+    explanation:
+      "Molemminpuolinen V1-vaurio aiheuttaa kortikaalisen sokeuden: V1 on portti tietoiseen näköhavaintoon, ja kun molemmat puolet tuhoutuvat, ylemmät näköalueet eivät saa perussignaalia, vaikka silmät toimivat. Yksipuolinen vaurio veisi vain vastakkaisen näkökentän puoliskon (hemianopia), koska aivopuoliskot jakavat näkökentän eivätkä silmiä.",
+    sources: [NOTES],
+  },
 ];
 
 export default questions;

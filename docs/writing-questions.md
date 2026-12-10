@@ -46,10 +46,8 @@ existing one fits, with a line saying what it covers.
 
 Each idea should be asked by at least two question types, true/false not
 counted, so the student meets it from more than one direction and cannot answer
-from the look of one familiar question. The bank test enforces this. Its
-`KNOWN_GAPS` list names the ideas still short of it: close a gap with a question
-of a type the idea lacks, then delete the idea from the list. The list may only
-shrink: a new gap fails the test, and so does a closed one still listed.
+from the look of one familiar question. The bank test enforces this, so a new
+idea comes with at least two questions of different types.
 
 ## Question types
 

@@ -274,6 +274,139 @@ const questions: Question[] = [
       "Stroop-ilmiössä yhden piirteen (sanan) käsittely häiritsee toisen (värin) käsittelyä, koska lukeminen on pitkälle harjoiteltua ja automatisoitunutta: tahatonta, nopeaa ja vaikeasti kontrolloitavaa, joten se on aktiivisesti estettävä. Automaattisuus syntyy harjoittelusta: kun MacLeod ja Dunbar (1988) harjoittivat koehenkilöitä nimeämään uusia muotoja värien nimillä 20 tuntia, häiriön suunta kääntyi.",
     sources: [SCARPINA, MACLEOD_DUNBAR, MOORS],
   },
+  {
+    id: "tarkkaavaisuus-15",
+    topic: "tarkkaavaisuus",
+    type: "match",
+    level: 2,
+    ideas: ["dikoottinen kuuntelu ja cocktailkutsuilmiö", "tarkkaamattomuussokeus", "jaettu tarkkaavaisuus", "automatisoituminen"],
+    prompt: "Yhdistä tutkimus ja sen keskeinen havainto.",
+    pairs: [
+      ["Cherry (1953)", "Ei-seuratusta viestistä muistettiin fyysiset piirteet mutta ei merkitystä"],
+      ["Wood ja Cowan (1995)", "Noin kolmannes muisti kuulleensa nimensä viestissä, jota ei seurannut"],
+      ["Simons ja Chabris (1999)", "Täysin näkyvä odottamaton kohde saattoi jäädä huomaamatta tarkkailutehtävän aikana"],
+      ["Strayer ja Johnston (2001)", "Puhelinkeskustelu, myös handsfree, kaksinkertaisti huomaamatta jääneet liikennevalot"],
+      ["MacLeod ja Dunbar (1988)", "20 tunnin harjoittelu käänsi Stroop-tyyppisen häiriön suunnan"],
+    ],
+    explanation:
+      "Cherryn dikoottisen kuuntelun kokeet osoittivat, että tarkkailematon viesti jää merkitykseltään käsittelemättä, mutta Wood ja Cowan näyttivät, että oma nimi voi silti tulla läpi (cocktailkutsuilmiö). Simonsin ja Chabrisin gorillakoe on tarkkaamattomuussokeuden klassikko, Strayerin ja Johnstonin ajosimulaattorikokeet osoittivat tarkkaavaisuuden jakamisen hinnan, ja MacLeodin ja Dunbarin koe sen, että automaattisuus syntyy harjoittelusta.",
+    sources: [NOTES, WOOD_COWAN, SIMONS_CHABRIS, STRAYER, MACLEOD_DUNBAR],
+  },
+  {
+    id: "tarkkaavaisuus-16",
+    topic: "tarkkaavaisuus",
+    type: "open",
+    level: 1,
+    ideas: ["tarkkaavaisuuden neljä osa-aluetta"],
+    prompt: "Tarkkaavaisuuden tutkimus jäsennetään neljän kysymyksen kautta. Mitkä ne ovat, ja mitä keskittymiseen kuuluu?",
+    modelAnswer:
+      "Tarkkaavaisuuden tutkimuksen kysymykset ovat kohteiden valikointi eli miten valitaan ärsyke, johon tarkkaavaisuus kohdistuu; keskittyminen valittuihin kohteisiin; tarkkaavaisuuden jakaminen useiden tehtävien kesken; ja tarkkaavaisuuden ylläpito. Keskittymiseen kuuluu sekä keskittyminen hälyn keskellä että tarkkaavaisuuden suuntautuminen yllättävään, huomiota vaativaan ärsykkeeseen.",
+    keyPoints: [
+      "Kohteiden valikointi: mihin ärsykkeeseen tarkkaavaisuus kohdistuu",
+      "Keskittyminen valittuihin kohteisiin: sekä hälyn keskellä että suuntautuminen yllättävään, huomiota vaativaan ärsykkeeseen",
+      "Tarkkaavaisuuden jakaminen useiden tehtävien kesken",
+      "Tarkkaavaisuuden ylläpito",
+    ],
+    explanation:
+      "Neljä kysymystä jäsentävät tarkkaavaisuuden tutkimuksen: esimerkiksi cocktailkutsuilmiö ja suodatinmallit kuuluvat valikointiin ja puhelimessa puhuminen ajaessa jakamiseen.",
+    sources: [NOTES],
+  },
+  {
+    id: "tarkkaavaisuus-17",
+    topic: "tarkkaavaisuus",
+    type: "open",
+    level: 2,
+    ideas: ["visuaalisen tietoisuuden valikoiva ja ei-valikoiva reitti"],
+    prompt:
+      "Visuaalinen tietoisuus muodostuu kahden reitin kautta. Vertaa valikoivaa ja ei-valikoivaa reittiä: mitä kumpikin tuottaa ja miten?",
+    modelAnswer:
+      "Valikoivaa reittiä pitkin prosessoidaan tarkasti vain muutama kohde, ja kohteet on valittava yksitellen tunnistettaviksi. Ei-valikoiva reitti tuottaa koko näkymästä karkean yleisanalyysin tai yleisvaikutelman (ensemble, ”gist”) globaalin tai tilastollisen tiedon perusteella, ilman että kohteita valitaan yksitellen.",
+    keyPoints: [
+      "Valikoiva reitti: muutaman kohteen tarkka prosessointi ja tunnistus",
+      "Valikoivan reitin kohteet on valittava yksitellen",
+      "Ei-valikoiva reitti: karkea yleisvaikutelma (gist, ensemble) koko näkymästä",
+      "Ei-valikoiva reitti perustuu globaaliin tai tilastolliseen tietoon ilman kohteiden yksittäistä valintaa",
+    ],
+    explanation:
+      "Reitit täydentävät toisiaan: koko näkymästä syntyy yleisvaikutelma ilman kohteiden valintaa, mutta yksittäisen kohteen tarkka tunnistus vaatii valikoivaa reittiä.",
+    sources: [NOTES, WOLFE_2011],
+  },
+  {
+    id: "tarkkaavaisuus-18",
+    topic: "tarkkaavaisuus",
+    type: "mc",
+    level: 2,
+    ideas: ["piirteiden yhdistämisteoria"],
+    prompt:
+      "Miksi virheelliset piirreyhdistelmät (illusory conjunctions) olivat Treismanille tärkeä todiste piirteiden yhdistämisteorian puolesta?",
+    options: [
+      "Ne osoittavat, että piirteet käsitellään erikseen ja sidotaan yhteen tarkkaavaisuudella",
+      "Ne osoittavat, että esine havaitaan kokonaisuutena ennen kuin sen piirteitä käsitellään lainkaan",
+      "Ne osoittavat, että konjunktiohaku on yhtä nopeaa kuin yksittäisen piirteen haku",
+      "Ne osoittavat, että väri ja muoto rekisteröidään vasta keskittyneen tarkkaavaisuuden vaiheessa",
+    ],
+    correct: 0,
+    explanation:
+      "Kun tarkkaavaisuus on muualla, piirteet, kuten väri ja muoto, voivat yhdistyä väärin. Tämä viittaa siihen, että ne rekisteröidään erikseen esitarkkaavaisessa vaiheessa ja sidotaan yhdeksi esineeksi vasta keskittyneen tarkkaavaisuuden avulla.",
+    sources: [TREISMAN_SCHMIDT, TREISMAN_GELADE, WOLFE_2020],
+  },
+  {
+    id: "tarkkaavaisuus-19",
+    topic: "tarkkaavaisuus",
+    type: "open",
+    level: 2,
+    ideas: ["automatisoituminen"],
+    prompt:
+      "Mitä tarkoittaa, että jokin toiminto on automatisoitunut, ja miten automaattisuus syntyy? Perustele jollakin tutkimuksella.",
+    modelAnswer:
+      "Automatisoitunut toiminto on tahaton, nopea ja vaikeasti kontrolloitava: se käynnistyy aikomatta, ja jos se haittaa tehtävää, se on estettävä aktiivisesti, kuten lukeminen Stroop-tehtävässä. Automaattisuus syntyy harjoittelusta: MacLeodin ja Dunbarin (1988) kokeessa koehenkilöt opettelivat nimeämään uusia muotoja värien nimillä, ja 20 tunnin harjoittelun jälkeen muotojen nimeäminen häiritsi värien nimeämistä eikä enää päinvastoin.",
+    keyPoints: [
+      "Automatisoitunut toiminto on tahaton: se käynnistyy ilman aikomusta",
+      "Se on nopea ja vaikeasti kontrolloitava, joten tehtävää haittaavaa automaattista toimintoa on estettävä aktiivisesti",
+      "Automaattisuus syntyy harjoittelusta, esimerkiksi riittävä harjoittelu käänsi Stroop-tyyppisen häiriön suunnan",
+    ],
+    explanation:
+      "Lukeminen häiritsee värin nimeämistä Stroop-tehtävässä, koska se on pitkälle harjoiteltua. MacLeodin ja Dunbarin koe näytti, että automaattisuus syntyy harjoittelusta: kun uutta tehtävää harjoiteltiin tarpeeksi, se alkoi häiritä tehtävää, joka oli aiemmin häirinnyt sitä.",
+    sources: [SCARPINA, MACLEOD_DUNBAR, MOORS],
+  },
+  {
+    id: "tarkkaavaisuus-20",
+    topic: "tarkkaavaisuus",
+    type: "mc",
+    level: 3,
+    ideas: ["jaettu tarkkaavaisuus"],
+    prompt:
+      "Ajosimulaattorikokeessa yksi kuljettaja kuuntelee radiota ja toinen käy vapaata keskustelua handsfree-puhelimella. Mitä Strayerin ja Johnstonin (2001) tulosten mukaan tapahtuu, ja miksi?",
+    options: [
+      "Keskustelija jättää liikennevaloja useammin huomaamatta, koska keskustelu vie tarkkaavaisuutta ajamiselta",
+      "Kumpikaan ei aja huonommin, koska handsfree-laitteella keskustelijankin kädet ovat vapaina ohjaamiseen",
+      "Radion kuuntelija jättää enemmän valoja huomaamatta, koska hän ei voi itse tahdittaa kuulemaansa puhetta",
+      "Molemmat ajavat yhtä huonosti, koska mikä tahansa samanaikainen kuunteleminen kuormittaa kuljettajan tarkkaavaisuutta",
+    ],
+    correct: 0,
+    explanation:
+      "Radion tai äänikirjan kuuntelu ei haitannut simuloitua ajamista, mutta vapaa puhelinkeskustelu, myös handsfree-laitteella, kaksinkertaisti huomaamatta jääneet liikennevalot ja hidasti reaktioita. Haitta ei siis johdu käsistä eikä pelkästä kuuntelusta, vaan siitä, että keskustelu vie tarkkaavaisuutta ajamiselta.",
+    sources: [NOTES, STRAYER],
+  },
+  {
+    id: "tarkkaavaisuus-21",
+    topic: "tarkkaavaisuus",
+    type: "open",
+    level: 2,
+    ideas: ["tarkkaamattomuussokeus"],
+    prompt:
+      "Mitä tarkkaamattomuussokeus (inattentional blindness) on, ja mitä se kertoo siitä, mitä ympäristöstämme havaitsemme ja muistamme?",
+    modelAnswer:
+      "Tarkkaamattomuussokeudessa ihminen ei havaitse täysin näkyvää, odottamatonta kohdetta, koska hänen tarkkaavaisuutensa on muualla, kuten gorillakokeessa tarkkailutehtävän aikana. Ilman tarkkaavaisuutta kohteita ei välttämättä havaita lainkaan: havaitsemme ja muistamme vain ne kohteet ja yksityiskohdat, joihin keskittynyt tarkkaavaisuus kohdistuu, vaikka näkymä tuntuu meistä yksityiskohtaiselta.",
+    keyPoints: [
+      "Täysin näkyvä, odottamaton kohde jää huomaamatta, kun tarkkaavaisuus on sidottu muualle (esim. gorillakoe)",
+      "Ilman tarkkaavaisuutta kohdetta ei välttämättä havaita lainkaan",
+      "Havaitsemme ja muistamme vain ne kohteet ja yksityiskohdat, joihin keskittynyt tarkkaavaisuus kohdistuu",
+    ],
+    explanation:
+      "Simons ja Chabris (1999) päättelivät tarkkaamattomuussokeuden ja muutossokeuden tutkimuksista, että havaitsemme ja muistamme vain sen, mihin keskittynyt tarkkaavaisuus kohdistuu. Kohteen näkyminen näkökentässä ei siis yksin riitä havainnon syntymiseen.",
+    sources: [NOTES, SIMONS_CHABRIS],
+  },
 ];
 
 export default questions;

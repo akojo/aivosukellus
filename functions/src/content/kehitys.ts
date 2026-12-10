@@ -219,6 +219,60 @@ const questions: Question[] = [
       "Tutkijoiden mukaan synapsien muodostuminen ja karsinta ovat ihmisellä heterokronisia eli ajoittuvat aivokuoren eri alueilla eri aikoihin.",
     sources: [HUTTENLOCHER, NOTES],
   },
+  {
+    id: "kehitys-13",
+    topic: "kehitys",
+    type: "open",
+    level: 2,
+    ideas: ["aivokuoren kerrosten muodostuminen"],
+    prompt:
+      "Kuvaile, miten aivokuoren kerrokset muodostuvat: missä järjestyksessä ne syntyvät ja miksi, mikä määrää hermosolun tyypin ja kerroksen, ja mikä vaikuttaa myöhemmin siihen, millaiseksi alueeksi aivokuoren osa erikoistuu?",
+    modelAnswer:
+      "Ventrikulaarialueella syntyvät hermosolut vaeltavat kohti pintaa, ja kukin uusi soluaalto kerrostuu edellisen päälle, joten syvimmät kerrokset syntyvät ensin (L6 → L5 → L4 → L3 → L2) ja sen jälkeen alkaa gliasolujen tuotanto. Solun syntypaikka ja syntymäaika määräävät sen tyypin (eksitatorinen tai inhibitorinen) ja kerroksen. Aivokuoren alueiden myöhempi erikoistuminen (alueidentiteetti) taas perustuu kemiallisiin pitoisuusgradientteihin ja talamuksen tuottamaan aktiivisuuteen.",
+    keyPoints: [
+      "Uusi soluaalto kerrostuu edellisen päälle, joten syvimmät kerrokset syntyvät ensin ja pinnallisimmat viimeisinä",
+      "Solun syntypaikka ja syntymäaika määräävät sen tyypin ja kerroksen",
+      "Alueiden myöhempi erikoistuminen perustuu kemiallisiin pitoisuusgradientteihin ja talamuksen tuottamaan aktiivisuuteen",
+    ],
+    explanation:
+      "Solun tyyppi ja kerros ratkeavat siis jo sen syntyessä, kun taas aivokuoren alueen toiminnallinen erikoistuminen muovautuu vasta myöhemmin.",
+    sources: [NOTES],
+  },
+  {
+    id: "kehitys-14",
+    topic: "kehitys",
+    type: "mc",
+    level: 2,
+    ideas: ["hermosolujen vaellus"],
+    prompt: "Miten aivokuoren inhibitoriset hermosolut päätyvät aivokuorelle?",
+    options: [
+      "Ne vaeltavat sivusuunnassa ganglionaarisista ulokkeista kohti aivokuorta",
+      "Ne kiipeävät gliasolujen ”kiipeilyköysiä” pitkin ventrikulaarialueelta pintaan",
+      "Ne syntyvät aivokuoren pinnalla ja vaeltavat sieltä kohti ventrikulaarialuetta",
+      "Ne eivät vaella, vaan eksitatoriset solut muuttuvat paikallaan inhibitorisiksi",
+    ],
+    correct: 0,
+    explanation:
+      "Inhibitoriset hermosolut vaeltavat tangentiaalisesti eli sivusuunnassa ganglionaarisista ulokkeista. Gliasolujen kiipeilyköysiä pitkin hermostoputken sisäpinnalta kohti ulko-osia vaeltavat säteittäisesti aivokuoren eksitatoriset hermosolut, ja solun tyyppi määräytyy jo sen syntypaikan ja -ajan perusteella.",
+    sources: [NOTES],
+  },
+  {
+    id: "kehitys-15",
+    topic: "kehitys",
+    type: "order",
+    level: 3,
+    ideas: ["aivoalueiden eriaikainen kypsyminen ja myelinaatio", "synapsien muodostus ja karsinta"],
+    prompt: "Järjestä Huttenlocherin ja Dabholkarin (1997) havainnot siihen järjestykseen, jossa ne tapahtuvat lapsen kehityksessä.",
+    items: [
+      "Synapsitiheys saavuttaa huippunsa kuuloaivokuorella",
+      "Synapsitiheys saavuttaa huippunsa otsalohkon etuosassa",
+      "Synapsien karsinta päättyy kuuloaivokuorella",
+      "Synapsien karsinta päättyy otsalohkon etuosassa",
+    ],
+    explanation:
+      "Synapsitiheys huipentuu kuuloaivokuorella noin 3 kuukauden iässä ja otsalohkon etuosassa vasta 15 kuukauden iän jälkeen, eli molemmat huiput osuvat varhaislapsuuteen. Karsinta ajoittuu vasta myöhäislapsuuteen: se päättyy kuuloaivokuorella noin 12 vuoden iässä mutta jatkuu otsalohkon etuosassa nuoruusiän puoliväliin. Aistialue kypsyy siis aikaisemmin kuin otsalohkon etuosa.",
+    sources: [HUTTENLOCHER],
+  },
 ];
 
 export default questions;

@@ -1,5 +1,8 @@
 import type { Question } from "./types.js";
 
+const NOTES = "Luentomuistiinpanot";
+const OPENSTAX_CNS =
+  "Betts, J. G., Young, K. A., Wise, J. A. ym. (2022). Anatomy and Physiology 2e, luku 13.2: The Central Nervous System. OpenStax, Rice University.";
 const OPENSTAX_10_4 =
   "Spielman, R. M., Jenkins, W. J. & Lovett, M. D. (2020). Psychology 2e, luku 10.4: Emotion. OpenStax. https://openstax.org/books/psychology-2e/pages/10-4-emotion";
 const SIMIC =
@@ -209,12 +212,12 @@ const questions: Question[] = [
     level: 3,
     ideas: ["tunneilmaisut ja kulttuuri"],
     prompt:
-      "Yhdysvaltalainen ja japanilainen koehenkilö katsovat vastenmielistä elokuvaa ensin yksin ja sitten toisen ihmisen läsnä ollessa. Mitä kulttuuristen näyttösääntöjen (display rules) perusteella voi odottaa?",
+      "Yhdysvaltalaisessa ja japanilaisessa koehenkilössä herätetään kielteinen tunne ensin heidän ollessaan yksin ja sitten toisen ihmisen läsnä ollessa. Mitä kulttuuristen näyttösääntöjen (display rules) perusteella voi odottaa?",
     options: [
-      "Yksin molemmat ilmaisevat inhoa, seurassa japanilainen ilmaisee sitä vähemmän",
-      "Japanilainen kokee inhoa heikommin, koska tunnekokemus on kulttuurisidonnainen",
-      "Kumpikaan ei ilmaise inhoa yksin, koska ilmeet ovat viestintää muille",
-      "Molemmat ilmaisevat inhoa samoin kummassakin tilanteessa, koska ilmeet ovat universaaleja",
+      "Yksin molemmat ilmaisevat tunnettaan, seurassa japanilainen ilmaisee sitä vähemmän",
+      "Japanilainen kokee tunteen heikommin, koska tunnekokemus on kulttuurisidonnainen",
+      "Kumpikaan ei ilmaise tunnettaan yksin, koska ilmeet ovat viestintää muille",
+      "Molemmat ilmaisevat tunnettaan samoin kummassakin tilanteessa, koska ilmeet ovat universaaleja",
     ],
     correct: 0,
     explanation:
@@ -258,6 +261,116 @@ const questions: Question[] = [
     ],
     explanation:
       "Uudelleenarviointi on usein tukahduttamista tehokkaampi, koska se muuttaa tunnetta ennen kuin se on täysin syntynyt, kun taas tukahduttaminen peittää vain ilmaisun.",
+    sources: [GROSS],
+  },
+  {
+    id: "tunteet-14",
+    topic: "tunteet",
+    type: "open",
+    level: 3,
+    ideas: ["tunteen ja mielialan ero"],
+    prompt:
+      "Liisa on ollut koko viikon alakuloinen osaamatta sanoa miksi. Matti suuttuu, kun bussi ajaa hänen ohitseen pysäkillä. Kumpi kokee tunnetta, kumpi mielialaa, ja miksi? Miten Russellin perustason affektin (core affect) käsite selittää eron?",
+    modelAnswer:
+      "Matti kokee tunnetta: se on suhteellisen voimakas, tietoisesti koettu reaktio, joka kohdistuu johonkin, tässä ohi ajaneeseen bussiin. Liisa kokee mielialaa: se on pitkäkestoisempi ja heikompi tila, joka ei kohdistu tiettyyn syyhyn. Russellin mukaan kummassakin on kyse samasta perustason affektista: se koetaan mielialana, kun se on ”vapaasti leijuvaa”, ja tunteena, kun se liitetään johonkin syyhyn.",
+    keyPoints: [
+      "Matin suuttumus on tunne: voimakas, johonkin kohdistuva reaktio",
+      "Liisan alakulo on mieliala: pitkäkestoisempi, heikompi, ei tiettyä kohdetta tai syytä",
+      "Russell: sama perustason affekti on mieliala, kun se on vapaasti leijuvaa, ja tunne, kun se liitetään johonkin syyhyn",
+    ],
+    explanation:
+      "Tunne ja mieliala eroavat voimakkuudeltaan, kestoltaan ja siinä, kohdistuvatko ne johonkin. Russellin mukaan ratkaisevaa on, liitetäänkö perustason affekti johonkin syyhyn.",
+    sources: [OPENSTAX_10_4, RUSSELL],
+  },
+  {
+    id: "tunteet-15",
+    topic: "tunteet",
+    type: "open",
+    level: 3,
+    ideas: ["tunneilmaisut ja kulttuuri"],
+    prompt:
+      "Ovatko tunneilmeet universaaleja vai kulttuurisesti opittuja? Perustele tutkimustuloksilla ja selitä, mitä kulttuuri tunteiden ilmaisussa säätelee.",
+    modelAnswer:
+      "Ilmeet itse ovat universaaleja: synnynnäisesti sokeiden urheilijoiden spontaanit tunneilmeet eivät eronneet näkevien ilmeistä, joten ilmeiden tuottaminen ei riipu havaintoon perustuvasta oppimisesta, ja tunneilmeet tunnistetaan kaikissa kulttuureissa sattumaa paremmin, tarkimmin kuitenkin oman ryhmän jäseniltä. Kulttuuri säätelee ilmaisua näyttösääntöjen kautta: ne määrittävät, millaisia tunteiden ilmaisuja pidetään hyväksyttävinä. Esimerkiksi japanilaiset ilmaisivat kielteisiä tunteita vain yksin, yhdysvaltalaiset myös muiden seurassa.",
+    keyPoints: [
+      "Synnynnäisesti sokeiden ilmeet eivät eroa näkevien ilmeistä: ilmeiden tuottaminen ei vaadi muiden ilmeiden näkemistä",
+      "Tunneilmeet tunnistetaan kaikissa kulttuureissa sattumaa paremmin, tarkimmin oman ryhmän jäseniltä",
+      "Näyttösäännöt: kulttuuri määrää, milloin ja millaisia tunteiden ilmaisuja pidetään hyväksyttävinä (esim. japanilaiset ja yhdysvaltalaiset muiden seurassa)",
+      "Johtopäätös: ilmeet ovat universaaleja, niiden sosiaalinen säätely opittua",
+    ],
+    explanation:
+      "Universaalius ja kulttuuri eivät sulje toisiaan pois: ilmeiden tuottaminen ja tunnistaminen ovat yhteisiä kaikille, mutta se, milloin ilmeitä näytetään, on opittua.",
+    sources: [OPENSTAX_10_4, MATSUMOTO_WILLINGHAM, ELFENBEIN],
+  },
+  {
+    id: "tunteet-16",
+    topic: "tunteet",
+    type: "mc",
+    level: 2,
+    ideas: ["kasvopalautehypoteesi"],
+    prompt:
+      "Mitä kasvopalautehypoteesi (facial feedback hypothesis) väittää, ja mitä sitä koskevien kokeiden meta-analyysi on osoittanut?",
+    options: [
+      "Kasvojen liikkeet vaikuttavat tunnekokemukseen; vaikutus on pieni ja vaihteleva",
+      "Kasvojen liikkeet vaikuttavat tunnekokemukseen; vaikutus on suuri ja toistuu kaikissa kokeissa",
+      "Tunnekokemus määrää ilmeen, mutta ilme ei vaikuta kokemukseen; tulos on toistunut hyvin",
+      "Muiden ilmeiden näkeminen tarttuu katsojan tunteisiin; vaikutus on suuri ja pysyvä",
+    ],
+    correct: 0,
+    explanation:
+      "Kasvopalautehypoteesin mukaan omien kasvojen liikkeet vaikuttavat tunnekokemukseen. Colesin ym. (2019) meta-analyysin mukaan vaikutus on kuitenkin pieni ja vaihteleva.",
+    sources: [OPENSTAX_10_4, STRACK, COLES],
+  },
+  {
+    id: "tunteet-17",
+    topic: "tunteet",
+    type: "open",
+    level: 2,
+    ideas: ["kasvopalautehypoteesi"],
+    prompt:
+      "Kuvaa Strackin ym. (1988) kynäkoe: miten koehenkilöiden kasvojen liikkeisiin vaikutettiin, mitä havaittiin ja mitä tulos kertoo kasvopalautehypoteesista?",
+    modelAnswer:
+      "Koehenkilöt pitivät kynää suussaan joko asennossa, joka helpotti hymyyn tarvittavien lihasten käyttöä, tai asennossa, joka esti sen, ja arvioivat samalla sarjakuvien hauskuutta. Sarjakuvat koettiin hauskemmiksi, kun kynän asento helpotti hymylihasten käyttöä. Tulos tukee kasvopalautehypoteesia, jonka mukaan kasvojen liikkeet vaikuttavat tunnekokemukseen.",
+    keyPoints: [
+      "Kynän asento suussa joko helpotti tai esti hymylihasten käyttöä",
+      "Sarjakuvat arvioitiin hauskemmiksi, kun asento helpotti hymylihasten käyttöä",
+      "Tulos tukee kasvopalautehypoteesia: kasvojen liikkeet vaikuttavat tunnekokemukseen",
+    ],
+    explanation:
+      "Kynäkoe on kasvopalautehypoteesin tunnetuin tuki. Myöhemmän meta-analyysin mukaan kasvopalautteen vaikutus tunnekokemukseen on kuitenkin pieni ja vaihteleva.",
+    sources: [OPENSTAX_10_4, STRACK, COLES],
+  },
+  {
+    id: "tunteet-18",
+    topic: "tunteet",
+    type: "mc",
+    level: 1,
+    ideas: ["hypotalamus"],
+    prompt:
+      "Näet käärmeen, ja sydämesi alkaa hakata ja hengityksesi kiihtyy. Mikä aivojen rakenne käynnistää tämän tunnereaktioon kuuluvan sympaattisen hermoston aktivaation?",
+    options: ["Hypotalamus", "Talamus", "Hippokampus", "Pikkuaivot"],
+    correct: 0,
+    explanation:
+      "Hypotalamus käynnistää tunnereaktioon kuuluvan sympaattisen hermoston aktivaation. Talamus välittää aistitietoa mantelitumakkeeseen ja aivokuorelle, ja hippokampus yhdistää tunnekokemuksen kognitioon ja muistiin. Pikkuaivot osallistuvat hienomotoriikkaan ja motoriseen oppimiseen.",
+    sources: [OPENSTAX_10_4, SIMIC, NOTES, OPENSTAX_CNS],
+  },
+  {
+    id: "tunteet-19",
+    topic: "tunteet",
+    type: "mc",
+    level: 3,
+    ideas: ["tunteiden säätely"],
+    prompt:
+      "Opiskelija saa huonon arvosanan ja peittää pettymyksensä ilmeiltään, ettei kukaan huomaisi sitä. Mitä Grossin tutkimusten perusteella on odotettavissa?",
+    options: [
+      "Pettymys näkyy vähemmän mutta tuntuu yhtä vahvana, ja fysiologinen reaktiivisuus kasvaa",
+      "Pettymys sekä näkyy että tuntuu vähemmän, koska opiskelija tulkitsee tilanteen uudelleen",
+      "Pettymys tuntuu vähemmän kuin ilman peittämistä, mutta tilanne jää heikommin mieleen",
+      "Pettymys näkyy vähemmän, ja tilanne jää tavallista paremmin opiskelijan mieleen",
+    ],
+    correct: 0,
+    explanation:
+      "Opiskelija tukahduttaa tunteensa: tukahduttaminen vaikuttaa tunteen syntyprosessin myöhäisessä vaiheessa estämällä tunteen ulkoiset merkit. Se vähentää ilmaisua mutta ei tunnekokemusta, heikentää muistia ja lisää fysiologista reaktiivisuutta. Tunnekokemusta vähentäisi uudelleenarviointi, joka ei heikennä muistia.",
     sources: [GROSS],
   },
 ];

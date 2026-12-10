@@ -239,6 +239,113 @@ const questions: Question[] = [
       "Aivokuoren liikealueelta lähtevät liikekäskyt kulkevat radassa, jonka säikeet pääosin vaihtavat puolta ennen selkäydintä. Siksi toisen aivopuoliskon vaurio näkyy kehon vastakkaisella puolella.",
     sources: [NOTES, OPENSTAX_CNS, OPENSTAX_MOTOR],
   },
+  {
+    id: "aivot-14",
+    topic: "aivot",
+    type: "match",
+    level: 2,
+    ideas: ["ydinjatkos", "pikkuaivot", "tyvitumakkeet", "talamus"],
+    prompt: "Yhdistä aivojen rakenne ja sen tehtävä.",
+    pairs: [
+      ["Ydinjatkos", "Elintärkeiden refleksien, kuten hengityksen ja sykkeen, säätely"],
+      ["Pikkuaivot", "Hienomotoriikka: liikkeiden korjaaminen aistipalautteen perusteella"],
+      ["Tyvitumakkeet", "Tahdonalaisen motoriikan säätely, joka häiriintyy Parkinsonin taudissa"],
+      ["Talamus", "Aistitiedon väliasema matkalla aivokuoren primaareille alueille"],
+    ],
+    explanation:
+      "Sekä pikkuaivot että tyvitumakkeet säätelevät liikkeitä: pikkuaivot vertaavat liiketietoa kehosta tulevaan aistipalautteeseen ja korjaavat lihaksille meneviä käskyjä, ja tyvitumakkeiden liikesäätely häiriintyy, kun mustan tumakkeen dopamiinisolut kuolevat Parkinsonin taudissa.",
+    sources: [NOTES, OPENSTAX_CNS],
+  },
+  {
+    id: "aivot-15",
+    topic: "aivot",
+    type: "mc",
+    level: 2,
+    ideas: ["ydinjatkos"],
+    prompt: "Miksi ydinjatkoksen alueen aivoinfarkti on usein kohtalokas?",
+    options: [
+      "Ydinjatkos säätelee elintärkeitä refleksejä, kuten hengitystä ja sykettä",
+      "Ydinjatkos säätelee nälkää, janoa ja ruumiinlämpöä",
+      "Ydinjatkos säätelee hormonieritystä aivolisäkkeen kautta",
+      "Ydinjatkoksessa sijaitsee primaari liikealue, joka ohjaa kaikkia liikkeitä",
+    ],
+    correct: 0,
+    explanation:
+      "Ydinjatkos on taka-aivoihin kuuluva aivorungon osa, joka säätelee elintärkeitä refleksejä, kuten hengitystä ja sydämen sykettä. Nälkää, janoa, ruumiinlämpöä ja aivolisäkkeen hormonieritystä säätelee hypotalamus, ja primaari liikealue on otsalohkossa.",
+    sources: [NOTES],
+  },
+  {
+    id: "aivot-16",
+    topic: "aivot",
+    type: "match",
+    level: 2,
+    ideas: ["valkea aine ja aivokurkiainen"],
+    prompt: "Yhdistä käsite ja sen kuvaus.",
+    pairs: [
+      ["Komissuraaliradat", "Yhdistävät aivopuoliskot toisiinsa, esimerkiksi aivokurkiainen"],
+      ["Assosiaatioradat", "Yhdistävät saman aivopuoliskon aivokuoren eri osia"],
+      ["Projektioradat", "Yhdistävät aivokuoren hermoston alempiin osiin, mm. talamuksen kautta"],
+      ["Harmaa aine", "Lähinnä soomaosia, dendriittejä ja gliasoluja; muodostaa aivokuoren"],
+      ["Valkea aine", "Lähinnä aksoneita, joiden myeliinitupet antavat sille värin"],
+    ],
+    explanation:
+      "Valkea aine on aivokuoren alapuolella, ja se koostuu radoista eli aksonikimpuista; radat nimetään sen mukaan, mitä ne yhdistävät. Aivokurkiainen (corpus callosum) on komissuraalirata, ja projektioradoista nousevat tuovat aistitietoa aivokuorelle ja laskevat vievät liikekäskyjä lihaksiin.",
+    sources: [NOTES],
+  },
+  {
+    id: "aivot-17",
+    topic: "aivot",
+    type: "match",
+    level: 1,
+    ideas: ["aivokuoren rakenne"],
+    prompt: "Yhdistä aivokuoren rakenteeseen liittyvä käsite ja sen kuvaus.",
+    pairs: [
+      ["Gyrus", "Aivokuoren poimu"],
+      ["Sulcus", "Poimujen välinen uurre"],
+      ["Kerrosrakenne", "Aivokuoressa on yleisimmin kuusi päällekkäistä solutasoa"],
+      ["Sarakerakenne", "Pystysuoran solujoukon solut käsittelevät samoja asioita"],
+      ["Brodmannin alueet", "Aivokuoren jako solurakenteen (sytoarkkitehtuurin) perusteella"],
+    ],
+    explanation:
+      "Poimut ja uurteet lisäävät aivokuoren pinta-alaa, joten pääkallon rajalliseen tilaan mahtuu paljon aivokuorta eli harmaata ainetta. Kerros- ja sarakerakenne kuvaavat, miten aivokuoren solut ovat järjestäytyneet, ja Brodmannin alueet jakavat aivokuoren sen mukaan, millainen solurakenne alueella on.",
+    sources: [NOTES, OPENSTAX_CNS],
+  },
+  {
+    id: "aivot-18",
+    topic: "aivot",
+    type: "match",
+    level: 1,
+    ideas: ["aivo-selkäydinneste"],
+    prompt: "Yhdistä aivo-selkäydinnestettä (likvoria) sisältävä tila ja sen sijainti.",
+    pairs: [
+      ["Lateraalikammiot (oikea ja vasen)", "Isoaivopuoliskoissa"],
+      ["Kolmas aivokammio", "Väliaivoissa"],
+      ["Neljäs aivokammio", "Pikkuaivojen edessä; jatkuu selkäytimen sisään"],
+      ["Subaraknoidaalitila", "Aivokalvojen välissä"],
+    ],
+    explanation:
+      "Aivokammiot ovat yhteydessä toisiinsa ja aivojen ja pääkallon väliseen subaraknoidaalitilaan, joten likvor sekä ympäröi aivoja että täyttää niiden sisäiset ontelot. Se kelluttaa aivoja, suojaa niitä iskuilta, välittää ravinteita ja poistaa kuona-aineita.",
+    sources: [NOTES],
+  },
+  {
+    id: "aivot-19",
+    topic: "aivot",
+    type: "open",
+    level: 2,
+    ideas: ["prefrontaalinen aivokuori"],
+    prompt:
+      "Miksi prefrontaalinen aivokuori luetaan assosiaatioalueisiin, ja mitä toimintoja sen vaurio voisi heikentää?",
+    modelAnswer:
+      "Prefrontaalinen aivokuori eli otsalohkojen etuosa ei ole primaari tai sekundaarinen aisti- tai liikealue, vaan assosiaatioaluetta, joka yhdistelee eri aistipiirien tietoa ja liittyy korkeammanasteiseen tiedonkäsittelyyn. Koska se on keskeinen toiminnanohjaukselle, sen vaurio voisi heikentää tavoitteellista toimintaa, suunnitelmallisuutta, työmuistia sekä tarkkaavaisuuden ja tunteiden säätelyä.",
+    keyPoints: [
+      "Prefrontaalinen aivokuori ei ole primaari tai sekundaarinen aisti- tai liikealue, vaan assosiaatioaluetta",
+      "Assosiaatioalueet yhdistelevät eri aistipiirien tietoa ja liittyvät korkeammanasteiseen tiedonkäsittelyyn",
+      "Vaurio voisi heikentää toiminnanohjausta, esimerkiksi suunnitelmallisuutta, työmuistia tai tunteiden säätelyä",
+    ],
+    explanation:
+      "Primaarien alueiden ympärillä ovat sekundaariset alueet, ja muu aivokuori on assosiaatioaluetta. Koska prefrontaalinen aivokuori ohjaa tavoitteellista toimintaa, sen vaurion voi odottaa näkyvän toiminnanohjauksen ja säätelyn ongelmina.",
+    sources: [NOTES],
+  },
 ];
 
 export default questions;

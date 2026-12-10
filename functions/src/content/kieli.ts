@@ -163,7 +163,7 @@ const questions: Question[] = [
       "Papua-Uuden-Guinean danikansan kielessä on vain kaksi värisanaa (vaalea ja tumma), ja siksi he erottavat värejä selvästi huonommin kuin englanninpuhujat.",
     answer: false,
     explanation:
-      "Danit erottivat värejä yhtä hyvin kuin englanninpuhujat, vaikka heillä on vain kaksi värisanaa. Tulos on ristiriidassa Sapirin ja Whorfin vahvan väitteen kanssa, jonka mukaan kieli määrää ajattelun.",
+      "Danit erottivat värejä yhtä hyvin kuin englanninpuhujat, vaikka heillä on vain kaksi värisanaa. Tulos on ristiriidassa Sapirin ja Whorfin väitteen kanssa, jonka mukaan kieli määrää ajattelun.",
     sources: [OPENSTAX_7_2],
   },
   {
@@ -182,7 +182,7 @@ const questions: Question[] = [
     ],
     correct: 0,
     explanation:
-      "Mandariinikiinassa aikaa kuvataan myös pystysuunnassa, ja sen puhujat tunnistivat kuukausien ajallisia suhteita nopeammin pystysuuntaisen esivihjeen (priming) jälkeen. Boroditskyn (2001) mukaan tulos viittaa siihen, että kielelliset tottumukset muokkaavat ajattelutottumuksia. Dani-tulos puhuu kielen vaikutusta vastaan, ja kaksi muuta vaihtoehtoa koskevat kielen kehitystä eivätkä kielen ja ajattelun suhdetta. Sapirin ja Whorfin vahvaa väitettä, että kieli määrää ajattelun, pidetään nykyään liian ehdottomana.",
+      "Mandariinikiinassa aikaa kuvataan myös pystysuunnassa, ja sen puhujat tunnistivat kuukausien ajallisia suhteita nopeammin pystysuuntaisen esivihjeen (priming) jälkeen. Boroditskyn (2001) mukaan tulos viittaa siihen, että kielelliset tottumukset muokkaavat ajattelutottumuksia. Dani-tulos puhuu kielen vaikutusta vastaan, ja kaksi muuta vaihtoehtoa koskevat kielen kehitystä eivätkä kielen ja ajattelun suhdetta. Sapirin ja Whorfin väitettä, että kieli määrää ajattelun, pidetään nykyään liian ehdottomana.",
     sources: [OPENSTAX_7_2],
   },
   {
@@ -223,6 +223,113 @@ const questions: Question[] = [
     explanation:
       "Klassisessa mallissa Wernicken alue vastaa ymmärtämisestä ja Brocan alue tuottamisesta, ja niitä yhdistää kaarikimppu (arcuate fasciculus). Nykyinen kahden radan malli (dual-stream model) perustuu kuvantamistutkimuksiin, mutta klassinen malli on edelleen pohja afasian oireiden ymmärtämiselle.",
     sources: [OPENSTAX_3_4, LE_LUI_2024, LUI_WROTEN_2025],
+  },
+  {
+    id: "kieli-13",
+    topic: "kieli",
+    type: "open",
+    level: 2,
+    ideas: ["kielen tunnusmerkit"],
+    prompt:
+      "Kieli on viestinnän muoto, mutta kaikki viestintä ei ole kieltä. Mikä erottaa kielen muusta viestinnästä, ja voiko kieli olla muuta kuin puhuttua?",
+    modelAnswer:
+      "Monet lajit viestivät asennoilla, liikkeillä, hajuilla tai äänillä, mutta tämä ei ole kieltä. Kielessä on sanasto (leksikko) ja kielioppi eli systemaattiset säännöt, joiden mukaan sanoja käytetään ja järjestetään merkitysten välittämiseksi. Kieli voi olla puhuttua, viitottua tai kirjoitettua.",
+    keyPoints: [
+      "Kielessä on sanasto (leksikko)",
+      "Kielessä on kielioppi: systemaattiset säännöt sanojen käyttämiseen ja järjestämiseen",
+      "Kieli voi olla myös viitottua tai kirjoitettua, ei vain puhuttua",
+    ],
+    explanation:
+      "Kielen tunnusmerkki ei ole viestintäkanava, kuten ääni, vaan sanaston ja sääntöjärjestelmän yhdistelmä. Siksi viittomakieli on kieltä, mutta esimerkiksi eläinten hajuviestintä ei ole.",
+    sources: [OPENSTAX_7_2],
+  },
+  {
+    id: "kieli-14",
+    topic: "kieli",
+    type: "order",
+    level: 2,
+    ideas: ["kielen rakenneyksiköt"],
+    prompt: "Järjestä kielen yksiköt pienimmästä suurimpaan sen mukaan, miten ne rakentuvat toisistaan.",
+    items: ["Foneemi", "Morfeemi", "Sana", "Leksikko"],
+    explanation:
+      "Foneemi on kielen äänteellinen perusyksikkö. Foneemeista muodostuu morfeemeja, kielen pienimpiä merkitystä kantavia yksiköitä, ja niistä sanoja; kielen kaikkien sanojen kokonaisuus on leksikko.",
+    sources: [OPENSTAX_7_2],
+  },
+  {
+    id: "kieli-15",
+    topic: "kieli",
+    type: "order",
+    level: 2,
+    ideas: ["kielen kehitys"],
+    prompt: "Järjestä kielen kehityksen vaiheet siihen järjestykseen, jossa ne ilmenevät lapsella.",
+    items: [
+      "Suosii äitinsä ääntä ja erottaa äitinsä kielen muista kielistä",
+      "Jokeltelee: toistaa yksittäisiä tavuja, joihin tulee vähitellen vaihtelua",
+      "Erottaa enää lähinnä ympäristönsä kielissä käytettyjä foneemeja",
+      "Puhuu kahden sanan lauseita",
+      "Puhuu vähintään kolmen sanan lauseita",
+    ],
+    explanation:
+      "Vastasyntynyt suosii jo äitinsä ääntä. Jokeltelu alkaa muutaman elinkuukauden jälkeen, ja noin vuoden iässä foneemien erottelu on kaventunut ympäristön kieliin. Kahden sanan lauseet ilmenevät tyypillisesti 18–24 kuukauden iässä ja vähintään kolmen sanan lauseet 2–3-vuotiaana.",
+    sources: [OPENSTAX_7_2],
+  },
+  {
+    id: "kieli-16",
+    topic: "kieli",
+    type: "open",
+    level: 3,
+    ideas: ["Chomskyn kielen omaksumisen teoria"],
+    prompt:
+      "Kuvitellaan, että lasten kielen havaittaisiin kehittyvän eri kulttuureissa hyvin eri tahtiin ja eri järjestyksessä sen mukaan, kuinka järjestelmällisesti vanhemmat palkitsevat lasta oikeista sanoista. Mitä tällainen havainto merkitsisi Chomskyn näkemykselle kielen omaksumisesta, ja kenen näkemystä se tukisi?",
+    modelAnswer:
+      "Havainto olisi ristiriidassa Chomskyn näkemyksen kanssa. Chomskyn (1965) mukaan kielen omaksumisen mekanismit ovat biologisesti määräytyneitä, ja tätä tukee juuri se, että kieli kehittyy ilman opetusta samaa kaavaa noudattaen eri kulttuureissa. Palkkioiden mukaan vaihteleva kehitys tukisi sen sijaan Skinnerin (1957) näkemystä, jonka mukaan kieli opitaan vahvistamisen avulla.",
+    keyPoints: [
+      "Havainto olisi ristiriidassa Chomskyn näkemyksen kanssa",
+      "Chomskyn mukaan kielen omaksumisen mekanismit ovat biologisesti määräytyneitä, mitä tukee kehityksen samankaltaisuus eri kulttuureissa ilman opetusta",
+      "Havainto tukisi Skinnerin näkemystä: kieli opitaan vahvistamisen avulla",
+    ],
+    explanation:
+      "Chomskyn näkemys ennustaa, että kieli kehittyy samaa kaavaa eri kulttuureissa opetuksesta riippumatta, koska omaksumisen mekanismit ovat synnynnäisiä. Palkkioiden mukaan vaihteleva kehitys sopisi sen sijaan vahvistamiseen perustuvaan oppimiseen.",
+    sources: [OPENSTAX_7_2],
+  },
+  {
+    id: "kieli-17",
+    topic: "kieli",
+    type: "mc",
+    level: 2,
+    ideas: ["kriittinen kausi ja Genien tapaus"],
+    prompt:
+      "Genie eli lähes vailla sosiaalista kontaktia ja kieltä noin 13-vuotiaaksi. Mitä hänen kielestään havaittiin pelastamisen jälkeen?",
+    options: [
+      "Hän oppi laajan sanaston, mutta ei koskaan hallinnut kielioppia",
+      "Hän oppi kieliopin nopeasti, mutta hänen sanastonsa jäi hyvin suppeaksi",
+      "Hän ei oppinut yhtään sanaa, koska kielelle altistuminen alkoi liian myöhään",
+      "Hän saavutti ikätovereidensa kielitaidon muutamassa vuodessa ilman opetusta",
+    ],
+    correct: 0,
+    explanation:
+      "Genie oppi nopeasti laajan sanaston, mutta kielioppia hän ei koskaan oppinut hallitsemaan. Tämä sopii ajatukseen kriittisestä kaudesta: kielen omaksumiskyky on suurimmillaan varhain, ja erityisesti kieliopin omaksuminen näyttää edellyttävän kielelle altistumista varhain.",
+    sources: [OPENSTAX_7_2],
+  },
+  {
+    id: "kieli-18",
+    topic: "kieli",
+    type: "open",
+    level: 3,
+    ideas: ["kielellinen determinismi"],
+    prompt:
+      "Mitä Sapirin ja Whorfin kielellinen determinismi (linguistic determinism) väittää? Miten danikansan väritutkimus ja Boroditskyn tutkimus mandariinikiinan puhujista suhtautuvat siihen?",
+    modelAnswer:
+      "Kielellisen determinismin mukaan kieli määrää ajattelun. Danikansan kielessä on vain kaksi värisanaa, mutta he erottivat värejä yhtä hyvin kuin englanninpuhujat, mikä puhuu sitä vastaan, että kieli määräisi ajattelun. Boroditskyn (2001) tutkimuksessa mandariinikiinan puhujat, joiden kielessä aikaa kuvataan myös pystysuunnassa, hahmottivat kuukausien ajallisia suhteita nopeammin pystysuuntaisen esivihjeen jälkeen, mikä viittaa siihen, että kielelliset tottumukset muokkaavat ajattelutottumuksia. Käsitys, että kieli määrää ajattelun, on siis liian ehdoton, mutta kieli voi muokata ajattelutottumuksia.",
+    keyPoints: [
+      "Kielellinen determinismi: kieli määrää tai muokkaa ajattelua",
+      "Danit erottivat värejä yhtä hyvin kahdesta värisanasta huolimatta, mikä puhuu sitä vastaan, että kieli määrää ajattelun",
+      "Mandariinikiinan puhujat hahmottivat ajan suhteita nopeammin pystysuuntaisen vihjeen jälkeen: kieli muokkaa ajattelutottumuksia",
+      "Käsitys, että kieli määrää ajattelun, on liian ehdoton; kieli voi kuitenkin muokata ajattelutottumuksia",
+    ],
+    explanation:
+      "Tutkimukset eivät ole ristiriidassa keskenään: kieli ei määrää, mitä pystymme havaitsemaan, mutta se voi muokata tottumuksia, joilla ajattelemme.",
+    sources: [OPENSTAX_7_2],
   },
 ];
 

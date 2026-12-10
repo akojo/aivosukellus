@@ -191,6 +191,25 @@ const questions: Question[] = [
       "Skeemat tehostavat tiedonkäsittelyä, mutta samat nopeat oletukset ja automaattiset rutiinit voivat johtaa virheisiin. Tapahtumaskeemat myös vaihtelevat kulttuureittain: tervehdys voi olla kädenpuristus, kielen näyttäminen tai nyrkkien yhteen lyöminen.",
     sources: [OPENSTAX_7_1],
   },
+  {
+    id: "kasitteet-12",
+    topic: "kasitteet",
+    type: "open",
+    level: 2,
+    ideas: ["kognitio"],
+    prompt:
+      "Opiskelutoverisi väittää, että kognitio tarkoittaa vain tietoista, sanoin kuvailtavaa päättelyä. Miten oikaisisit häntä?",
+    modelAnswer:
+      "Kognitio on yksinkertaisesti ajattelua, ja se on paljon laajempi kuin tietoinen päättely: se kattaa havaitsemisen, tiedon, ongelmanratkaisun, arvioinnin, kielen ja muistin prosessit. Lisäksi kaikkea kognitiota ei koeta tietoisesti, joten tietoiseen päättelyyn rajattu määritelmä on liian kapea.",
+    keyPoints: [
+      "Kognitio on ajattelua laajasti",
+      "Se kattaa esimerkiksi havaitsemisen, ongelmanratkaisun, kielen ja muistin prosessit",
+      "Kaikki kognitio ei ole tietoista",
+    ],
+    explanation:
+      "Kognitio kattaa havaitsemisen, ongelmanratkaisun, kielen ja muistin prosessit, ja suuri osa niistä etenee ilman, että koemme niitä tietoisesti.",
+    sources: [OPENSTAX_7_1],
+  },
 ];
 
 export default questions;

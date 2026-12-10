@@ -236,6 +236,99 @@ const questions: Question[] = [
       "Schacter luokittelee salpautumisen unohtamisen muodoksi. Koodausvirhe taas ei ole unohtamista: mitä ei ole koodattu, sitä ei ole koskaan ollut pitkäkestoisessa muistissa.",
     sources: [OPENSTAX_8_3, SCHACTER_1999],
   },
+  {
+    id: "muistivirheet-13",
+    topic: "muistivirheet",
+    type: "open",
+    level: 2,
+    ideas: ["Ebbinghausin unohtamiskäyrä"],
+    prompt:
+      "Millainen on Ebbinghausin unohtamiskäyrän muoto, ja mitä säästömenetelmällä (savings) mitataan?",
+    modelAnswer:
+      "Unohtaminen on nopeinta heti oppimisen jälkeen, minkä jälkeen se hidastuu ja käyrä tasaantuu. Säästömenetelmässä lista opetellaan viiveen jälkeen uudelleen, ja muistamista mitataan sillä, kuinka suuri osa alkuperäisestä opetteluajasta säästyy eli kuinka paljon nopeammin lista opitaan toisella kerralla.",
+    keyPoints: [
+      "Unohtaminen on nopeinta pian oppimisen jälkeen",
+      "Sen jälkeen unohtaminen hidastuu ja käyrä tasaantuu",
+      "Säästömenetelmä mittaa, kuinka paljon nopeammin aiemmin opittu opitaan uudelleen (säästynyt osuus opetteluajasta)",
+    ],
+    explanation:
+      "Ebbinghaus opetteli itse merkityksettömiä tavulistoja ja mittasi säästöä eri viiveiden jälkeen. Murre ja Dros (2015) toistivat kokeen viiveillä 20 minuutista 31 päivään, ja käyrä muistutti alkuperäistä.",
+    sources: [OPENSTAX_8_3, MURRE_DROS],
+  },
+  {
+    id: "muistivirheet-14",
+    topic: "muistivirheet",
+    type: "mc",
+    level: 2,
+    ideas: ["salamavalomuisti"],
+    prompt:
+      "Talarico ja Rubin (2003) kirjasivat opiskelijoiden muistot syyskuun 11. päivän iskuista ja arkisesta tapahtumasta seuraavana päivänä ja kysyivät niistä uudelleen myöhemmin. Mitä he havaitsivat?",
+    options: [
+      "Kummankin muiston yhdenmukaisuus heikkeni yhtä paljon, mutta vain iskujen muistossa varmuus säilyi",
+      "Iskujen muisto säilyi yhdenmukaisena, kun taas arkisen tapahtuman muisto muuttui ajan myötä selvästi",
+      "Kummankin muiston yhdenmukaisuus, eloisuus ja usko muiston paikkansapitävyyteen heikkenivät yhtä paljon",
+      "Iskujen muisto muuttui nopeammin kuin arkinen muisto, koska voimakas tunne häiritsi koodausta",
+    ],
+    correct: 0,
+    explanation:
+      "Yhdenmukaisuus heikkeni molemmissa muistoissa yhtä paljon, mutta vain salamavalomuistoissa eloisuus ja usko muiston paikkansapitävyyteen säilyivät. Salamavalomuistolle on siis ominaista varmuus, ei arkimuistoja parempi tarkkuus.",
+    sources: [OPENSTAX_8_2, TALARICO_RUBIN],
+  },
+  {
+    id: "muistivirheet-15",
+    topic: "muistivirheet",
+    type: "open",
+    level: 3,
+    ideas: ["salamavalomuisti"],
+    prompt:
+      "Ystäväsi kertoo muistavansa elävästi, missä hän oli ja mitä teki kuullessaan järkyttävän uutisen vuosia sitten, ja on muistostaan täysin varma. Miksi muistoon ei voi luottaa sen eloisuuden ja varmuuden perusteella?",
+    modelAnswer:
+      "Kyse on salamavalomuistosta, elävästä muistosta järisyttävästä tapahtumasta. Talaricon ja Rubinin (2003) tutkimuksessa tällaiset muistot muuttuivat ajan myötä yhtä paljon kuin arkiset muistot, mutta niiden eloisuus ja usko niiden paikkansapitävyyteen säilyivät. Salamavalomuistolle on siis ominaista varmuus eikä tarkkuus, joten varmuus ei kerro, pitääkö muisto paikkansa.",
+    keyPoints: [
+      "Kyseessä on salamavalomuisto: elävä muisto järisyttävästä tapahtumasta",
+      "Salamavalomuistot muuttuvat ajan myötä yhtä paljon kuin arkiset muistot",
+      "Eloisuus ja varmuus säilyvät, vaikka tarkkuus heikkenee, joten varmuus ei kerro tarkkuudesta",
+    ],
+    explanation:
+      "Salamavalomuistoa erottaa arkimuistosta se, miltä se tuntuu, ei se, kuinka hyvin se pitää paikkansa. Siksi oma varmuus ei ole hyvä mittari tällaisen muiston oikeellisuudelle.",
+    sources: [OPENSTAX_8_2, TALARICO_RUBIN],
+  },
+  {
+    id: "muistivirheet-16",
+    topic: "muistivirheet",
+    type: "match",
+    level: 2,
+    ideas: ["retroaktiivinen interferenssi", "muistin seitsemän syntiä"],
+    prompt: "Yhdistä tilanne ja muistin ilmiö, joka sen selittää.",
+    pairs: [
+      ["Muutettuasi uuteen osoitteeseen et enää muista vanhaa osoitettasi", "Retroaktiivinen interferenssi"],
+      ["Vuoden vaihduttua kirjoitat vahingossa edellisen vuosiluvun", "Proaktiivinen interferenssi"],
+      ["Tunnistat tuttavasi, mutta hänen nimensä ei juuri nyt tule mieleesi", "Salpautuminen (blocking)"],
+      ["Et tunnista oikeaa kuvaa kolikosta, jota käytät päivittäin", "Koodausvirhe (encoding failure)"],
+    ],
+    explanation:
+      "Retroaktiivisessa interferenssissä uusi tieto häiritsee vanhan muistamista, proaktiivisessa vanha tieto uuden. Salpautumisessa tieto on tallessa mutta tilapäisesti saavuttamattomissa, koodausvirheessä sitä ei ole koskaan tallennettu.",
+    sources: [OPENSTAX_8_3, CRAWFORD, SCHACTER_1999],
+  },
+  {
+    id: "muistivirheet-17",
+    topic: "muistivirheet",
+    type: "open",
+    level: 3,
+    ideas: ["silminnäkijän varmuus"],
+    prompt:
+      "Milloin silminnäkijän varmuus kertoo tunnistuksen tarkkuudesta ja milloin ei? Miten tunnistus kannattaa tämän vuoksi järjestää?",
+    modelAnswer:
+      "Wixtedin ja Wellsin (2017) mukaan ensimmäinen, saastumaton tunnistus, joka tehdään reilussa rivistössä ilman tunnistuksen järjestäjän vaikutusta, on informatiivinen: varmat ensitunnistukset ovat yllättävän tarkkoja ja epävarmat virhealttiita. Myöhemmin esimerkiksi vahvistavan palautteen myötä kasvanut varmuus ei kerro tarkkuudesta. Siksi suositellaan sokkoutettua tunnistusta, jossa järjestäjä ei tiedä, kuka rivistössä on epäilty.",
+    keyPoints: [
+      "Ensimmäisen, saastumattoman tunnistuksen varmuus kertoo tarkkuudesta: varma on yleensä tarkka, epävarma virhealtis",
+      "Myöhemmin, esimerkiksi palautteen myötä, kasvanut varmuus ei kerro tarkkuudesta",
+      "Tunnistus järjestetään reilussa rivistössä ilman järjestäjän vaikutusta, esim. sokkoutettuna",
+    ],
+    explanation:
+      "Jennifer Thompsonin tapauksessa epävarma ensitunnistus muuttui poliisin palautteen myötä oikeudessa täydeksi varmuudeksi, vaikka tunnistus oli väärä. Ratkaisevaa on siis varmuus ensimmäisellä kerralla, ei myöhemmin.",
+    sources: [OPENSTAX_8_3, WIXTED_WELLS],
+  },
 ];
 
 export default questions;

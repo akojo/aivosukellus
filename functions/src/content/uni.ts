@@ -286,6 +286,171 @@ const questions: Question[] = [
       "CBT-I on turvallinen ja tehokas myös silloin, kun unettomuuden rinnalla on muita sairauksia. Sen heikkouksia ovat riippuvuus potilaan sitoutumisesta, työläys ja huono saatavuus.",
     sources: [OPENSTAX_4_4, PARRINO],
   },
+  {
+    id: "uni-15",
+    topic: "uni",
+    type: "open",
+    level: 2,
+    ideas: ["valveillaolo ja tietoisuus sisällöistä"],
+    prompt:
+      "Mitkä ovat tietoisuuden kaksi pääkomponenttia? Selitä vegetatiivisen tilan avulla, miten ne voivat erota toisistaan, ja mitä kipuärsyke tällaisen potilaan aivoissa aktivoi.",
+    modelAnswer:
+      "Tietoisuuden pääkomponentit ovat valveillaolo (wakefulness) ja tietoisuus sisällöistä (awareness). Vegetatiivisessa tilassa potilas on valveilla mutta ilman tietoisuutta sisällöistä. Kipuärsyke aktivoi hänen primaarit aistialueensa, mutta ne ovat toiminnallisesti irti ylemmän tason assosiaatioalueista, joita tietoisuus edellyttää.",
+    keyPoints: [
+      "Pääkomponentit: valveillaolo ja tietoisuus sisällöistä",
+      "Vegetatiivisessa tilassa potilas on valveilla mutta ei tietoinen sisällöistä",
+      "Kipuärsyke aktivoi primaarit aistialueet, mutta ne ovat toiminnallisesti irti tietoisuuteen tarvittavista ylemmän tason assosiaatioalueista",
+    ],
+    explanation:
+      "Vegetatiivinen tila osoittaa, että valveillaolo ei yksin riitä tietoisuuteen: aistitieto voi saavuttaa primaarit alueet tulematta tietoiseksi.",
+    sources: [LAUREYS],
+  },
+  {
+    id: "uni-16",
+    topic: "uni",
+    type: "match",
+    level: 2,
+    ideas: ["unen säätely: vuorokausirytmi ja unipaine"],
+    prompt: "Yhdistä unen säätelyyn liittyvä käsite ja sen kuvaus.",
+    pairs: [
+      ["Suprakiasmaattinen tumake", "Hypotalamuksen keskeinen biologinen kello, jonka valo tahdistaa"],
+      ["Melatoniini", "Käpyrauhasen hormoni, jonka pitoisuus on korkeimmillaan pimeällä"],
+      ["Prosessi S", "Kaksiprosessimallin homeostaattinen unipaine"],
+      ["Prosessi C", "Kaksiprosessimallin vuorokausirytmi"],
+      ["Univelka", "Kasautuva suoritusvaje, jota ihminen ei itse juuri huomaa"],
+    ],
+    explanation:
+      "Suprakiasmaattinen tumake tahdistuu verkkokalvolta tulevan valotiedon avulla ja ohjaa käpyrauhasen melatoniinin eritystä. Borbélyn kaksiprosessimallissa homeostaattinen unipaine (S) ja vuorokausirytmi (C) säätelevät unta yhdessä. Van Dongenin ym. (2003) kokeessa rajoitettu uni heikensi suoritusta kumulatiivisesti, vaikka koettu uneliaisuus nousi vain alussa.",
+    sources: [OPENSTAX_4_1, LI_2026, DOHERTY, BORBELY, ACHERMANN, VAN_DONGEN],
+  },
+  {
+    id: "uni-17",
+    topic: "uni",
+    type: "order",
+    level: 2,
+    ideas: ["univaiheet ja unisykli"],
+    prompt:
+      "Järjestä muutokset siihen järjestykseen, jossa ne ilmenevät ensimmäisen unisyklin aikana nukahtamisesta alkaen.",
+    items: [
+      "Alfarytmi vaimenee",
+      "EEG:hen ilmaantuu unisukkuloita ja K-komplekseja",
+      "Suurijännitteiset, matalataajuiset hitaat aallot hallitsevat EEG:tä",
+      "EEG aktivoituu valveen kaltaiseksi, lihakset lamaantuvat ja silmät liikkuvat nopeasti",
+    ],
+    explanation:
+      "Alfarytmin vaimeneminen on paras merkki nukahtamisesta. NREM-uni syvenee vaiheista N1 ja N2 (unisukkulat ja K-kompleksit) hidasaaltouneen (N3), ja EEG muuttuu yhä suurijännitteisemmäksi ja hitaammaksi. NREM-unta seuraa REM-uni, jossa EEG on aktivoitunut kuin valveilla ja lihakset ovat lamaantuneet.",
+    sources: [OPENSTAX_4_3, DOHERTY, SILBER, PATEL],
+  },
+  {
+    id: "uni-18",
+    topic: "uni",
+    type: "open",
+    level: 3,
+    ideas: ["aktivaatio–synteesiteoria"],
+    prompt:
+      "Mistä unet syntyvät aktivaatio–synteesiteorian mukaan, ja miten teoria eroaa psykoanalyyttisesta näkemyksestä unista? Miten Hobson on myöhemmin kehittänyt ajatusta REM-unen merkityksestä?",
+    modelAnswer:
+      "Hobsonin ja McCarleyn aktivaatio–synteesiteorian mukaan aivot, erityisesti aivorunko, aktivoituvat REM-unessa itsestään, ja uni syntyy, kun aivokuori tulkitsee tätä aktivaatiota. Teoria johtaa unet REM-unen neurofysiologiasta eikä pidä niitä pohjimmiltaan merkityksellisinä viesteinä, toisin kuin psykoanalyyttinen näkemys, jonka mukaan unet ovat tiedostamattoman ilmaisua. Myöhemmin Hobson on esittänyt, että REM-uni voisi olla esitietoisuuden (protoconsciousness) tila, joka tarjoaa maailmasta virtuaalitodellisuusmallin valvetietoisuuden tueksi.",
+    keyPoints: [
+      "REM-unen aikana aivorunko aktivoituu itsestään",
+      "Aivokuori tulkitsee (syntetisoi) aktivaation uneksi",
+      "Unet eivät ole pohjimmiltaan merkityksellisiä viestejä, toisin kuin psykoanalyysissa, jossa ne ilmaisevat tiedostamatonta",
+      "Myöhemmin Hobson: REM-uni esitietoisuuden tilana, joka tarjoaa virtuaalitodellisuusmallin maailmasta",
+    ],
+    explanation:
+      "Aktivaatio–synteesiteoria selittää unet neurofysiologialla eikä tiedostamattomilla toiveilla. Hobsonin myöhempi esitietoisuusajatus antaa REM-unelle tehtävän valvetietoisuuden tukena.",
+    sources: [OPENSTAX_4_3, EISER, MANCIA, HOBSON_2009],
+  },
+  {
+    id: "uni-19",
+    topic: "uni",
+    type: "match",
+    level: 2,
+    ideas: ["unen tehtävät", "muistin konsolidaatio"],
+    prompt: "Yhdistä selitys unen tehtävälle ja sitä kuvaava väite tai havainto.",
+    pairs: [
+      ["Muistin konsolidaatio", "Hidasaaltounessa hippokampuksesta riippuvat muistot aktivoituvat uudelleen ja siirtyvät aivokuorelle"],
+      ["Synaptisen homeostaasin hypoteesi (SHY)", "Valveilla oppiminen vahvistaa synapseja yhä enemmän, ja uni palauttaa synaptisen tasapainon"],
+      ["Kuona-aineiden poisto", "Hiirillä solujen välitila kasvoi unessa noin 60 %, ja beeta-amyloidi poistui nopeammin"],
+    ],
+    explanation:
+      "Selitykset eivät sulje toisiaan pois: uni voi palvella sekä muistia, synapsien säätelyä että aivojen aineenvaihduntaa.",
+    sources: [OPENSTAX_4_2, DIEKELMANN_BORN, TONONI_CIRELLI, XIE],
+  },
+  {
+    id: "uni-20",
+    topic: "uni",
+    type: "match",
+    level: 2,
+    ideas: ["unissakävely", "REM-unen lihasatonia ja sen häiriö", "narkolepsia", "uniapnea", "unettomuus ja CBT-I"],
+    prompt: "Yhdistä unihäiriö tai -ilmiö ja sen mekanismi.",
+    pairs: [
+      ["Unissakävely", "Äkillinen herääminen NREM-unesta"],
+      ["REM-unen käyttäytymishäiriö", "REM-unen lihasatonia puuttuu, ja nukkuja toteuttaa uniaan"],
+      ["Katapleksia", "REM-unen lihasatonia käynnistyy valveilla, ja tietoisuus säilyy"],
+      ["Obstruktiivinen uniapnea", "Ylähengitystiet tukkeutuvat unen aikana toistuvasti"],
+      ["Unettomuus", "Huoli nukahtamisesta lisää kiihtymystä, mikä vaikeuttaa nukahtamista"],
+    ],
+    explanation:
+      "Unissakävely on NREM-unen parasomnia, kun taas REM-unen käyttäytymishäiriö ja katapleksia ovat REM-unen lihasatonian säätelyn häiriöitä: atonia puuttuu REM-unesta tai käynnistyy valveilla. Obstruktiivisessa uniapneassa hengitys katkeaa ylähengitysteiden tukkeutuessa, ja unettomuus voi ylläpitää itseään huolen ja kiihtymyksen kierteenä.",
+    sources: [OPENSTAX_4_4, SZELENBERGER, PARRINO, DAUVILLIERS],
+  },
+  {
+    id: "uni-21",
+    topic: "uni",
+    type: "mc",
+    level: 2,
+    ideas: ["unissakävely"],
+    prompt: "Missä vaiheessa yötä unissakävely todennäköisimmin alkaa?",
+    options: [
+      "Alkuyöstä, ensimmäisen hidasaaltounijakson aikana",
+      "Loppuyöstä, jolloin unessa on eniten REM-unta",
+      "Heti nukahtaessa, kun alfarytmi vaimenee ja N1 alkaa",
+      "REM-unen aikana, kun lihasatonia hetkeksi pettää",
+    ],
+    correct: 0,
+    explanation:
+      "Unissakävely on NREM-unesta äkillisesti heräämiseen liittyvä parasomnia, ja se ilmenee todennäköisimmin ensimmäisen hidasaaltounijakson aikana; hidasaaltounta on eniten alkuyöstä. REM-unessa lihasatonia normaalisti estää unien toteuttamisen liikkeinä, ja unien toteuttaminen REM-unessa on REM-unen käyttäytymishäiriön merkki.",
+    sources: [OPENSTAX_4_4, SZELENBERGER, PARRINO, DAUVILLIERS, PATEL, WAGNER_BORN],
+  },
+  {
+    id: "uni-22",
+    topic: "uni",
+    type: "mc",
+    level: 2,
+    ideas: ["uniapnea"],
+    prompt:
+      "Kahden potilaan hengitys katkeaa unen aikana toistuvasti. Potilaalla A ylähengitystiet tukkeutuvat unen aikana, potilaalla B aivoista hengitystä säätelevät signaalit häiriintyvät. Mitkä diagnoosit sopivat?",
+    options: [
+      "A: obstruktiivinen uniapnea, B: sentraalinen uniapnea",
+      "A: sentraalinen uniapnea, B: obstruktiivinen uniapnea",
+      "A: obstruktiivinen uniapnea, B: narkolepsia",
+      "A: REM-unen käyttäytymishäiriö, B: sentraalinen uniapnea",
+    ],
+    correct: 0,
+    explanation:
+      "Obstruktiivisessa uniapneassa ylähengitystiet tukkeutuvat osittain tai kokonaan unen aikana, sentraalisessa taas aivoista hengitystä säätelevät signaalit häiriintyvät. Narkolepsia ja REM-unen käyttäytymishäiriö eivät ole hengityksen häiriöitä.",
+    sources: [OPENSTAX_4_4, PARRINO],
+  },
+  {
+    id: "uni-23",
+    topic: "uni",
+    type: "mc",
+    level: 2,
+    ideas: ["unettomuus ja CBT-I"],
+    prompt:
+      "Aikuinen, joka on kärsinyt pitkään unettomuudesta, aloittaa sen ensisijaisen hoidon, kognitiivis-behavioraalisen terapian (CBT-I). Mitä hoitoon kuuluu?",
+    options: [
+      "Rentoutumisharjoituksia, unta koskevaa tietoa ja virheellisten unikäsitysten oikaisemista",
+      "Unilääke heti hoidon alussa, koska terapia tehoaa vain lääkkeen rinnalla",
+      "CPAP-laite, joka puhaltaa ilmaa hengitysteihin ja pitää ne auki unen aikana",
+      "Unien tulkintaa tiedostamattoman ilmaisuna, jotta unettomuuden syy paljastuu",
+    ],
+    correct: 0,
+    explanation:
+      "CBT-I yhdistää esimerkiksi rentoutusta, tietoa unesta ja kognitiivisia menetelmiä, joilla korjataan uneen liittyviä virheellisiä uskomuksia ja toimimattomia ajatuksia. Lääkehoitoa harkitaan vasta, kun CBT-I ei auta riittävästi tai sitä ei ole saatavilla. CPAP on uniapnean hoito, ja unien tulkinta tiedostamattoman ilmaisuna kuuluu psykoanalyyttiseen näkemykseen.",
+    sources: [OPENSTAX_4_4, PARRINO],
+  },
 ];
 
 export default questions;

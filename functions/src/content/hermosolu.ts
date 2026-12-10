@@ -450,6 +450,96 @@ const questions: Question[] = [
       "Hermosolu on integroija: se laskee yhteen tuhansien synapsien vaikutukset, ja vasta yhteisvaikutus ratkaisee, lähteekö aksonia pitkin kaikki-tai-ei-mitään-tyyppinen impulssi.",
     sources: [NOTES, OPENSTAX_SYNAPSE],
   },
+  {
+    id: "hermosolu-26",
+    topic: "hermosolu",
+    type: "match",
+    level: 2,
+    ideas: ["populaatio- ja harva koodaus", "ennustava koodaus", "frekvenssikoodaus"],
+    prompt: "Yhdistä hermoston tapa koodata tietoa ja sen kuvaus.",
+    pairs: [
+      ["Frekvenssikoodaus", "Voimakkaampi ärsyke tuottaa aktiopotentiaaleja tiheämmin"],
+      ["Populaatiokoodaus", "Voimakkaampi ärsyke aktivoi useampia hermosoluja"],
+      ["Harva koodaus (sparse coding)", "Tieto on muutaman, äärimmillään yhden solun aktiivisuudessa"],
+      ["Ennustava koodaus (predictive coding)", "Aivot muodostavat odotuksen syötteestä ennen kuin se saapuu"],
+    ],
+    explanation:
+      "Koska aktiopotentiaalin voimakkuus ei vaihtele, ärsykkeen voimakkuus koodautuu aktiopotentiaalien taajuuteen ja aktivoituvien solujen määrään. Harvan koodauksen vastakohta on hajautettu koodaus, jossa tieto on koko solupopulaation aktivaatiokuviossa.",
+    sources: [NOTES, OLSHAUSEN],
+  },
+  {
+    id: "hermosolu-27",
+    topic: "hermosolu",
+    type: "open",
+    level: 2,
+    ideas: ["lepojännite"],
+    prompt: "Mikä on hermosolun lepojännite, mihin se perustuu, ja miksi sen ylläpitäminen kuluttaa paljon energiaa?",
+    modelAnswer:
+      "Lepojännite on noin −70 mV:n jännite-ero solukalvon yli: solun sisäpuoli on negatiivisempi kuin ulkopuoli. Se syntyy, koska positiivisesti ja negatiivisesti varautuneita ioneja, tärkeimpinä natrium- ja kaliumioneja, on kalvon eri puolilla eri suhteessa, ja kalvon ionikanavat päästävät ioneja läpi valikoivasti. Ionipumput, kuten natrium-kaliumpumppu, ylläpitävät tätä epätasaista jakaumaa kuluttamalla energiaa.",
+    keyPoints: [
+      "Noin −70 mV, solun sisäpuoli on negatiivisempi kuin ulkopuoli",
+      "Ioneja (erityisesti natrium- ja kaliumioneja) on kalvon eri puolilla eri suhteessa, ja kanavat päästävät niitä läpi valikoivasti",
+      "Ionipumput (natrium-kaliumpumppu) ylläpitävät epätasaista jakaumaa ja kuluttavat siihen energiaa",
+    ],
+    explanation:
+      "Lepojännite on lähtötaso, josta depolarisaatio vie kalvojännitettä kohti laukeamiskynnystä. Ionipumppujen työ selittää suuren osan siitä, että aivot kuluttavat jopa viidenneksen koko kehon perusenergiankulutuksesta.",
+    sources: [NOTES, OPENSTAX_AP],
+  },
+  {
+    id: "hermosolu-28",
+    topic: "hermosolu",
+    type: "match",
+    level: 2,
+    ideas: ["konvergenssi", "verkkokalvon rakenne"],
+    prompt: "Yhdistä käsite tai verkkokalvon alue ja sen kuvaus.",
+    pairs: [
+      ["Konvergenssi", "Monen hermosolun tieto yhtyy yhteen hermosoluun"],
+      ["Divergenssi", "Yhden hermosolun tieto välitetään monelle hermosolulle"],
+      ["Fovea", "Vähän konvergenssia: pieni reseptiivinen kenttä ja tarkka näkö"],
+      ["Verkkokalvon periferia", "Paljon konvergenssia: iso reseptiivinen kenttä ja hyvä herkkyys hämärässä"],
+    ],
+    explanation:
+      "Mitä enemmän solulla on dendriittejä, sitä useammalta hermosolulta se voi vastaanottaa tietoa. Foveassa yksi gangliosolu saa syötettä hyvin harvoilta reseptoreilta, periferiassa monelta, mikä heikentää tarkkuutta mutta parantaa herkkyyttä hämärässä.",
+    sources: [NOTES],
+  },
+  {
+    id: "hermosolu-29",
+    topic: "hermosolu",
+    type: "open",
+    level: 2,
+    ideas: ["gliasolu"],
+    prompt:
+      "Mitä gliasolut tekevät hermostossa? Mitkä gliasolut muodostavat myeliinitupen keskushermostossa ja mitkä ääreishermostossa?",
+    modelAnswer:
+      "Gliasolut eivät välitä hermoimpulsseja vaan huoltavat hermosoluja: ne tuovat niille ravintoaineita ja poistavat niistä kuona-aineita. Lisäksi ne muodostavat aksonien ympärille myeliinitupen, keskushermostossa oligodendrosyytit ja ääreishermostossa Schwannin solut.",
+    keyPoints: [
+      "Huoltavat hermosoluja: tuovat ravintoaineita ja poistavat kuona-aineita",
+      "Muodostavat aksonien ympärille myeliinitupen",
+      "Keskushermostossa myeliinitupen muodostavat oligodendrosyytit, ääreishermostossa Schwannin solut",
+    ],
+    explanation:
+      "Kehittyvissä aivoissa gliasolut muodostavat myös ”kiipeilyköysiä”, joita pitkin hermosolut vaeltavat säteittäisesti. Aivokuoren harmaa aine koostuu hermosolujen soomaosista, dendriiteistä ja gliasoluista.",
+    sources: [NOTES, OPENSTAX_TISSUE],
+  },
+  {
+    id: "hermosolu-30",
+    topic: "hermosolu",
+    type: "mc",
+    level: 2,
+    ideas: ["kemiallinen synapsi"],
+    prompt:
+      "Miksi tieto kulkee kemiallisessa synapsissa vain yhteen suuntaan, presynaptisesta hermosolusta postsynaptiseen?",
+    options: [
+      "Välittäjäaine vapautuu presynaptisesta päätteestä ja sitoutuu postsynaptisiin reseptoreihin",
+      "Synapsiraon yli hyppäävä sähköinen impulssi pääsee etenemään vain yhteen suuntaan",
+      "Myeliinituppi peittää synapsiraon ja estää välittäjäainetta palaamasta presynaptiseen soluun",
+      "Postsynaptinen hermosolu ei pysty tuottamaan omia aktiopotentiaalejaan eikä välittäjäaineita",
+    ],
+    correct: 0,
+    explanation:
+      "Hermosolut varastoivat välittäjäaineita presynaptisten päätteiden rakkuloihin, ja saapuva impulssi vapauttaa niitä synapsirakoon; välittäjäaine vaikuttaa postsynaptisen solun reseptoreissa (avain ja lukko). Hermosolun sisällä tiedonvälitys on sähköistä, synapsissa kemiallista.",
+    sources: [NOTES, OPENSTAX_SYNAPSE],
+  },
 ];
 
 export default questions;

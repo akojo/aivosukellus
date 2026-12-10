@@ -21,6 +21,8 @@ const PATIHIS =
 const SQUIRE_2004 =
   "Squire, L. R. (2004). Memory systems of the brain: a brief history and current perspective. Neurobiology of Learning and Memory, 82(3), 171–177.";
 const SQUIRE_2009 = "Squire, L. R. (2009). The legacy of patient H.M. for neuroscience. Neuron, 61(1), 6–9.";
+const OPENSTAX_10_4 =
+  "Spielman, R. M., Jenkins, W. J. & Lovett, M. D. (2020). Psychology 2e, luku 10.4: Emotion. OpenStax. https://openstax.org/books/psychology-2e/pages/10-4-emotion";
 const CORKIN =
   "Corkin, S., Amaral, D. G., González, R. G., Johnson, K. A. & Hyman, B. T. (1997). H. M.'s medial temporal lobe lesion: findings from magnetic resonance imaging. Journal of Neuroscience, 17(10), 3964–3979.";
 
@@ -280,6 +282,99 @@ const questions: Question[] = [
     correct: 0,
     explanation:
       "Semanttinen koodaus on syvempää käsittelyä kuin pinnallinen visuaalinen tai akustinen koodaus. Tulos tukee Craikin ja Lockhartin (1972) käsittelyn tasojen (levels of processing) ajatusta: mitä syvällisemmin asiaa käsittelee, sitä paremmin sen muistaa. Erityisen hyvin muistetaan itseen liittyvä tieto (itseen viittaamisen vaikutus, self-reference effect).",
+    sources: [OPENSTAX_8_1],
+  },
+  {
+    id: "pitkakestoinen-muisti-15",
+    topic: "pitkakestoinen-muisti",
+    type: "match",
+    level: 1,
+    ideas: [
+      "muistin hajautuneisuus ja assosiatiivisuus",
+      "muistin rekonstruktiivisuus ja jälkitieto",
+      "pitkäkestoisen muistin järjestelmät",
+    ],
+    prompt: "Yhdistä pitkäkestoista muistia ja muistijälkeä kuvaava käsite ja sen merkitys.",
+    pairs: [
+      ["Assosiatiivisuus", "Asiat tallentuvat ja palautuvat mieleen toisiinsa liittyneinä"],
+      ["Rekonstruktiivisuus", "Muisto kootaan uudelleen joka kerta, kun se palautetaan mieleen"],
+      ["Hajautuneisuus", "Muistijälki tallentuu laajoihin hermoverkkoihin eikä yhteen kohtaan"],
+      ["Episodinen muistijälki", "Muistijälki, jonka sisältö on sidottu aikaan ja paikkaan, jossa se muodostui"],
+    ],
+    explanation:
+      "Pitkäkestoisen muistin kaksi ominaispiirrettä ovat assosiatiivisuus ja rekonstruktiivisuus. Muistijälki tallentuu hajautettuihin hermoverkkoihin. Episodisen muistijäljen sisältö on sidottu aikaan ja paikkaan, jossa se muodostui; esimerkiksi tiedossa lämpötilan mittayksiköstä ajalla ja paikalla ei ole väliä.",
+    sources: [NOTES],
+  },
+  {
+    id: "pitkakestoinen-muisti-16",
+    topic: "pitkakestoinen-muisti",
+    type: "open",
+    level: 2,
+    ideas: ["pitkäkestoisen muistin järjestelmät"],
+    prompt:
+      "Mitä eroa on deklaratiivisella (eksplisiittisellä) ja nondeklaratiivisella (implisiittisellä) muistilla? Anna kummastakin esimerkki.",
+    modelAnswer:
+      "Deklaratiivinen muisti on tietoisesti mieleen palautettavaa tietoa faktoista ja tapahtumista, esimerkiksi tieto siitä, että Helsinki on Suomen pääkaupunki, tai muisto omista ylioppilasjuhlista. Nondeklaratiivinen muisti ei ole tietoisesti mieleen palautettavissa; se on kattotermi järjestelmille, jotka tukevat esimerkiksi taitojen ja tapojen oppimista, yksinkertaista ehdollistumista, tunneoppimista ja virittämistä (priming), kuten pyöräilytaitoa. Deklaratiivinen muisti nojaa hippokampukseen ja sen lähirakenteisiin.",
+    keyPoints: [
+      "Deklaratiivinen muisti on tietoisesti mieleen palautettavaa tietoa faktoista ja tapahtumista",
+      "Nondeklaratiivinen muisti ei ole tietoisesti palautettavissa; se kattaa esim. taidot ja tavat, ehdollistumisen, tunneoppimisen ja virittämisen",
+      "Oikeat esimerkit kummastakin (esim. fakta tai tapahtuma vs. pyöräilytaito)",
+    ],
+    explanation:
+      "Jaon tueksi H.M. oppi peilipiirtämisen taidon, vaikka ei muistanut päivän tapahtumia: taidot eivät riipu ohimolohkon sisäosista samalla tavalla kuin deklaratiivinen muisti.",
+    sources: [SQUIRE_2004, SQUIRE_2009, OPENSTAX_8_1],
+  },
+  {
+    id: "pitkakestoinen-muisti-17",
+    topic: "pitkakestoinen-muisti",
+    type: "open",
+    level: 2,
+    ideas: ["koodausspesifisyyden periaate"],
+    prompt:
+      "Mitä koodausspesifisyyden periaate (encoding specificity principle) tarkoittaa? Mitä hermostossa tapahtuu, kun mieleenpalautuksen vihje vastaa oppimistilannetta?",
+    modelAnswer:
+      "Periaatteen mukaan muisti palautuu parhaiten vihjeillä, jotka ovat päällekkäisiä oppimistilanteen kanssa. Esimerkiksi Staudiglin ja Hanslmayrin (2019) kokeessa muistaminen oli parempaa, kun koodaus ja mieleenpalautus tapahtuivat samassa aistimodaliteetissa. Hermostotasolla oppimistilannetta vastaava vihje aktivoi uudelleen koodauksen aikaisia aktivaatiomalleja.",
+    keyPoints: [
+      "Muisti palautuu parhaiten vihjeillä, jotka vastaavat oppimistilannetta",
+      "Esimerkiksi sama aistimodaliteetti oppimisessa ja mieleenpalautuksessa parantaa muistamista",
+      "Vihje aktivoi uudelleen koodauksen aikaisia hermoston aktivaatiomalleja",
+    ],
+    explanation:
+      "Koodaus ja mieleenpalautus eivät ole toisistaan riippumattomia: palautus onnistuu sitä paremmin, mitä enemmän sen aikainen aktivaatio muistuttaa oppimisen aikaista.",
+    sources: [NOTES, STAUDIGL_HANSLMAYR],
+  },
+  {
+    id: "pitkakestoinen-muisti-18",
+    topic: "pitkakestoinen-muisti",
+    type: "mc",
+    level: 1,
+    ideas: ["hippokampus"],
+    prompt:
+      "Mikä aivorakenne on erityisen tärkeä episodisten muistijälkien muodostumiselle?",
+    options: ["Hippokampus", "Mantelitumake", "Hypotalamus", "Talamus"],
+    correct: 0,
+    explanation:
+      "Hippokampus sitoo aivokuorelle hajautetun episodisen muistijäljen osat yhteen. Mantelitumake käsittelee tunnetietoa, erityisesti pelkoa, hypotalamus käynnistää tunnereaktion sympaattisen aktivaation ja talamus välittää aistitietoa.",
+    sources: [NOTES, MOSCOVITCH, OPENSTAX_10_4],
+  },
+  {
+    id: "pitkakestoinen-muisti-19",
+    topic: "pitkakestoinen-muisti",
+    type: "open",
+    level: 3,
+    ideas: ["käsittelyn tasot"],
+    prompt:
+      "Kaksi opiskelijaa käy läpi saman sanalistan. Toinen tarkistaa jokaisesta sanasta, onko se kirjoitettu isoin vai pienin kirjaimin; toinen pohtii jokaisen sanan merkitystä ja sitä, liittyykö se hänen omaan elämäänsä. Kumpi muistaa listan paremmin odottamattomassa muistitestissä, ja miksi?",
+    modelAnswer:
+      "Merkitystä pohtinut opiskelija muistaa listan paremmin. Craikin ja Lockhartin käsittelyn tasojen ajatuksen mukaan syvällisesti eli semanttisesti käsitelty tieto muistetaan paremmin kuin pinnallisesti käsitelty, ja kirjasintyypin tarkistaminen on pinnallista visuaalista koodausta. Lisäksi itseen liittyvä tieto muistetaan erityisen hyvin (itseen viittaamisen vaikutus).",
+    keyPoints: [
+      "Merkitystä pohtinut opiskelija muistaa paremmin",
+      "Merkityksen pohtiminen on syvää (semanttista) käsittelyä, kirjasintyypin tarkistaminen pinnallista (visuaalista)",
+      "Käsittelyn tasot: mitä syvällisemmin asiaa käsitellään, sitä paremmin se muistetaan",
+      "Itseen liittyvä tieto muistetaan erityisen hyvin (itseen viittaamisen vaikutus)",
+    ],
+    explanation:
+      "Craikin ja Tulvingin (1975) kokeissa merkitystä pohtien käsitellyt sanat muistettiin paremmin kuin kirjasintyypin tai riimin perusteella käsitellyt. Muistamiseen ei siis vaikuta pelkkä se, että sana on nähty, vaan se, miten sitä on käsitelty.",
     sources: [OPENSTAX_8_1],
   },
 ];

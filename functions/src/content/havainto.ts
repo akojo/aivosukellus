@@ -5,6 +5,8 @@ const WAGEMANS =
   "Wagemans, J., Elder, J. H., Kubovy, M., Palmer, S. E., Peterson, M. A., Singh, M. & von der Heydt, R. (2012). A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure-ground organization. Psychological Bulletin, 138(6), 1172–1217.";
 const GOODALE_MILNER =
   "Goodale, M. A. & Milner, A. D. (1992). Separate visual pathways for perception and action. Trends in Neurosciences, 15(1), 20–25.";
+const OLSHAUSEN =
+  "Olshausen, B. A. & Field, D. J. (2004). Sparse coding of sensory inputs. Current Opinion in Neurobiology, 14(4), 481–487.";
 const QUIROGA =
   "Quiroga, R. Q., Reddy, L., Kreiman, G., Koch, C. & Fried, I. (2005). Invariant visual representation by single neurons in the human brain. Nature, 435(7045), 1102–1107.";
 
@@ -227,6 +229,63 @@ const questions: Question[] = [
     explanation:
       "Ryhmittelyperiaatteet, kuten läheisyys, samankaltaisuus, yhteinen kohtalo, hyvä jatkuvuus ja sulkeutuminen, kuvaavat, miten osista muodostuu havaittu kokonaisuus.",
     sources: [NOTES, WAGEMANS],
+  },
+  {
+    id: "havainto-14",
+    topic: "havainto",
+    type: "open",
+    level: 1,
+    ideas: ["aistimisen ja havaitsemisen ero"],
+    prompt:
+      "Kun katsot ystäväsi kasvoja, silmäsi reseptorit reagoivat valoon ja sinä tunnistat, kenet näet. Mikä osa tästä on aistimista ja mikä havaitsemista? Määrittele molemmat.",
+    modelAnswer:
+      "Aistimista on se, että silmän reseptorit rekisteröivät tiedon ulkoisesta ärsykkeestä, tässä valosta, ja muuttavat sen sähkökemialliseksi hermosignaaliksi. Havaitsemista on se, että tätä aistitietoa tulkitaan, tunnistetaan ja jäsennetään, niin että tunnistat ystäväsi kasvot.",
+    keyPoints: [
+      "Aistiminen: reseptorit rekisteröivät ulkoisen ärsykkeen (tässä valon)",
+      "Aistimisessa ärsyke muutetaan sähkökemialliseksi hermosignaaliksi",
+      "Havaitseminen: aistitiedon tulkinta, tunnistus ja jäsennys (tässä kasvojen tunnistaminen)",
+    ],
+    explanation:
+      "Aistiminen tuottaa hermosignaalin, mutta vasta havainnossa aistitieto tulkitaan: kasvojen tunnistaminen on havaitsemista, ei aistimista.",
+    sources: [NOTES],
+  },
+  {
+    id: "havainto-15",
+    topic: "havainto",
+    type: "open",
+    level: 3,
+    ideas: ["hahmontunnistuksen teoriat"],
+    prompt:
+      "Tunnistat kirjaimen A, vaikka se on kirjoitettu fontilla, jota et ole ennen nähnyt. Miten malliteoria ja rakennepiirreteoria selittäisivät tunnistamisen, ja mikä malliteorian ongelma tässä tulee esiin?",
+    modelAnswer:
+      "Malliteorian mukaan ärsykettä verrataan muistiin tallennettuihin malleihin, ja kohde tunnistetaan, jos yhteensopivuus löytyy; uusi kirjainmuoto vaatisi siis oman mallinsa, ja koska esineitä ja muotoja on lukemattomia, malleja tarvittaisiin ääretön määrä. Rakennepiirreteorian mukaan objektit koostuvat elementaarisista rakennepiirteistä, jotka tunnistetaan ensin ja joiden yhdistelmä aktivoi ylemmän tason muistiedustuksen, joten kirjain voidaan tunnistaa sen piirteistä.",
+    keyPoints: [
+      "Malliteoria: ärsykettä verrataan muistiin tallennettuihin malleihin, ja kohde tunnistetaan, jos yhteensopiva malli löytyy",
+      "Malliteorian ongelma: jokainen uusi muoto vaatisi oman mallinsa, joten malleja tarvittaisiin ääretön määrä",
+      "Rakennepiirreteoria: uusikin kirjainmuoto tunnistuu, koska sen elementaariset rakennepiirteet aktivoivat ylemmän tason muistiedustuksen",
+    ],
+    explanation:
+      "Malliteoria tarvitsee valmiin mallin jokaiselle muodolle, kun taas rakennepiirreteoriassa tunnistus etenee piirteistä ylemmän tason muistiedustuksiin.",
+    sources: [NOTES],
+  },
+  {
+    id: "havainto-16",
+    topic: "havainto",
+    type: "open",
+    level: 3,
+    ideas: ["Jennifer Aniston -solut", "populaatio- ja harva koodaus"],
+    prompt:
+      "Jos tieto olisi koodattu hajautetusti, millaista hermosolujen aktiivisuutta odottaisit henkilön tunnistamisessa, ja miten Quirogan ym. (2005) löydös poikkeaa siitä?",
+    modelAnswer:
+      "Hajautetussa koodauksessa tieto on koko solupopulaation aktivaatiokuviossa, joten henkilön tunnistaminen näkyisi monen solun yhteisenä aktivaatiokuviona eikä yksittäisen solun valikoivana vasteena. Quiroga ym. löysivät kuitenkin ohimolohkon sisäosista yksittäisiä soluja, jotka aktivoituivat valikoivasti saman henkilön hyvin erilaisista kuvista ja joskus jopa hänen kirjoitetusta nimestään. Löydös sopii paremmin harvaan koodaukseen, jossa tieto on harvojen, äärimmillään yksittäisten solujen aktiivisuudessa.",
+    keyPoints: [
+      "Hajautettu koodaus: henkilö olisi edustettuna monen solun yhteisessä aktivaatiokuviossa eikä yksittäisessä solussa",
+      "Quiroga ym.: yksittäiset ohimolohkon solut aktivoituivat valikoivasti saman henkilön eri kuvista, joskus nimestäkin",
+      "Löydös sopii harvaan koodaukseen: tieto voi olla harvojen, äärimmillään yksittäisten solujen aktiivisuudessa",
+    ],
+    explanation:
+      "Hajautetussa koodauksessa sama tieto on jakautunut monen solun yhteiseen toimintaan, joten yksittäinen solu ei edustaisi henkilöä. Solu, joka reagoi samaan henkilöön kuvasta ja nimestä riippumatta, on siksi harvan koodauksen mukainen löydös: ylimmillä tasoilla tieto voi olla koodattu harvoihin soluihin.",
+    sources: [NOTES, QUIROGA, OLSHAUSEN],
   },
 ];
 

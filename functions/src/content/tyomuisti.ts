@@ -266,6 +266,60 @@ const questions: Question[] = [
       "Sensorinen muisti säilyttää lyhyitä aistitapahtumia, kuten näkö- ja kuulovaikutelmia, enintään pari sekuntia. Aistitietoa tulee jatkuvasti niin paljon, ettei sitä voi käsitellä kokonaan, joten tarpeettomana pidetty tieto hylätään, ja vain merkitykselliseksi arvioitu tieto siirtyy lyhytkestoiseen muistiin. 15–30 sekuntia on lyhytkestoisen muistin kesto.",
     sources: [OPENSTAX_8_1],
   },
+  {
+    id: "tyomuisti-15",
+    topic: "tyomuisti",
+    type: "match",
+    level: 1,
+    ideas: ["työmuistin heikentyminen häiriöissä"],
+    prompt: "Työmuisti voi heikentyä monenlaisissa häiriöissä. Yhdistä häiriöryhmä ja siihen kuuluva esimerkki.",
+    pairs: [
+      ["Kehityksellinen häiriö", "Oppimisvaikeudet"],
+      ["Neurodegeneratiivinen sairaus", "MS-tauti"],
+      ["Psyykkinen häiriö", "Skitsofrenia"],
+    ],
+    explanation:
+      "Työmuisti voi heikentyä aivovaurioiden lisäksi kehityksellisissä häiriöissä (ADHD, oppimisvaikeudet, autismi), neurodegeneratiivisissa sairauksissa (Parkinsonin tauti, Alzheimerin tauti, MS-tauti) ja psyykkisissä häiriöissä (skitsofrenia, masennus, ahdistus).",
+    sources: [NOTES],
+  },
+  {
+    id: "tyomuisti-16",
+    topic: "tyomuisti",
+    type: "open",
+    level: 2,
+    ideas: ["työmuistin heikentyminen häiriöissä"],
+    prompt:
+      "Työmuistin heikentyminen ei rajoitu aivovaurioihin. Millaisten muiden häiriöiden ryhmissä työmuisti voi heikentyä? Anna kustakin ryhmästä esimerkki.",
+    modelAnswer:
+      "Aivovaurioiden lisäksi työmuisti voi heikentyä kehityksellisissä häiriöissä, kuten ADHD:ssa, oppimisvaikeuksissa tai autismissa, neurodegeneratiivisissa sairauksissa, kuten Parkinsonin tai Alzheimerin taudissa tai MS-taudissa, sekä psyykkisissä häiriöissä, kuten skitsofreniassa, masennuksessa tai ahdistuksessa.",
+    keyPoints: [
+      "Kehitykselliset häiriöt, esimerkkinä ADHD, oppimisvaikeudet tai autismi",
+      "Neurodegeneratiiviset sairaudet, esimerkkinä Parkinsonin tauti, Alzheimerin tauti tai MS-tauti",
+      "Psyykkiset häiriöt, esimerkkinä skitsofrenia, masennus tai ahdistus",
+    ],
+    explanation:
+      "Työmuistin heikentyminen on yhteinen piirre hyvin erilaisille häiriöille aivovaurioista psyykkisiin häiriöihin.",
+    sources: [NOTES],
+  },
+  {
+    id: "tyomuisti-17",
+    topic: "tyomuisti",
+    type: "open",
+    level: 3,
+    ideas: ["lyhytkestoisen muistin kapasiteetti"],
+    prompt:
+      "Cowanin (2001) mukaan lyhytkestoisen muistin kapasiteetin raja näkyy puhtaimmin, kun kertaaminen ja pitkäkestoisen muistin käyttö on estetty. Mikä raja silloin on, ja miksi sen mittaaminen edellyttää näiden estämistä?",
+    modelAnswer:
+      "Raja on noin neljä yksikköä (chunks), tyypillisesti 3–5 (luennolla n. 2–5). Millerin seitsemän oli lähinnä karkea arvio. Raja koskee yksiköitä eikä yksittäisiä ärsykkeitä. Kun kertaamista ja pitkäkestoisen muistin tietoa saa käyttää, ärsykkeitä voi ryhmitellä isommiksi yksiköiksi, jolloin samaan rajaan mahtuu enemmän yksittäisiä ärsykkeitä ja raja peittyy.",
+    keyPoints: [
+      "Raja on noin neljä yksikköä (chunks), tyypillisesti 3–5 (luennolla n. 2–5)",
+      "Raja koskee yksiköitä (chunks), ei yksittäisiä ärsykkeitä",
+      "Kertaamisen ja pitkäkestoisen muistin avulla ärsykkeitä voi ryhmitellä isommiksi yksiköiksi, jolloin mieleen mahtuu enemmän ärsykkeitä",
+    ],
+    explanation:
+      "Kapasiteetti ilmaistaan yksikköinä, ja ryhmittely kasvattaa sitä, mitä yhteen yksikköön mahtuu. Siksi rajan mittaaminen vaatii, että ärsykkeiden yhdistäminen isommiksi yksiköiksi estetään.",
+    sources: [COWAN_2001, COWAN_2010, NOTES],
+  },
 ];
 
 export default questions;

@@ -17,6 +17,10 @@ const THANNICKAL =
   "Thannickal, T. C., Moore, R. Y., Nienhuis, R., Ramanathan, L., Gulyani, S., Aldrich, M., Cornford, M. & Siegel, J. M. (2000). Reduced number of hypocretin neurons in human narcolepsy. Neuron, 27(3), 469–474.";
 const SCHULTZ =
   "Schultz, W., Dayan, P. & Montague, P. R. (1997). A neural substrate of prediction and reward. Science, 275(5306), 1593–1599.";
+const OPENSTAX_4_4 =
+  "Spielman, R. M., Jenkins, W. J. & Lovett, M. D. (2020). Psychology 2e, luku 4.4: Sleep Problems and Disorders. OpenStax. https://openstax.org/books/psychology-2e/pages/4-4-sleep-problems-and-disorders";
+const PARRINO =
+  "Parrino, L., Halasz, P., Szucs, A., Thomas, R. J., Azzi, N., Rausa, F., Pizzarotti, S., Zilioli, A., Misirocchi, F. & Mutti, C. (2022). Sleep medicine: Practice, challenges and new frontiers. Frontiers in Neurology, 13, 966659.";
 
 const questions: Question[] = [
   {
@@ -225,6 +229,60 @@ const questions: Question[] = [
     explanation:
       "Uni ei ole pelkkää aktiivisuuden hiipumista, vaan unta edistävät hermosolut hiljentävät valvejärjestelmät aktiivisesti. Vastavuoroinen esto selittää, miksi vireystila on yleensä selvästi joko valve tai uni.",
     sources: [NOTES, SAPER_2001, SAPER_2005, BROWN],
+  },
+  {
+    id: "neuromodulaatio-13",
+    topic: "neuromodulaatio",
+    type: "match",
+    level: 2,
+    ideas: ["palkkion ennustevirhe", "narkolepsia", "uni–valvekytkin", "neuromodulatoriset tumakkeet ja niiden välittäjäaineet"],
+    prompt: "Yhdistä tehtävä ja välittäjäaine (tumake), jonka hermosolut sitä hoitavat.",
+    pairs: [
+      ["Ilmaisee, milloin odotus tulevasta palkkiosta menee pieleen", "Dopamiini (VTA)"],
+      ["Säätelee vireyttä ja valppautta laajasti koko aivokuorella", "Noradrenaliini (locus coeruleus)"],
+      ["Vakauttaa uni–valvekytkintä; tuottajasoluja on narkolepsiassa selvästi vähemmän", "Oreksiini (lateraalinen hypotalamus)"],
+      ["Hiljentää vireysjärjestelmiä ja on välttämätön normaalille unelle", "GABA ja galaniini (VLPO)"],
+    ],
+    explanation:
+      "Dopamiini lähtee VTA:sta tai mustatumakkeesta, ja Schultz ym. (1997) havaitsivat dopamiinihermosolujen aktiivisuuden viestivän palkkioennusteiden virheistä. Locus coeruleuksen noradrenaliini ja lateraalisen hypotalamuksen oreksiini ylläpitävät valvetta, kun taas VLPO:n GABA- ja galaniinihermosolut hiljentävät vireysjärjestelmiä; ihmisen narkolepsiassa oreksiinihermosoluja on 85–95 % vähemmän.",
+    sources: [NOTES, SCHULTZ, AVERY, ASTON_JONES, SAPER_2001, THANNICKAL, BROWN],
+  },
+  {
+    id: "neuromodulaatio-14",
+    topic: "neuromodulaatio",
+    type: "open",
+    level: 3,
+    ideas: ["narkolepsia", "uni–valvekytkin", "REM-unen lihasatonia ja sen häiriö"],
+    prompt:
+      "Mikä on narkolepsian taustalla, ja miten se selittää kaksi oiretta: nukahtelun kesken päivän ja katapleksian, jossa lihakset lamaantuvat mutta tietoisuus säilyy?",
+    modelAnswer:
+      "Narkolepsiassa lateraalisen hypotalamuksen oreksiini- eli hypokretiinihermosoluja on selvästi vähemmän kuin tavallisesti. Oreksiini aktivoi valvetta ylläpitäviä verkostoja ja vakauttaa uni–valvekytkintä, joten ilman sitä vireystila vaihtelee epävakaasti ja ihminen voi nukahtaa kesken päivän. Katapleksiassa REM-unen lihasatoniaa tuottava verkko aktivoituu virheellisesti valveilla, joten lihakset lamaantuvat mutta tietoisuus säilyy.",
+    keyPoints: [
+      "Taustalla on lateraalisen hypotalamuksen oreksiini- eli hypokretiinihermosolujen puute",
+      "Ilman oreksiinia uni–valvekytkin on epävakaa, joten vireystila vaihtelee ja ihminen nukahtelee päivällä",
+      "Katapleksiassa REM-unen lihasatonia käynnistyy valveilla, joten lihakset lamaantuvat tietoisuuden säilyessä",
+    ],
+    explanation:
+      "Valve- ja unijärjestelmät estävät toisiaan kuin kytkin, ja oreksiinihermosolut vakauttavat sitä; ihmisen narkolepsiassa niitä on 85–95 % vähemmän. Myös narkolepsiaan joskus liittyvät elävät, unenkaltaiset hallusinaatiot ovat REM-unen piirre.",
+    sources: [NOTES, SAPER_2001, THANNICKAL, BROWN, OPENSTAX_4_4, PARRINO],
+  },
+  {
+    id: "neuromodulaatio-15",
+    topic: "neuromodulaatio",
+    type: "open",
+    level: 2,
+    ideas: ["palkkion ennustevirhe"],
+    prompt:
+      "Mitä dopamiinihermosolujen vaihteleva aktiivisuus näyttää Schultzin ym. (1997) mukaan viestivän, ja miksi juuri tällainen signaali sopii oppimisen pohjaksi?",
+    modelAnswer:
+      "Dopamiinihermosolujen aktiivisuus näyttää viestivän muutoksista tai virheistä tulevia palkkioita koskevissa ennusteissa eli palkkion ennustevirheestä. Käyttäytymiskokeiden mukaan oppimista ohjaavat juuri muutokset odotuksissa tulevista palkkioista ja rangaistuksista, joten ennusteiden virheistä kertova signaali kertoo, milloin odotuksia on päivitettävä.",
+    keyPoints: [
+      "Dopamiinihermosolujen aktiivisuus viestii palkkioennusteiden muutoksista tai virheistä (palkkion ennustevirhe)",
+      "Oppimista ohjaavat muutokset odotuksissa tulevista palkkioista ja rangaistuksista",
+    ],
+    explanation:
+      "Schultz ym. (1997) yhdistivät kaksi havaintoa: käyttäytymiskokeiden mukaan oppiminen perustuu odotusten muutoksiin, ja dopamiinihermosolujen aktiivisuus näyttää viestivän juuri palkkioennusteiden muutoksista tai virheistä.",
+    sources: [SCHULTZ],
   },
 ];
 

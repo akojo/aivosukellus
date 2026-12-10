@@ -242,6 +242,43 @@ const questions: Question[] = [
       "Tverskyn ja Kahnemanin mukaan heuristiikkojen ja niiden aiheuttamien vinoumien parempi ymmärtäminen voisi parantaa arviointia ja päätöksentekoa epävarmoissa tilanteissa.",
     sources: [TVERSKY_KAHNEMAN, OPENSTAX_7_3],
   },
+  {
+    id: "ongelmanratkaisu-14",
+    topic: "ongelmanratkaisu",
+    type: "match",
+    level: 2,
+    ideas: ["taaksepäin työskentely", "algoritmi ja heuristiikka"],
+    prompt: "Yhdistä ongelmanratkaisun strategia ja esimerkki sen käytöstä.",
+    pairs: [
+      ["Algoritmi", "Asennat ohjelman noudattamalla ohjetta tarkasti vaihe vaiheelta"],
+      ["Yritys ja erehdys (trial and error)", "Kokeilet avaimia yksi kerrallaan, kunnes jokin sopii lukkoon"],
+      ["Taaksepäin työskentely (working backwards)", "Päättelet herätysajan siitä, mihin aikaan sinun pitää olla töissä"],
+      ["Suuren tehtävän pilkkominen osiin", "Siivoat sotkuisen asunnon yksi huone kerrallaan"],
+    ],
+    explanation:
+      "Algoritmi on vaiheittainen kaava, joka tarkasti noudatettuna tuottaa aina saman tuloksen, ja yrityksessä ja erehdyksessä ratkaisuja kokeillaan yksi kerrallaan, kunnes jokin toimii. Taaksepäin työskentely ja suuren tehtävän pilkkominen osiin ovat heuristiikkoja; taaksepäin työskentelyssä ratkaiseminen aloitetaan halutusta lopputuloksesta.",
+    sources: [OPENSTAX_7_3],
+  },
+  {
+    id: "ongelmanratkaisu-15",
+    topic: "ongelmanratkaisu",
+    type: "open",
+    level: 2,
+    ideas: ["ajattelun lukkiutuminen ja funktionaalinen kiintyminen"],
+    prompt:
+      "Mitä tarkoittavat ajattelun lukkiutuminen (mental set) ja funktionaalinen kiintyminen (functional fixedness), ja miten ne liittyvät toisiinsa? Anna esimerkki funktionaalisesta kiintymisestä. Missä kulttuureissa funktionaalista kiintymistä on havaittu?",
+    modelAnswer:
+      "Ajattelun lukkiutumisessa pitäydytään aiemmin toimineessa lähestymistavassa silloinkin, kun se ei selvästikään enää toimi. Funktionaalinen kiintyminen on sen erityistapaus: esinettä ei osata nähdä muussa kuin sen tavanomaisessa käyttötarkoituksessa, kuten Dunckerin kynttiläongelmassa, jossa nastarasia nähdään vain nastojen säilytysastiana eikä kynttilän alustana. Ilmiötä esiintyy myös ei-teollistuneissa kulttuureissa: Ecuadorin shuar-kansan jäsenet valitsivat lusikan sillaksi hitaammin, jos lusikka esitettiin tavanomaisessa käytössään.",
+    keyPoints: [
+      "Ajattelun lukkiutuminen: pitäytyminen aiemmin toimineessa tavassa, vaikka se ei enää toimi",
+      "Funktionaalinen kiintyminen: esinettä ei nähdä muussa kuin sen tavanomaisessa käytössä, ja se on ajattelun lukkiutumisen erityistapaus",
+      "Toimiva esimerkki funktionaalisesta kiintymisestä (esim. kynttiläongelman nastarasia)",
+      "Ilmiötä esiintyy myös ei-teollistuneissa kulttuureissa (esim. shuar-kansa)",
+    ],
+    explanation:
+      "Molemmat ovat ongelmanratkaisun esteitä: aiempi kokemus ohjaa ajattelua niin, ettei uutta ratkaisua tai esineen uutta käyttöä huomata.",
+    sources: [OPENSTAX_7_3],
+  },
 ];
 
 export default questions;
