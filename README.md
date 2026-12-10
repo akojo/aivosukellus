@@ -22,13 +22,17 @@ ever missing. The question bank is not in the static bundle; it is served by the
 **Scheduling** (`web/src/srs.js`). Each question is a card with an Anki-style
 lifecycle: learning steps of 1 and 10 minutes, graduation to a 1-day interval after
 two right answers in a row, then intervals growing by the card's ease. A wrong
-answer sends the card back to the first step. Due cards always come first;
+answer sends the card back to the first step. Due cards come first;
 otherwise a new card is introduced, from the weakest topic most often (each
 topic carries a weakness score, a moving average of misses). There is no cap on
 cards in learning, so the student never cycles a handful of cards while waiting
 for their next step. Once every card has been seen, the quiz practises ahead
 forever, weighting weak topics, low-ease cards and cards not seen for a while,
-and nearly never repeating one answered in the last few minutes.
+and nearly never repeating one answered in the last few minutes. Questions that
+share an idea are kept apart: a due or new question on an idea met in the last
+10 minutes waits while another due or new question can come instead, so the
+next one on an idea is not answered from short-term memory or from the previous
+one's wording. A due card's own earlier answers don't hold it back.
 
 **Grading.** Multiple choice, true/false, ordering and matching are graded in the
 browser; ordering and matching give partial credit. Open answers go to

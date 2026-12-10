@@ -214,3 +214,94 @@ test("mastery counts graduated cards only", () => {
   state.cards["a-1"] = review(newCard(), RIGHT, 0);
   assert.equal(mastery(state, questions, "a"), 0.25);
 });
+
+// Two questions on idea x and one on idea y, all in one topic, x first in bank order.
+const siblings = () => [
+  { id: "a-0", topic: "a", ideas: ["x"] },
+  { id: "a-1", topic: "a", ideas: ["x"] },
+  { id: "a-2", topic: "a", ideas: ["y"] },
+];
+
+test("a question on the idea just answered waits while another idea is available", () => {
+  const state = emptyState();
+  state.cards["a-0"] = graduated();
+  const now = state.cards["a-0"].last + 1 * MIN;
+  const next = nextQuestion(state, siblings(), { recent: ["a-0"], now, rng: seeded(1) });
+  assert.equal(next.question.id, "a-2");
+});
+
+test("once the idea was met long enough ago, its other questions come again", () => {
+  const state = emptyState();
+  state.cards["a-0"] = graduated();
+  const now = state.cards["a-0"].last + 11 * MIN;
+  const next = nextQuestion(state, siblings(), { recent: [], now, rng: seeded(1) });
+  assert.equal(next.question.id, "a-1");
+});
+
+test("a question on another topic's idea counts too", () => {
+  const questions = [
+    { id: "a-0", topic: "a", ideas: ["x"] },
+    { id: "b-0", topic: "b", ideas: ["x"] },
+    { id: "b-1", topic: "b", ideas: ["y"] },
+  ];
+  const state = emptyState();
+  state.cards["a-0"] = graduated();
+  const now = state.cards["a-0"].last + 1 * MIN;
+  const next = nextQuestion(state, questions, { enabledTopics: new Set(["b"]), recent: [], now, rng: seeded(1) });
+  assert.equal(next.question.id, "b-1");
+});
+
+test("a missed question returns on its learning step even though it shares its own idea", () => {
+  const state = emptyState();
+  state.cards["a-0"] = review(newCard(), WRONG, 0);
+  const next = nextQuestion(state, siblings(), { recent: [], now: 2 * MIN, rng: seeded(1) });
+  assert.deepEqual([next.question.id, next.mode], ["a-0", "due"]);
+});
+
+test("when every question shares a recently met idea, the one met longest ago comes", () => {
+  const questions = [
+    { id: "a-0", topic: "a", ideas: ["x"] },
+    { id: "a-1", topic: "a", ideas: ["y"] },
+    { id: "a-2", topic: "a", ideas: ["x"] },
+    { id: "a-3", topic: "a", ideas: ["y"] },
+  ];
+  const state = emptyState();
+  state.cards["a-0"] = review(graduated(), RIGHT, 2 * DAY + 2 * MIN);
+  state.cards["a-1"] = review(graduated(), RIGHT, 2 * DAY);
+  const now = 2 * DAY + 3 * MIN;
+  const next = nextQuestion(state, questions, { recent: ["a-0", "a-1"], now, rng: seeded(1) });
+  assert.equal(next.question.id, "a-3");
+});
+
+test("a new card on a recently met idea still comes before practising ahead", () => {
+  const questions = [
+    { id: "a-0", topic: "a", ideas: ["x"] },
+    { id: "a-1", topic: "a", ideas: ["y"] },
+    { id: "a-2", topic: "a", ideas: ["y"] },
+  ];
+  const state = emptyState();
+  state.cards["a-0"] = graduated();
+  state.cards["a-1"] = review(graduated(), RIGHT, state.cards["a-0"].last + 29 * MIN);
+  const now = state.cards["a-0"].last + 30 * MIN;
+  const next = nextQuestion(state, questions, { recent: ["a-1"], now, rng: seeded(1) });
+  assert.deepEqual([next.question.id, next.mode], ["a-2", "new"]);
+});
+
+test("a due card waits while a sibling was answered within the gap, even when the card was answered since", () => {
+  const state = emptyState();
+  state.cards["a-1"] = review(newCard(), RIGHT, 0.5 * MIN);
+  state.cards["a-0"] = review(newCard(), WRONG, 1 * MIN);
+  const next = nextQuestion(state, siblings(), { recent: [], now: 2.5 * MIN, rng: seeded(1) });
+  assert.deepEqual([next.question.id, next.mode], ["a-2", "new"]);
+});
+
+test("practising ahead skips cards whose idea was just met", () => {
+  const state = emptyState();
+  state.cards["a-2"] = graduated();
+  state.cards["a-1"] = review(graduated(), RIGHT, 11 * MIN);
+  state.cards["a-0"] = review(graduated(), RIGHT, 39 * MIN);
+  for (let seed = 1; seed <= 20; seed++) {
+    const next = nextQuestion(state, siblings(), { recent: [], now: 41 * MIN, rng: seeded(seed) });
+    assert.deepEqual([next.question.id, next.mode], ["a-2", "ahead"]);
+  }
+});

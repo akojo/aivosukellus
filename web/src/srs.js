@@ -2,13 +2,18 @@
 //
 // Each card follows an Anki-style lifecycle: a few short learning steps
 // (minutes) until it is answered right twice in a row, then review intervals
-// in days that grow by the card's ease. Due cards always come first, so missed
-// cards return within minutes; otherwise new cards are introduced, weakest
-// topic first. There is no cap on cards in learning: a cap would make the
+// in days that grow by the card's ease. Due cards come first, so missed cards
+// return within minutes; otherwise new cards are introduced, weakest topic
+// first. There is no cap on cards in learning: a cap would make the
 // student cycle the same handful of cards while waiting for their next step,
 // and a struggling student is already throttled by her due cards. Once every
 // card has been seen, the quiz practises ahead, favouring the topics and cards
-// she gets wrong most and avoiding ones she has just answered.
+// she gets wrong most and avoiding ones she has just answered. Questions that
+// share an idea are kept apart: right after one, another on the same idea would
+// be answered from short-term memory, and its wording could give the answer away.
+// So a due card waits while a sibling was answered within IDEA_GAP, as long as
+// another due or new card can come instead, and a new card on such an idea is
+// passed over for the next one in bank order.
 //
 // Pure functions only; state is plain JSON so it can be stored as-is.
 
@@ -26,6 +31,8 @@ const MAX_EASE = 3.0;
 const FRESH_AFTER = 5 * MIN;
 /** The last few cards shown are not repeated straight away, if there is any alternative. */
 const RECENT_WINDOW = 3;
+/** A due or new question waits while one of its ideas was met less than this long ago, if another due or new question can come instead. */
+const IDEA_GAP = 10 * MIN;
 
 export const WRONG = 0;
 export const PARTIAL = 1;
@@ -122,10 +129,39 @@ function pickWeighted(items, weightOf, rng) {
 }
 
 /**
+ * Returns q => how long ago the most recently met of q's ideas was met (Infinity if never).
+ * A due card's own answers don't count, so its learning steps are not held back
+ * by itself; any other card's do, or a card that alone met its idea a moment
+ * ago would look spaced and come straight back.
+ */
+function sinceIdeaOf(state, questions, now) {
+  const latest = new Map(); // idea -> the two most recent answers [{id, last}], newest first
+  for (const q of questions) {
+    const card = state.cards[q.id];
+    if (!(card?.seen > 0)) continue;
+    const { last } = card;
+    for (const idea of q.ideas ?? []) {
+      const top = latest.get(idea) ?? [];
+      latest.set(idea, [...top, { id: q.id, last }].sort((a, b) => b.last - a.last).slice(0, 2));
+    }
+  }
+  return (q) => {
+    const card = state.cards[q.id];
+    const due = card?.seen > 0 && card.due <= now;
+    let newest = -Infinity;
+    for (const idea of q.ideas ?? []) {
+      const met = latest.get(idea)?.find((a) => !due || a.id !== q.id);
+      if (met) newest = Math.max(newest, met.last);
+    }
+    return now - newest;
+  };
+}
+
+/**
  * Chooses the next question.
  *
  * @param state    { cards: {id: card}, topics: {id: {weakness, answered}} }
- * @param questions the bank, in introduction order (basics first within a topic)
+ * @param questions the bank, in introduction order (basics first within a topic); each may list its `ideas`
  * @param opts     { enabledTopics?: Set<string>, recent?: string[], now: number, rng?: () => number }
  * @returns { question, mode } where mode is "due" | "new" | "ahead", or null if no question is enabled
  */
@@ -140,12 +176,23 @@ export function nextQuestion(state, questions, { enabledTopics, recent = [], now
   const cardOf = (q) => state.cards[q.id];
   const seen = candidates.filter((q) => cardOf(q)?.seen > 0);
   const unseen = candidates.filter((q) => !(cardOf(q)?.seen > 0));
+  const due = seen.filter((q) => cardOf(q).due <= now);
+
+  // Questions on the same idea are kept apart: due and new cards whose ideas
+  // were met over IDEA_GAP ago come first, in that order. Only when there are
+  // none does the due or new card whose ideas were met longest ago come, so a
+  // small topic on its own keeps introducing new cards instead of stalling.
+  const sinceIdea = sinceIdeaOf(state, questions, now);
+  const spaced = (qs) => qs.filter((q) => sinceIdea(q) >= IDEA_GAP);
+  const longestAgo = (qs) => {
+    const longest = Math.max(...qs.map(sinceIdea));
+    return qs.filter((q) => sinceIdea(q) === longest);
+  };
 
   // 1. Anything due: weighted towards weak topics, lapse-prone and long-overdue cards.
-  const due = seen.filter((q) => cardOf(q).due <= now);
-  if (due.length > 0) {
-    const question = pickWeighted(
-      due,
+  const pickDue = (qs) => ({
+    question: pickWeighted(
+      qs,
       (q) => {
         const c = cardOf(q);
         const span = isLearning(c) ? LEARNING_STEPS[c.step] : c.interval;
@@ -153,24 +200,30 @@ export function nextQuestion(state, questions, { enabledTopics, recent = [], now
         return topicWeight(state, q.topic) * (1 + 0.5 * c.lapses) * (1 + overdue);
       },
       rng,
-    );
-    return { question, mode: "due" };
-  }
-
-  // 2. A new card. The topic is drawn by weakness; within it, cards come in bank order.
-  if (unseen.length > 0) {
+    ),
+    mode: "due",
+  });
+  // 2. A new card. The topic is drawn by weakness; within it, cards come in bank
+  //    order, skipping a card whose idea was just met.
+  const pickNew = (qs) => {
     const byTopic = new Map();
-    for (const q of unseen) if (!byTopic.has(q.topic)) byTopic.set(q.topic, q);
-    const question = pickWeighted([...byTopic.values()], (q) => topicWeight(state, q.topic), rng);
-    return { question, mode: "new" };
-  }
+    for (const q of qs) if (!byTopic.has(q.topic)) byTopic.set(q.topic, q);
+    return { question: pickWeighted([...byTopic.values()], (q) => topicWeight(state, q.topic), rng), mode: "new" };
+  };
+  const spacedDue = spaced(due);
+  if (spacedDue.length > 0) return pickDue(spacedDue);
+  const spacedNew = spaced(unseen);
+  if (spacedNew.length > 0) return pickNew(spacedNew);
+  if (due.length > 0) return pickDue(longestAgo(due));
+  if (unseen.length > 0) return pickNew(longestAgo(unseen));
 
   // 3. Nothing due and nothing new: practise ahead. Weak topics, low ease and
   //    frequent lapses come up most. A card answered a moment ago is nearly
   //    excluded (freshness ramps up over FRESH_AFTER), and long-unseen cards get
   //    a boost so everything resurfaces eventually.
+  const spacedSeen = spaced(seen);
   const question = pickWeighted(
-    seen,
+    spacedSeen.length > 0 ? spacedSeen : longestAgo(seen),
     (q) => {
       const c = cardOf(q);
       const tw = topicWeight(state, q.topic);
