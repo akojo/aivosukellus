@@ -65,13 +65,13 @@ export interface TfQuestion extends QuestionBase {
   answer: boolean;
 }
 
-/** Put items in order; `items` is the correct order, shuffled at display. */
+/** Put items in order; `items` is the correct order, shuffled at display into any other order. */
 export interface OrderQuestion extends QuestionBase {
   type: "order";
   items: string[];
 }
 
-/** Match each left term to its right counterpart. 3-5 pairs. */
+/** Match each left term to its right counterpart. 3-5 pairs; both columns are shuffled at display. */
 export interface MatchQuestion extends QuestionBase {
   type: "match";
   pairs: [string, string][];

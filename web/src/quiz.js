@@ -83,7 +83,10 @@ function renderTf(q, body, ctx, done) {
 
 function renderOrder(q, body, ctx, done) {
   // Tap the items in the right order; each tap appends to the sequence.
-  const items = shuffle(q.items.map((text, i) => ({ text, i })));
+  // Never start in the right order: that would hand over the answer.
+  let items;
+  do items = shuffle(q.items.map((text, i) => ({ text, i })));
+  while (items.length > 1 && items.every((item, pos) => item.i === pos));
   const sequence = [];
   const list = h("div", { class: "choices" });
   const check = h("button", { class: "btn primary", disabled: true, onclick: submit }, "Tarkista");
@@ -127,8 +130,11 @@ function renderOrder(q, body, ctx, done) {
 }
 
 function renderMatch(q, body, ctx, done) {
-  const rights = shuffle(q.pairs.map(([, r]) => r));
-  const selects = q.pairs.map(() =>
+  // Both columns are shuffled: with the left terms in a fixed order the student
+  // learns which row gets which answer instead of what the terms mean.
+  const pairs = shuffle(q.pairs);
+  const rights = shuffle(pairs.map(([, r]) => r));
+  const selects = pairs.map(() =>
     h("select", { class: "match-select" }, h("option", { value: "" }, "— valitse —"), rights.map((r) => h("option", { value: r }, r))),
   );
   // A closed select cuts a long option short, so a choice that doesn't fit is
@@ -145,7 +151,7 @@ function renderMatch(q, body, ctx, done) {
   });
   const check = h("button", { class: "btn primary", onclick: submit }, "Tarkista");
   body.append(
-    h("div", { class: "match" }, q.pairs.map(([l], i) =>
+    h("div", { class: "match" }, pairs.map(([l], i) =>
       h("label", { class: "match-row" }, h("span", { class: "match-left" }, l), h("span", { class: "match-pick" }, selects[i], chosen[i])))),
     h("div", { class: "row" }, check),
   );
@@ -156,14 +162,14 @@ function renderMatch(q, body, ctx, done) {
     }
     let ok = 0;
     selects.forEach((s, i) => {
-      const good = s.value === q.pairs[i][1];
+      const good = s.value === pairs[i][1];
       if (good) ok++;
       s.classList.add(good ? "correct" : "wrong");
       s.disabled = true;
     });
     check.disabled = true;
-    const answer = h("ul", { class: "answer-list" }, q.pairs.map(([l, r]) => h("li", {}, `${l} → ${r}`)));
-    done(gradeFromFraction(ok / q.pairs.length), h("div", {}, h("h3", {}, `Oikeat parit (${ok}/${q.pairs.length} oikein):`), answer));
+    const answer = h("ul", { class: "answer-list" }, pairs.map(([l, r]) => h("li", {}, `${l} → ${r}`)));
+    done(gradeFromFraction(ok / pairs.length), h("div", {}, h("h3", {}, `Oikeat parit (${ok}/${pairs.length} oikein):`), answer));
   }
   ctx.keys.set((e) => { if (e.key === "Enter" && e.target.tagName !== "SELECT") submit(); });
 }
